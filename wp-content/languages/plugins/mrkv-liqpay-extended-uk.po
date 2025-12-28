@@ -1,0 +1,72 @@
+# Translation of Plugins - Morkva Liqpay Extended - Stable (latest release) in Ukrainian
+# This file is distributed under the same license as the Plugins - Morkva Liqpay Extended - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-10-18 13:32:18+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: uk_UA\n"
+"Project-Id-Version: Plugins - Morkva Liqpay Extended - Stable (latest release)\n"
+
+#: mrkv-liqpay-extended.php:87
+msgid "<a href=\"https://wordpress.org/plugins/woocommerce/\">WooCommerce</a> is not installed. Please install <a href=\"https://wordpress.org/plugins/woocommerce/\">WooCommerce</a> before activating this plugin"
+msgstr "<a href=\"https://wordpress.org/plugins/woocommerce/\">WooCommerce</a> is not installed. Please install <a href=\"https://wordpress.org/plugins/woocommerce/\">WooCommerce</a> before activating this plugin"
+
+#: includes/class-wc-gateway-morkva-liqpay.php:548
+msgid "sender_card_mask2:  "
+msgstr "sender_card_mask2:  "
+
+#: includes/class-wc-gateway-morkva-liqpay.php:556
+msgid "sender_card_type:  "
+msgstr "sender_card_type:  "
+
+#: includes/class-wc-gateway-morkva-liqpay.php:564
+msgid "acq_id:  "
+msgstr "acq_id:  "
+
+#: includes/class-wc-gateway-morkva-liqpay.php:572
+msgid "agent_commission:  "
+msgstr "agent_commission:  "
+
+#: includes/class-wc-gateway-morkva-liqpay.php:580
+msgid "liqpay_order_id:  "
+msgstr "liqpay_order_id:  "
+
+#: includes/class-wc-gateway-morkva-liqpay.php:588
+msgid "receiver_commission:  "
+msgstr "receiver_commission:  "
+
+#: includes/class-wc-gateway-morkva-liqpay.php:596
+msgid "commission_credit:  "
+msgstr "commission_credit:  "
+
+#. Plugin Name of the plugin
+#: mrkv-liqpay-extended.php
+msgid "Morkva Liqpay Extended"
+msgstr "Morkva Liqpay Extended"
+
+#. Author of the plugin
+#: mrkv-liqpay-extended.php
+msgid "MORKVA"
+msgstr "MORKVA"
+
+#. Author URI of the plugin
+#: mrkv-liqpay-extended.php
+msgid "https://morkva.co.ua"
+msgstr "https://morkva.co.ua"
+
+#. Description of the plugin
+#: mrkv-liqpay-extended.php
+msgid "LiqPay Payment Gateway with callback by Morkva"
+msgstr "LiqPay Payment Gateway with callback by Morkva"
+
+#: includes/class-wc-gateway-morkva-liqpay.php:143
+msgid "API public_key"
+msgstr "API public_key"
+
+#: includes/class-wc-gateway-morkva-liqpay.php:151
+msgid "API private_key"
+msgstr "API private_key"

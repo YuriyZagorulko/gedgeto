@@ -1,0 +1,434 @@
+# Translation of Plugins - Morkva Plata by Mono Extended - Stable (latest release) in Ukrainian
+# This file is distributed under the same license as the Plugins - Morkva Plata by Mono Extended - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-10-18 12:50:13+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: uk_UA\n"
+"Project-Id-Version: Plugins - Morkva Plata by Mono Extended - Stable (latest release)\n"
+
+#: includes/class-wc-morkva-mono-gateway.php:83
+msgid "None"
+msgstr "Немає"
+
+#: includes/class-morkva-monobank-widget.php:180
+msgid "MonoCheckout order id: "
+msgstr "MonoCheckout order id: "
+
+#: includes/templates/template-monopay-cart-white.php:11
+#: includes/templates/template-monopay-cart.php:11
+#: includes/templates/template-monopay-product-page-white.php:10
+#: includes/templates/template-monopay-product-page.php:10
+msgid "To order through"
+msgstr "Оформити через"
+
+#: includes/class-wc-morkva-mono-gateway.php:118
+msgid "<br>After receiving the API token and activating your merchant, write to Monobank's support chat<br> to activate a redirect to the site's thank you page (the plugin transmits the page URL via API).<br> Tell support that you are using the Morkva plugin."
+msgstr "<br>Після отримання API-токену та активації вашого мерчанта напишіть в чат підтримки Monobank,<br> щоб активувати перенаправлення на сторінку подяки сайту (плагін передає URL сторінки через API).<br> Повідомте службу підтримки, що ви використовуєте плагін Morkva."
+
+#: includes/class-wc-morkva-mono-gateway.php:186
+msgid "Select the status to which the order status will change after successful payment"
+msgstr "Виберіть статус, на який зміниться замовлення після успішної оплати"
+
+#: includes/class-wc-morkva-mono-gateway.php:184
+msgid "Status of completed payment"
+msgstr "Статус виконаного платежу"
+
+#: includes/class-wc-morkva-mono-gateway.php:267
+msgid "Button height(px)"
+msgstr "Висота кнопки (px)"
+
+#: includes/class-wc-morkva-mono-gateway.php:261
+msgid "Button width(px)"
+msgstr "Ширина кнопки (px)"
+
+#: includes/class-wc-morkva-mono-gateway.php:135
+msgid "Image style"
+msgstr "Стиль зображення"
+
+#: includes/class-wc-morkva-mono-gateway.php:147
+msgid "Image width(px)"
+msgstr "Ширина зображення (px)"
+
+#: includes/class-wc-morkva-mono-gateway.php:28
+msgctxt "morkva-monobank-extended"
+msgid "Morkva Plata by Mono Extended"
+msgstr "Morkva Plata by Mono Extended"
+
+#. Description of the plugin
+#: morkva-monobank-extended.php
+msgid "Краще ніж офіційний: інтернет-еквайринг, Checkout by mono."
+msgstr "Краще ніж офіційний: інтернет-еквайринг, Checkout by mono."
+
+#. Plugin Name of the plugin
+#: morkva-monobank-extended.php
+msgid "Morkva Plata by Mono Extended"
+msgstr "Morkva Plata by Mono Extended"
+
+#: includes/class-wc-morkva-mono-gateway.php:285
+msgid "Shortcodes"
+msgstr "Короткі коди"
+
+#: includes/class-wc-morkva-mono-gateway.php:237
+msgid "Card"
+msgstr "Картка"
+
+#: includes/class-wc-morkva-mono-gateway.php:243
+msgid "Number of payments in installments"
+msgstr "Кількість платежів у розстрочку"
+
+#: includes/class-wc-morkva-mono-gateway.php:241
+msgid "Payparts numbers"
+msgstr "ОЧ кількість"
+
+#: includes/class-morkva-mono-orders.php:648
+msgid "Created"
+msgstr "Створено"
+
+#: includes/class-morkva-mono-orders.php:784
+msgid "Error"
+msgstr "Помилка"
+
+#: includes/class-wc-morkva-mono-gateway.php:231
+#: includes/class-wc-morkva-mono-gateway.php:233
+msgid "Payment methods"
+msgstr "Способи оплати"
+
+#: includes/class-morkva-mono-orders.php:651
+msgid "Processing"
+msgstr "Обробляється"
+
+#: includes/class-morkva-mono-orders.php:768
+msgid "The user confirmed the payment and went to the acquiring screen to confirm the payment. Confirmation is in progress. The status should be updated later. We do not send the goods."
+msgstr "Користувач підтвердив платіж і перейшов на сторінку еквайрингу для підтвердження платежу. Підтвердження триває. Статус буде оновлено пізніше. Ми не відправляємо товар."
+
+#: includes/class-morkva-mono-orders.php:685
+#: includes/class-morkva-mono-orders.php:808
+msgid "Checking the status of the order"
+msgstr "Перевірка статусу замовлення"
+
+#: includes/class-wc-morkva-mono-gateway.php:203
+msgid "Compare with the delivery method on the website"
+msgstr "Порівняйте зі способом доставки на сайті"
+
+#: includes/class-wc-morkva-mono-gateway.php:234
+msgid "Delivery payment and Payparts Only in Pro version"
+msgstr "Оплата доставки та Частинами тільки в Pro-версії"
+
+#: includes/class-morkva-monobank-widget.php:172
+msgid "Error: "
+msgstr "Помилка: "
+
+#: includes/class-morkva-mono-orders.php:767
+msgid "In process"
+msgstr "У процесі"
+
+#: includes/class-morkva-mono-orders.php:681
+msgid "Invoice ID"
+msgstr "Invoice ID"
+
+#: includes/class-morkva-mono-orders.php:759
+msgid "Not authorized"
+msgstr "Не дозволено"
+
+#: includes/class-morkva-mono-orders.php:763
+msgid "Not confirmed"
+msgstr "Не підтверджено"
+
+#: includes/class-morkva-mono-orders.php:779
+msgid "Not paid (final status)"
+msgstr "Не сплачено (остаточний статус)"
+
+#: includes/class-wc-morkva-mono-gateway.php:225
+#: includes/class-wc-morkva-mono-gateway.php:227
+msgid "Nova Poshta Poshtamat"
+msgstr "Нова Пошта Поштомат"
+
+#: includes/class-morkva-mono-orders.php:775
+msgid "Paid (final status)"
+msgstr "Сплачено (остаточний статус)"
+
+#: includes/class-morkva-mono-orders.php:771
+msgid "Payment upon delivery (final status)"
+msgstr "Оплата при доставці (остаточний статус)"
+
+#: includes/class-wc-morkva-mono-gateway.php:234
+msgid "Press Ctrl to select multiple options"
+msgstr "Натисніть Ctrl, щоб обрати кілька варіантів"
+
+#: includes/class-morkva-monobank-widget.php:162
+msgid "Query: "
+msgstr "Запит: "
+
+#: includes/class-morkva-mono-orders.php:755
+msgid "Redirect user to Checkout"
+msgstr "Перенаправлення користувача на сторінку оформлення замовлення"
+
+#: includes/class-morkva-mono-orders.php:671
+#: includes/class-morkva-mono-orders.php:804
+msgid "Reference"
+msgstr "Reference"
+
+#: includes/class-morkva-mono-orders.php:640
+#: includes/class-morkva-mono-orders.php:745
+#: includes/class-morkva-mono-orders.php:868
+msgid "Status"
+msgstr "Статус"
+
+#: includes/class-morkva-mono-orders.php:657
+msgid "Success"
+msgstr "Успіх"
+
+#: includes/class-morkva-mono-orders.php:764
+msgid "The user authorized in the checkout flats did not confirm the purchase. We do not send the goods"
+msgstr "Користувач, авторизований на сайті, не підтвердив покупку. Ми не відправляємо товар"
+
+#: includes/class-morkva-mono-orders.php:772
+msgid "The user chose payment upon receipt and confirmed the purchase. You can send the goods"
+msgstr "Користувач обрав оплату при отриманні та підтвердив покупку. Ви можете відправити товар"
+
+#: includes/class-morkva-mono-orders.php:776
+msgid "The user chose to pay by card or IF and confirmed the purchase. The user made the payment successfully. You can send the goods"
+msgstr "Користувач обрав спосіб оплати карткою або ПФ і підтвердив покупку. Користувач успішно здійснив оплату. Ви можете відправити товар"
+
+#: includes/class-morkva-mono-orders.php:760
+msgid "The user was not authorized when entering the checkout. We do not send the goods"
+msgstr "Користувач не був авторизований при оформленні замовлення. Ми не відправляємо товар"
+
+#: includes/class-morkva-mono-orders.php:780
+msgid "The user was not paid goods. We do not send the goods"
+msgstr "Користувачем не був оплачений товар. Ми не відправляємо товар"
+
+#: includes/class-morkva-mono-orders.php:756
+msgid "The user went to the Mono Checkout page"
+msgstr "Користувач перейшов на сторінку Mono Checkout"
+
+#: includes/class-morkva-monobank-menu.php:40
+msgid "Acquiring, Mono Checkout"
+msgstr "Еквайринг, Mono Checkout"
+
+#: includes/class-wc-morkva-mono-gateway.php:279
+#: includes/class-wc-morkva-mono-payparts.php:115
+msgid "Debug mode"
+msgstr "Режим налагодження"
+
+#: includes/class-wc-morkva-mono-payparts.php:92
+msgid "You can find out your store-id by the link: <a href=\"https://web.monobank.ua/\" target=\"blank\">web.monobank.ua</a>"
+msgstr "Дізнатися свій X-Token можна за посиланням: <a href=\"https://web.monobank.ua/\" target=\"blank\">web.monobank.ua</a>"
+
+#: includes/class-wc-morkva-mono-payparts.php:117
+msgid "Enable Debug mode"
+msgstr "Увімкнути Debug mode"
+
+#: includes/class-wc-morkva-mono-payparts.php:73
+msgid "Enable Morkva Mono PayParts Payment"
+msgstr "Увімкнути Morkva Mono Оплата Частинами"
+
+#: includes/class-morkva-mono-orders.php:857
+#: includes/class-wc-morkva-mono-payparts.php:67
+msgid "Mono PayParts"
+msgstr "Mono Оплата Частинами"
+
+#: includes/class-wc-morkva-mono-payparts.php:29
+msgctxt "morkva-monobank-extended"
+msgid "Morkva Monobank Extended Pro Payparts"
+msgstr "Morkva Monobank Extended Pro Оплата Частинами"
+
+#: includes/class-morkva-monobank-menu.php:43
+msgid "Payparts"
+msgstr "Оплата Частинами"
+
+#: includes/class-wc-morkva-mono-payparts.php:30
+msgid "This method is used to receive a form of payment in installments by monobank"
+msgstr "Цей спосіб використовується для отримання форми оплати частинами за допомогою monobank"
+
+#: includes/class-wc-morkva-mono-payparts.php:98
+msgid "You can find out your secret key by the link: <a href=\"https://web.monobank.ua/\" target=\"blank\">web.monobank.ua</a>"
+msgstr "Дізнатися свій секретний ключ можна за посиланням: <a href=\"https://web.monobank.ua/\" target=\"blank\">web.monobank.ua</a>"
+
+#: includes/class-wc-morkva-mono-payparts.php:96
+msgid "Secret Key"
+msgstr "Secret Key"
+
+#: includes/class-wc-morkva-mono-payparts.php:90
+msgid "Store ID"
+msgstr "Store ID"
+
+#: includes/class-wc-morkva-mono-gateway.php:247
+msgid "Button style"
+msgstr "Стиль кнопки"
+
+#: includes/class-wc-morkva-mono-gateway.php:187
+#: includes/class-wc-morkva-mono-gateway.php:213
+#: includes/class-wc-morkva-mono-gateway.php:215
+msgid "Courier"
+msgstr "Courier"
+
+#: includes/class-wc-morkva-mono-gateway.php:273
+msgid "Display mode"
+msgstr "Режим відображення"
+
+#: includes/class-wc-morkva-mono-gateway.php:207
+#: includes/class-wc-morkva-mono-gateway.php:209
+msgid "Pickup"
+msgstr "Місце забору"
+
+#: includes/class-wc-morkva-mono-gateway.php:202
+msgid "Delivery methods Monobank"
+msgstr "Способи доставки Monobank"
+
+#: includes/class-wc-morkva-mono-gateway.php:281
+msgid "Enable debug log"
+msgstr "Увімкнути debug log"
+
+#: includes/class-wc-morkva-mono-gateway.php:198
+msgid "Enable Morkva Mono Checkout"
+msgstr "Увімкнути Morkva Mono Checkout"
+
+#: includes/class-morkva-mono-orders.php:734
+#: includes/class-wc-morkva-mono-gateway.php:192
+msgid "Mono Checkout"
+msgstr "Mono Checkout"
+
+#: includes/class-wc-morkva-mono-gateway.php:219
+#: includes/class-wc-morkva-mono-gateway.php:221
+msgid "Nova Poshta"
+msgstr "Нова Пошта"
+
+#: includes/class-wc-morkva-mono-gateway.php:202
+#: includes/class-wc-morkva-mono-gateway.php:207
+#: includes/class-wc-morkva-mono-gateway.php:213
+#: includes/class-wc-morkva-mono-gateway.php:225
+#: includes/class-wc-morkva-mono-gateway.php:241
+#: includes/class-wc-morkva-mono-payparts.php:71
+#: includes/class-wc-morkva-mono-payparts.php:77
+#: includes/class-wc-morkva-mono-payparts.php:84
+#: includes/class-wc-morkva-mono-payparts.php:90
+#: includes/class-wc-morkva-mono-payparts.php:96
+#: includes/class-wc-morkva-mono-payparts.php:102
+#: includes/class-wc-morkva-mono-payparts.php:108
+#: includes/class-wc-morkva-mono-payparts.php:115
+msgid "Only in Pro version"
+msgstr "Тільки у Про версії"
+
+#: includes/class-wc-morkva-mono-gateway.php:295
+#: includes/class-wc-morkva-mono-payparts.php:125
+msgid "Pro-version"
+msgstr "Про-версія"
+
+#: includes/class-wc-morkva-mono-gateway.php:275
+msgid "Product page"
+msgstr "Сторінка товару"
+
+#: includes/class-wc-morkva-mono-gateway.php:178
+msgid "Test Api token"
+msgstr "Тестовий Api токен"
+
+#: includes/class-wc-morkva-mono-gateway.php:180
+msgid "You can find out your Test Token by the link: <a href=\"https://api.monobank.ua/\" target=\"blank\">api.monobank.ua</a>"
+msgstr "Дізнатися свій тестовий токен можна за посиланням: <a href=\"https://api.monobank.ua/\" target=\"blank\">api.monobank.ua</a>"
+
+#: includes/class-wc-morkva-mono-gateway.php:174
+msgid "Enable Test Admin mode"
+msgstr "Увімкнути Тестовий режим Admin"
+
+#: includes/class-wc-morkva-mono-gateway.php:168
+msgid "Enable Test mode"
+msgstr "Увімкнути Тестовий режим"
+
+#: includes/class-morkva-mono-orders.php:633
+#: includes/class-wc-morkva-mono-gateway.php:93
+msgid "Mono Acquiring"
+msgstr "Mono Еквайринг"
+
+#: includes/class-wc-morkva-mono-gateway.php:166
+msgid "Test mode"
+msgstr "Тестовий режим"
+
+#: includes/class-wc-morkva-mono-gateway.php:172
+msgid "Test mode Admin"
+msgstr "Тестовий режим Admin"
+
+#: includes/class-wc-morkva-mono-gateway.php:159
+#: includes/class-wc-morkva-mono-payparts.php:108
+msgid "Custom logo url"
+msgstr "Кастомне лого URL"
+
+#: includes/class-wc-morkva-mono-gateway.php:153
+#: includes/class-wc-morkva-mono-payparts.php:102
+msgid "Hide logo"
+msgstr "Приховати лого"
+
+#: includes/class-wc-morkva-mono-gateway.php:155
+#: includes/class-wc-morkva-mono-payparts.php:104
+msgid "If checked, Monopay logo or custom logo will not be displayed by the payment method title"
+msgstr "Якщо позначено, логотип Monopay або власний логотип не буде відображатися в назві способу оплати"
+
+#: includes/class-wc-morkva-mono-gateway.php:162
+#: includes/class-wc-morkva-mono-payparts.php:111
+msgid "Enter full url to image"
+msgstr "Введіть повне посилання на зображення"
+
+#: includes/class-wc-morkva-mono-gateway.php:116
+msgid "Api token"
+msgstr "Api токен"
+
+#: includes/class-wc-morkva-mono-gateway.php:110
+#: includes/class-wc-morkva-mono-payparts.php:84
+msgid "Description"
+msgstr "Опис"
+
+#: includes/class-wc-morkva-mono-gateway.php:97
+#: includes/class-wc-morkva-mono-gateway.php:196
+#: includes/class-wc-morkva-mono-payparts.php:71
+msgid "Enable/Disable"
+msgstr "Увімкнути/Вимкнути"
+
+#: includes/class-wc-morkva-mono-gateway.php:742
+msgid "Refund failed."
+msgstr "Помилка повернення коштів."
+
+#: includes/class-wc-morkva-mono-gateway.php:760
+msgid "Refunded %1$s - Refund ID: %2$s"
+msgstr "Повернено %1$s – Iдентифікатор повернення: %2$s"
+
+#: includes/class-wc-morkva-mono-gateway.php:113
+#: includes/class-wc-morkva-mono-payparts.php:87
+msgid "This controls the description which the user sees during checkout."
+msgstr "Це керує описом, який користувач бачить під час оформлення замовлення."
+
+#: includes/class-wc-morkva-mono-gateway.php:105
+#: includes/class-wc-morkva-mono-payparts.php:79
+msgid "This controls the title which the user sees during checkout."
+msgstr "Це керує заголовком, який користувач бачить під час оформлення замовлення."
+
+#: includes/class-wc-morkva-mono-gateway.php:103
+#: includes/class-wc-morkva-mono-payparts.php:77
+msgid "Title"
+msgstr "Назва"
+
+#. Author URI of the plugin
+#: morkva-monobank-extended.php
+msgid "https://morkva.co.ua"
+msgstr "https://morkva.co.ua"
+
+#. Author of the plugin
+#: morkva-monobank-extended.php
+msgid "MORKVA"
+msgstr "MORKVA"
+
+#: includes/class-wc-morkva-mono-gateway.php:118
+msgid "You can find out your X-Token by the link: <a href=\"https://web.monobank.ua/\" target=\"blank\">web.monobank.ua</a>"
+msgstr "Дізнатися свій X-Token можна за посиланням: <a href=\"https://web.monobank.ua/\" target=\"blank\">web.monobank.ua</a>"
+
+#: includes/class-wc-morkva-mono-gateway.php:29
+msgid "Accept credit card payments on your website via Morkva Monobank payment gateway."
+msgstr "Приймайте платежі кредитними картками на вашому сайті через платіжний шлюз Morkva Monobank."
+
+#: includes/class-wc-morkva-mono-gateway.php:99
+msgid "Enable Morkva Mono Payment"
+msgstr "Увімкнути Morkva Mono Payment"

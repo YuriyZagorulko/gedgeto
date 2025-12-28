@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: wordpress-gadgeto
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    volumes:
+      - db_data:/var/lib/mysql
+
+  wordpress:
+    depends_on:
+      - db
+    image: wordpress:6.8.1-php8.1-apache
+    container_name: wordpress-app
+    restart: "no"  # change for prod for "unless-stopped"
+    ports:
+      - "8081:80"
+    environment:
+      WORDPRESS_DB_HOST: ${WORDPRESS_DB_HOST}
+      WORDPRESS_DB_USER: ${WORDPRESS_DB_USER}
+      WORDPRESS_DB_PASSWORD: ${WORDPRESS_DB_PASSWORD}
+      WORDPRESS_DB_NAME: ${WORDPRESS_DB_NAME}
+      WORDPRESS_TABLE_PREFIX: ${WORDPRESS_TABLE_PREFIX}
+      WORDPRESS_DEBUG: ${WORDPRESS_DEBUG}
+      # You can also pass salts here if you generated them
+      # WORDPRESS_AUTH_KEY: '...'
+      # WORDPRESS_SECURE_AUTH_KEY: '...'
+      # ... (and so on for all 8 salts)
+    volumes:
+      - ./wp-content:/var/www/html/wp-content:Z
+      # Optional: if you have a custom wp-config.php outside of wp-content:
+      # - ./wp-config.php:/var/www/html/wp-config.php
+
+  wordpress-cli:
+    image: wordpress:6.5.4-php8.2-apache
+    container_name: wordpress-cli-installer
+    depends_on:
+      - wordpress
+      - db
+    volumes:
+      - ./wp-content:/var/www/html/wp-content
+    environment:
+      WORDPRESS_DB_HOST: ${WORDPRESS_DB_HOST}
+      WORDPRESS_DB_USER: ${WORDPRESS_DB_USER}
+      WORDPRESS_DB_PASSWORD: ${WORDPRESS_DB_PASSWORD}
+      WORDPRESS_DB_NAME: ${WORDPRESS_DB_NAME}
+      WORDPRESS_TABLE_PREFIX: ${WORDPRESS_TABLE_PREFIX}
+volumes:
+  db_data:

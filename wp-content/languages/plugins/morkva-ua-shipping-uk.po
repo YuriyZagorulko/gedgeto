@@ -1,0 +1,2013 @@
+# Translation of Plugins - Morkva UA Shipping - Stable (latest release) in Ukrainian
+# This file is distributed under the same license as the Plugins - Morkva UA Shipping - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-11-08 20:01:44+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: uk_UA\n"
+"Project-Id-Version: Plugins - Morkva UA Shipping - Stable (latest release)\n"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:195
+msgid "NonCash"
+msgstr "Безготівковий"
+
+#: classes/settings/admin/mrkv-ua-shipping-menu.php:34
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:76
+msgid "MRKV UA Shipping"
+msgstr "Morkva UA Shipping"
+
+#: classes/settings/admin/mrkv-ua-shipping-menu.php:58
+#: templates/elements/template-mrkv-ua-shipping-header.php:20
+#: templates/settings/template-mrkv-ua-shipping-about-us.php:10
+msgid "About us"
+msgstr "Про нас"
+
+#: classes/shipping_methods/mrkv-ua-shipping-methods-ajax.php:215
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:393
+msgid "Index"
+msgstr "Індекс"
+
+#: classes/shipping_methods/mrkv-ua-shipping-methods-ajax.php:464
+#: classes/shipping_methods/mrkv-ua-shipping-methods-ajax.php:479
+#: classes/shipping_methods/mrkv-ua-shipping-methods-ajax.php:494
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:630
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:645
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:660
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:642
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:657
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:672
+msgid "pcs."
+msgstr "шт."
+
+#: classes/shipping_methods/mrkv-ua-shipping-methods-ajax.php:564
+msgid "Empty order data"
+msgstr "Відсутні дані замовлення"
+
+#: classes/shipping_methods/mrkv-ua-shipping-methods-ajax.php:652
+msgid "Added invoice number"
+msgstr "Додано номер ТТН"
+
+#: classes/shipping_methods/mrkv-ua-shipping-methods-ajax.php:710
+msgid "Invoice removed"
+msgstr "ТТН видалено"
+
+#: classes/shipping_methods/mrkv-ua-shipping-methods-checkout-validation.php:121
+#: classes/shipping_methods/mrkv-ua-shipping-methods-checkout-validation.php:140
+msgid "Field"
+msgstr "Поле"
+
+#: classes/shipping_methods/mrkv-ua-shipping-methods-checkout-validation.php:121
+#: classes/shipping_methods/mrkv-ua-shipping-methods-checkout-validation.php:140
+msgid "is required"
+msgstr "обовʼязкове"
+
+#: classes/shipping_methods/nova-global/ajax/mrkv-ua-shipping-methods-ajax-nova-global.php:74
+msgid "No results for your request"
+msgstr "Нічого не знайдено"
+
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-api-nova-poshta.php:147
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-api-nova-post.php:159
+msgid "API key incorrect"
+msgstr "API ключ не вірний"
+
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-recipient-nova-poshta.php:73
+msgid "Error with Recipient Ref"
+msgstr "Помилка з Ref отримувача"
+
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-recipient-nova-poshta.php:116
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-recipient-nova-poshta.php:206
+msgid "Error with Recipient Street Ref"
+msgstr "Помилка з Ref вулиці отримувача"
+
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-recipient-nova-poshta.php:268
+msgid "Error with Recipient Warehouse Ref"
+msgstr "Помилка з Ref складом отримувача"
+
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-sender-nova-poshta.php:101
+#: classes/shipping_methods/nova-poshta/api/mrkv-ua-shipping-sender-nova-poshta.php:143
+msgid "Error with Sender Counterparties Ref"
+msgstr "Помилка з Ref контрагента відправника"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:47
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:49
+msgid "Enter the first 3 letters"
+msgstr "Введіть перші 3 літери"
+
+#: classes/shipping_methods/nova-poshta/ajax/mrkv-ua-shipping-methods-ajax-nova.php:399
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:48
+msgid "Order products don't match weight and dimensions criteria, try another method"
+msgstr "Вага та/чи розміри товарів завеликі. Спробуйте інший метод доставки"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:51
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:3
+msgid "Vinnytsia"
+msgstr "Вінниця"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:52
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:4
+msgid "Dnipro"
+msgstr "Дніпро"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:53
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:5
+msgid "Zhytomyr"
+msgstr "Житомир"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:54
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:6
+msgid "Zaporizhzhia"
+msgstr "Запоріжжя"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:55
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:7
+msgid "Ivano-Frankivsk"
+msgstr "Івано-Франківськ"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:56
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:8
+msgid "Kyiv"
+msgstr "Київ"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:57
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:9
+msgid "Kropyvnytskyi"
+msgstr "Кропівницьк"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:58
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:10
+msgid "Lutsk"
+msgstr "Луцьк"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:59
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:11
+msgid "Lviv"
+msgstr "Львів"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:60
+msgid "Mykolaiv"
+msgstr "Миколаїв"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:61
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:12
+msgid "Odesa"
+msgstr "Одеса"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:62
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:13
+msgid "Poltava"
+msgstr "Полтава"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:63
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:14
+msgid "Rivne"
+msgstr "Рівне"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:64
+msgid "Sumy"
+msgstr "Суми"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:65
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:15
+msgid "Ternopil"
+msgstr "Тернопіль"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:66
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:16
+msgid "Uzhhorod"
+msgstr "Ужгород"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:67
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:17
+msgid "Kharkiv"
+msgstr "Харків"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:68
+msgid "Kherson"
+msgstr "Херсон"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:69
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:18
+msgid "Khmelnytskyi"
+msgstr "Хмельницький"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:70
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:19
+msgid "Cherkasy"
+msgstr "Черкаси"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:71
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:20
+msgid "Chernivtsi"
+msgstr "Чернівці"
+
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:72
+#: classes/shipping_methods/rozetka-delivery/checkout/mrkv-ua-shipping-checkout.php:21
+msgid "Chernihiv"
+msgstr "Чернігів"
+
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:220
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:122
+msgid "Invoice created"
+msgstr "ТТН створено"
+
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:228
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:130
+msgid "Manually created invoice"
+msgstr "Вручну створена ТТН"
+
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:232
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:134
+msgid "Automatic created invoice"
+msgstr "Автоматично створено ТТН"
+
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:251
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:252
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:153
+msgid "Error with create invoice"
+msgstr "Помилка створення ТТН"
+
+#: classes/shipping_methods/nova-poshta/invoice/mrkv-ua-shipping-nova-poshta-invoice.php:255
+#: classes/shipping_methods/ukr-poshta/invoice/mrkv-ua-shipping-ukr-poshta-invoice.php:158
+msgid "Error create invoice"
+msgstr "Помилка створення ТТН"
+
+#: classes/shipping_methods/nova-global/settings/mrkv-ua-shipping-settings-nova-global.php:24
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:64
+#: classes/shipping_methods/rozetka-delivery/settings/mrkv-ua-shipping-settings-rozetka-delivery.php:24
+#: classes/shipping_methods/ukr-poshta/settings/mrkv-ua-shipping-settings-ukr-poshta.php:24
+msgid "Basic"
+msgstr "Базові"
+
+#: classes/shipping_methods/nova-global/settings/mrkv-ua-shipping-settings-nova-global.php:25
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:66
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:58
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:134
+msgid "Default values"
+msgstr "Значення за замовчуванням"
+
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:68
+#: classes/shipping_methods/ukr-poshta/settings/mrkv-ua-shipping-settings-ukr-poshta.php:27
+msgid "Email"
+msgstr "Email"
+
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:69
+#: classes/shipping_methods/ukr-poshta/settings/mrkv-ua-shipping-settings-ukr-poshta.php:28
+msgid "Automation"
+msgstr "Автоматизація"
+
+#: classes/shipping_methods/nova-global/settings/mrkv-ua-shipping-settings-nova-global.php:26
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:70
+#: classes/shipping_methods/rozetka-delivery/settings/mrkv-ua-shipping-settings-rozetka-delivery.php:25
+#: classes/shipping_methods/ukr-poshta/settings/mrkv-ua-shipping-settings-ukr-poshta.php:29
+msgid "Checkout"
+msgstr "Чекаут"
+
+#: classes/shipping_methods/nova-global/settings/mrkv-ua-shipping-settings-nova-global.php:27
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:71
+#: classes/shipping_methods/rozetka-delivery/settings/mrkv-ua-shipping-settings-rozetka-delivery.php:26
+#: classes/shipping_methods/ukr-poshta/settings/mrkv-ua-shipping-settings-ukr-poshta.php:30
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:176
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:621
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:66
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:743
+msgid "Log"
+msgstr "Лог"
+
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:65
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:9
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:169
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:9
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:194
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:33
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:144
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:157
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:344
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:199
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:212
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:423
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:436
+msgid "Sender"
+msgstr "Відправник"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:21
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:66
+msgid "Nova Poshta Address"
+msgstr "Нова Пошта, на адресу"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:63
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:63
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:63
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:63
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:63
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:66
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:66
+msgid "This controls the title which the user sees during checkout"
+msgstr "Заголовок який бачить покупець в чекауті"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:79
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:75
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:75
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:82
+msgid "Enable Price for Delivery"
+msgstr "Увімкнути вартість доставки"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:80
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:76
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:76
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:83
+msgid "If checked, shipping price will be add for delivery"
+msgstr "Якщо вибрано, вартість доставки буде додано до замовлення"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:99
+msgid "FREE to Nova Poshta Address"
+msgstr "БЕЗКОШТОВНО на адресу (НП)"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:21
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:66
+msgid "Nova Poshta Poshtamat"
+msgstr "Нова Пошта, в поштомат"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:99
+msgid "FREE to Nova Poshta Poshtamat"
+msgstr "БЕЗКОШТОВНО в поштомат (НП)"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:21
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:66
+msgid "Nova Poshta Warehouse"
+msgstr "Нова Пошта, на відділення"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:86
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:69
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:82
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:82
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:69
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:69
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:69
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:89
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:82
+msgid "Enable Fixed Price for Delivery"
+msgstr "Встановити фіксовану вартість доставки"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:87
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:70
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:83
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:83
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:70
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:70
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:70
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:90
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:83
+msgid "If checked, fixed price will be set for delivery"
+msgstr "Якщо вибрано, буде використовуватися фіксована вартість"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:93
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:76
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:89
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:89
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:76
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:76
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:76
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:96
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:89
+msgid "Fixed shipping price"
+msgstr "Фіксована вартість доставки"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:100
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:83
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:96
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:96
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:83
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:83
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:83
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:103
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:96
+msgid "Enable Minimum amount for free shipping"
+msgstr "Увімкнути мінімальну вартість замовлення для безкоштовної доставки"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:107
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:90
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:103
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:103
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:90
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:90
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:90
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:110
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:103
+msgid "Minimum amount for free shipping"
+msgstr "Мінімальна вартість для безкоштовної доставки"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:99
+msgid "FREE to Nova Poshta Warehouse"
+msgstr "БЕЗКОШТОВНО на відділення (НП)"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:103
+msgid "Show only branches"
+msgstr "Показувати лише відділення"
+
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:104
+msgid "If selected, the poshtomat will be excluded from the list"
+msgstr "Якщо вибрано, поштомати будуть вилучені зі списку"
+
+#: classes/shipping_methods/rozetka-delivery/ajax/mrkv-ua-shipping-methods-ajax-rozetka.php:48
+#: classes/shipping_methods/rozetka-delivery/ajax/mrkv-ua-shipping-methods-ajax-rozetka.php:52
+#: classes/shipping_methods/ukr-poshta/ajax/mrkv-ua-shipping-methods-ajax-ukr.php:60
+#: classes/shipping_methods/ukr-poshta/ajax/mrkv-ua-shipping-methods-ajax-ukr.php:144
+msgid "district"
+msgstr "район"
+
+#: classes/shipping_methods/ukr-poshta/api/mrkv-ua-shipping-api-ukr-poshta.php:219
+#: classes/shipping_methods/ukr-poshta/api/mrkv-ua-shipping-api-ukr-poshta.php:255
+msgid "PRODUCTION BEARER eCom incorrect"
+msgstr "PRODUCTION BEARER eCom incorrect"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:114
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:97
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:110
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:110
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:97
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:97
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:97
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:117
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:110
+msgid "Text with free delivery"
+msgstr "Текст безкоштовної доставки"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:95
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:109
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:78
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:92
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:91
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:105
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:91
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:105
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:78
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:92
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:78
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:92
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:78
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:92
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:98
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:112
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:91
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:105
+msgid "Enter the amount in numbers"
+msgstr "Введіть суму"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:101
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-address.php:84
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-inter-address.php:97
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-international.php:97
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta-poshtamat.php:84
+#: classes/shipping_methods/nova-poshta/woocommerce/mrkv-ua-shipping-method-nova-poshta.php:84
+#: classes/shipping_methods/rozetka-delivery/woocommerce/mrkv-ua-shipping-method-rozetka-delivery.php:84
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:104
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:97
+msgid "If checked, Minimum amount for free shipping will be set for delivery"
+msgstr "Якщо вибрано, буде застосовано мінімальну вартість до безкоштовної доставки"
+
+#: classes/shipping_methods/ukr-poshta/api/mrkv-ua-shipping-api-ukr-poshta.php:225
+#: classes/shipping_methods/ukr-poshta/api/mrkv-ua-shipping-api-ukr-poshta.php:261
+msgid "Token incorrect"
+msgstr "Токен не вірний"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:26
+msgid "Vinnytsia, Vinnytsia district"
+msgstr "Вінниця, Вінницький район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:27
+msgid "Dnipro, Dniprovskyi district"
+msgstr "Дніпро, Дніпровський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:28
+msgid "Zhytomyr, Zhytomyr district"
+msgstr "Житомир, Житомирський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:29
+msgid "Zaporizhzhia, Zaporizhzhya district"
+msgstr "Запоріжжя, Запорізький район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:30
+msgid "Ivano-Frankivsk, Ivano-Frankivsk district"
+msgstr "Івано-Франківськ, Івано-Франківський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:31
+msgid "Kyiv, Kyiv district"
+msgstr "Київ, Київський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:32
+msgid "Kropyvnytskyi, Kropyvnytskyi district"
+msgstr "Кропівницьк, Кропівницький район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:33
+msgid "Lutsk, Lutsk district"
+msgstr "Луцьк, Луцький район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:34
+msgid "Lviv, Lviv district"
+msgstr "Львів, Львівський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:35
+msgid "Mykolaiv, Mykolaiv district"
+msgstr "Миколаїв, Миколаївський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:36
+msgid "Odesa, Odesa district"
+msgstr "Одеса, Одеський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:37
+msgid "Poltava, Poltava district"
+msgstr "Полтава, Полтавський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:38
+msgid "Rivne, Rivne district"
+msgstr "Рівне, Рівненський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:39
+msgid "Sumy, Sumy district"
+msgstr "Сумський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:40
+msgid "Ternopil, Ternopil district"
+msgstr "Тернопіль, Тернопільський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:41
+msgid "Uzhhorod, Uzhhorod district"
+msgstr "Ужгород, Ужгородський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:42
+msgid "Kharkiv, Kharkiv district"
+msgstr "Харків, Харківський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:43
+msgid "Kherson, Kherson district"
+msgstr "Херсон, Херсонський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:44
+msgid "Khmelnytskyi, Khmelnytsky district"
+msgstr "Хмельницький, Хмельницький район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:45
+msgid "Cherkasy, Cherkasy district"
+msgstr "Черкаси, Черкаський район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:46
+msgid "Chernivtsi, Chernivtsi district"
+msgstr "Чернівці, Чернівецький район"
+
+#: classes/shipping_methods/ukr-poshta/checkout/mrkv-ua-shipping-checkout.php:47
+msgid "Chernihiv, Chernihiv district"
+msgstr "Чернігів, Чернігівський район"
+
+#: classes/shipping_methods/ukr-poshta/settings/mrkv-ua-shipping-settings-ukr-poshta.php:25
+msgid "Domestic"
+msgstr "По Україні"
+
+#: classes/shipping_methods/nova-poshta/settings/mrkv-ua-shipping-settings-nova-poshta.php:67
+#: classes/shipping_methods/ukr-poshta/settings/mrkv-ua-shipping-settings-ukr-poshta.php:26
+msgid "International"
+msgstr "Міжнародна"
+
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:21
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:69
+msgid "UkrPoshta Address"
+msgstr "Укрпошта, на адресу"
+
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:119
+msgid "FREE to UkrPoshta Address"
+msgstr "БЕЗКОШТОВНО на адресу (УП)"
+
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:21
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:69
+msgid "UkrPoshta Warehouse"
+msgstr "Укрпошта, на відділення"
+
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:112
+msgid "FREE to UkrPoshta Warehouse"
+msgstr "БЕЗКОШТОВНО на відділення (УП)"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:200
+msgid "Invoice number"
+msgstr "Номер ТТН"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:203
+msgid "Invoice action"
+msgstr "Дії"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:212
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:213
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:226
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:227
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:235
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:236
+#: templates/orders/mrkv-ua-ship-popup.php:91
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:23
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:24
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:24
+msgid "Print invoice"
+msgstr "Друкувати ТТН"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:216
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:217
+#: templates/orders/mrkv-ua-ship-popup.php:92
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:27
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:28
+msgid "Print sticker"
+msgstr "Друкувати стікер"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:31
+msgid "Email sent"
+msgstr "Email відправлено"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:32
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:33
+msgid "Send email"
+msgstr "Надіслати емейл"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:244
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:245
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:37
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:28
+msgid "Remove ttn"
+msgstr "Видалити ТТН"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:257
+msgid "Create Invoice"
+msgstr "Створити ТТН"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:269
+msgid "Custom Invoice number"
+msgstr "Додати номер ТТН вручну"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:272
+msgid "Save Invoice"
+msgstr "Зберегти накладну"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:280
+msgid "Change address"
+msgstr "Змінити адресу"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-order.php:338
+msgid "Save Field"
+msgstr "Зберегти поле"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-orders.php:41
+#: classes/woocommerce/mrkv-ua-shipping-woo-orders.php:146
+msgid "Invoice"
+msgstr "Накладна"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-orders.php:147
+msgid "Shipping"
+msgstr "Доставка"
+
+#: classes/woocommerce/mrkv-ua-shipping-woo-orders.php:239
+#: templates/orders/mrkv-ua-ship-popup.php:7
+#: templates/orders/mrkv-ua-ship-popup.php:44
+#: templates/orders/mrkv-ua-ship-popup.php:60
+#: templates/orders/mrkv-ua-ship-popup.php:80
+msgid "Create"
+msgstr "Створити"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:5
+#: constants-mrkv-ua-shipping-methods.php:4
+msgid "Nova Poshta"
+msgstr "Нова Пошта"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:6
+msgid "Add shipping method, calculate shipping costs, create and manage shipments, both manually and automatically. Using API 2.0 and connects directly to the Nova Poshta server for fast and secure user experience."
+msgstr "Додавайте способи доставки, вмикайте розрахунок вартості доставки, створюйте та керуйте накладними, як вручну так і автоматично. Використовує АРІ 2.0 Нової Пошти для швидкої та безпечної роботи."
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:11
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:304
+#: constants-mrkv-ua-shipping-methods.php:10
+#: constants-mrkv-ua-shipping-methods.php:307
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:4
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:4
+msgid "My shipments"
+msgstr "Мої відправлення"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:33
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:85
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:151
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:339
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:393
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:481
+#: constants-mrkv-ua-shipping-methods.php:34
+#: constants-mrkv-ua-shipping-methods.php:87
+#: constants-mrkv-ua-shipping-methods.php:154
+#: constants-mrkv-ua-shipping-methods.php:343
+#: constants-mrkv-ua-shipping-methods.php:398
+#: constants-mrkv-ua-shipping-methods.php:487
+msgid "Choose the city"
+msgstr "Виберіть місто"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:71
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:364
+msgid "City"
+msgstr "Місто"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:57
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:357
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:519
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:554
+#: classes/shipping_methods/nova-poshta/ajax/mrkv-ua-shipping-methods-ajax-nova.php:323
+#: classes/shipping_methods/ukr-poshta/ajax/mrkv-ua-shipping-methods-ajax-ukr.php:99
+#: constants-mrkv-ua-shipping-methods.php:58
+#: constants-mrkv-ua-shipping-methods.php:361
+#: constants-mrkv-ua-shipping-methods.php:525
+msgid "Choose the warehouse"
+msgstr "Виберіть відділення"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:109
+#: classes/shipping_methods/nova-poshta/ajax/mrkv-ua-shipping-methods-ajax-nova.php:315
+#: constants-mrkv-ua-shipping-methods.php:111
+msgid "Choose the poshtomat"
+msgstr "Виберіть поштомат"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:111
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:120
+#: constants-mrkv-ua-shipping-methods.php:113
+#: constants-mrkv-ua-shipping-methods.php:122
+msgid "Poshtomat"
+msgstr "Поштомат"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:137
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:325
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:384
+#: constants-mrkv-ua-shipping-methods.php:140
+#: constants-mrkv-ua-shipping-methods.php:329
+#: constants-mrkv-ua-shipping-methods.php:389
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:117
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:142
+msgid "Patronymic"
+msgstr "По-батькові"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:138
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:326
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:385
+#: constants-mrkv-ua-shipping-methods.php:141
+#: constants-mrkv-ua-shipping-methods.php:330
+#: constants-mrkv-ua-shipping-methods.php:390
+msgid "Enter the patronymic"
+msgstr "Введіть по-батькові"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:218
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:359
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:367
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:521
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:529
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:556
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:564
+#: classes/shipping_methods/nova-poshta/checkout/mrkv-ua-shipping-checkout.php:16
+#: constants-mrkv-ua-shipping-methods.php:221
+#: constants-mrkv-ua-shipping-methods.php:363
+#: constants-mrkv-ua-shipping-methods.php:371
+#: constants-mrkv-ua-shipping-methods.php:527
+#: constants-mrkv-ua-shipping-methods.php:535
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:90
+msgid "Warehouse"
+msgstr "Відділення"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:177
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:272
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:423
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:621
+#: constants-mrkv-ua-shipping-methods.php:180
+#: constants-mrkv-ua-shipping-methods.php:428
+#: constants-mrkv-ua-shipping-methods.php:586
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:106
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:373
+msgid "Street"
+msgstr "Вулиця"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:188
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:279
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:436
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:628
+#: constants-mrkv-ua-shipping-methods.php:191
+#: constants-mrkv-ua-shipping-methods.php:441
+#: constants-mrkv-ua-shipping-methods.php:593
+msgid "House"
+msgstr "Будинок"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:189
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:280
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:629
+#: constants-mrkv-ua-shipping-methods.php:192
+#: constants-mrkv-ua-shipping-methods.php:594
+msgid "Number of house"
+msgstr "Номер будинку"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:196
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:287
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:447
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:636
+#: constants-mrkv-ua-shipping-methods.php:199
+#: constants-mrkv-ua-shipping-methods.php:452
+#: constants-mrkv-ua-shipping-methods.php:601
+msgid "Flat"
+msgstr "Квартира"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:197
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:288
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:448
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:637
+#: constants-mrkv-ua-shipping-methods.php:200
+#: constants-mrkv-ua-shipping-methods.php:453
+#: constants-mrkv-ua-shipping-methods.php:602
+msgid "Number of flat"
+msgstr "Номер квартири"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:298
+#: constants-mrkv-ua-shipping-methods.php:301
+msgid "UkrPoshta"
+msgstr "Укрпошта"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:299
+#: constants-mrkv-ua-shipping-methods.php:302
+msgid "Works with both domestic and international shipments. Add shipping method, calculate shipping costs, create and manage shipments, both manually and automatically. Get 10% off when creating shipments with our plugin."
+msgstr "Працює з національної та міжнародною доставкою. Створення способів доставки, розрахунок вартості доставки, створення та керування відправленнями. Також отримайте 10% знижки за створені відправлення через АРІ."
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:175
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:421
+#: constants-mrkv-ua-shipping-methods.php:178
+#: constants-mrkv-ua-shipping-methods.php:426
+msgid "Choose the street"
+msgstr "Виберіть вулицю"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:434
+#: constants-mrkv-ua-shipping-methods.php:439
+msgid "Choose the house"
+msgstr "Виберіть будинок"
+
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:248
+#: classes/shipping_methods/mrkv_ua_shipping_translate.php:597
+#: constants-mrkv-ua-shipping-methods.php:562
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:131
+msgid "Postal code"
+msgstr "Поштовий код"
+
+#: templates/settings/methods/template-mrkv-ua-shipping-global.php:32
+#: templates/settings/template-mrkv-ua-shipping-settings.php:53
+msgid "Save"
+msgstr "Зберегти"
+
+#: templates/elements/template-mrkv-ua-shipping-header.php:11
+msgid "Global"
+msgstr "Глобальні налаштування"
+
+#: templates/elements/template-mrkv-ua-shipping-links.php:5
+msgid "Pages:"
+msgstr "Сторінки:"
+
+#: templates/elements/template-mrkv-ua-shipping-links.php:7
+#: templates/elements/template-mrkv-ua-shipping-tabs.php:7
+msgid "Settings"
+msgstr "Налаштування"
+
+#: templates/elements/template-mrkv-ua-shipping-support.php:2
+msgid "Support"
+msgstr "Підтримка"
+
+#: templates/elements/template-mrkv-ua-shipping-support.php:3
+msgid "Having trouble creating a shipment? Feel free to contact our support team."
+msgstr "Щось не вдається? Напишіть в нашу підтримку."
+
+#: templates/elements/template-mrkv-ua-shipping-support.php:4
+msgid "E-mail"
+msgstr "E-mail"
+
+#: templates/elements/template-mrkv-ua-shipping-support.php:5
+msgid "Telegram"
+msgstr "Telegram"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:10
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:10
+msgid "Sender's data"
+msgstr "Дані відправника"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:16
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:16
+msgid "Sender contact person"
+msgstr "Контактна особа відправника"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:72
+msgid "Sender Data Incorrect"
+msgstr "Дані відправника не вірні"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:54
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:98
+msgid "Address from"
+msgstr "Адреса відправки"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:93
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:118
+msgid "Recipient's data"
+msgstr "Дані отримувача"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:101
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:126
+msgid "Firstname"
+msgstr "Імʼя"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:101
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:126
+msgid "Enter the Firstname"
+msgstr "Введіть імʼя"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:108
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:133
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:157
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:353
+msgid "Lastname"
+msgstr "Прізвище"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:108
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:133
+msgid "Enter the Lastname"
+msgstr "Введіть прізвище"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:124
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:82
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:149
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:181
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:404
+msgid "Phone"
+msgstr "Телефон"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:124
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:149
+msgid "Enter the Phone"
+msgstr "Введіть номер телефону"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:92
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:168
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:117
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:193
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:143
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:156
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:343
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:198
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:211
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:422
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:435
+msgid "Recipient"
+msgstr "Отримувач"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:133
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:158
+msgid "Address to"
+msgstr "Адреса отримувача"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:141
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:142
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:166
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:167
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:531
+msgid "Parameters of the shipment"
+msgstr "Параметри відправлення"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:144
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:169
+msgid "Check the correctness of the shipment data, or fill in if necessary"
+msgstr "Перевірте правильність даних відправки або дозаповніть за потреби"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:163
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:188
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:139
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:300
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:339
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:194
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:417
+msgid "Payer of delivery"
+msgstr "Платник за доставку"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:204
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:240
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:476
+msgid "Weight of the shipment, g"
+msgstr "Вага відправлення, г"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:487
+msgid "Length of shipment, cm"
+msgstr "Довжина відправлення, см"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:254
+msgid "Declared cost"
+msgstr "Оціночна вартість"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:264
+msgid "Cash on delivery, UAH"
+msgstr "Оплата при отриманні, грн"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:252
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:275
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:279
+msgid "Maximum number of characters:"
+msgstr "Максимальна кількість знаків:"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:254
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:277
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:281
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:318
+msgid "Description of the shipment"
+msgstr "Опис відправлення"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:254
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:277
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:281
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:318
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:583
+msgid "For example, products for children..."
+msgstr "Наприклад: товари для дітей…"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:23
+msgid "Sender Ref Incorrect"
+msgstr "Ref відправника не вірний"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:33
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:44
+msgid "Choose a sender"
+msgstr "Виберіть відправника"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:70
+msgid "Warehouse Ref Incorrect"
+msgstr "Ref відділення не вірний"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:78
+msgid "flat/office"
+msgstr "квартира/офіс"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:106
+msgid "Address Ref Incorrect"
+msgstr "Ref-ідентифікатор адреси не вірний"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:82
+msgid "Empty data"
+msgstr "Відсутні дані"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:117
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:142
+msgid "Enter the Patronymic"
+msgstr "Введіть по-батькові"
+
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:72
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:72
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:149
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:174
+msgid "Type of shipment"
+msgstr "Тип відправлення"
+
+#: classes/shipping_methods/nova-global/woocommerce/mrkv-ua-shipping-method-nova-global-address.php:74
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:154
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:181
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:387
+msgid "Parcel"
+msgstr "Посилка"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:155
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:182
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:388
+msgid "Pallet"
+msgstr "Палета"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:179
+msgid "Weight of the shipment, kg"
+msgstr "Вага відправлення, кг"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:191
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:216
+msgid "Dimensions of the shipment, cm"
+msgstr "Розміри відправлення, см"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:195
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:220
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:76
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:218
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:412
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:253
+msgid "Length"
+msgstr "Довжина"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:205
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:230
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:86
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:228
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:422
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:263
+msgid "Width"
+msgstr "Ширина"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:215
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:240
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:96
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:238
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:432
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:273
+msgid "Height"
+msgstr "Висота"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:229
+msgid "The total weight of the shipment"
+msgstr "Обʼємна вага відправлення"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:241
+msgid "Number of seats"
+msgstr "Кількість місць"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:259
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:260
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:282
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:283
+msgid "Additional services"
+msgstr "Додаткові послуги"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:262
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:285
+msgid "Use additional services as needed"
+msgstr "Оберіть додаткові послуги"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:267
+msgid "Money transfer"
+msgstr "Грошовий переказ"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:151
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:206
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:430
+msgid "Payer for the cash on delivery function"
+msgstr "Платник за послугу післяплати (комісія за «наложку»)"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:87
+msgid "Sender Phone Incorrect"
+msgstr "Телефон відправника не вірний"
+
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:77
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:77
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:179
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:228
+msgid "STANDARD"
+msgstr "СТАНДАРТ"
+
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta-address.php:78
+#: classes/shipping_methods/ukr-poshta/woocommerce/mrkv-ua-shipping-method-ukr-poshta.php:78
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:180
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:229
+msgid "EXPRESS"
+msgstr "ЕКСПРЕС"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:290
+msgid "In case of failure to deliver"
+msgstr "На випадок не вручення"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:295
+msgid "Return to the sender in 14 calendar days"
+msgstr "Повернути відправнику через 14 днів"
+
+#: templates/orders/mrkv-ua-ship-popup-ukr-poshta.php:297
+msgid "Destroy the shipment"
+msgstr "Знищити відправлення"
+
+#: templates/orders/mrkv-ua-ship-popup.php:4
+#: templates/orders/mrkv-ua-ship-popup.php:57
+#: templates/orders/mrkv-ua-ship-popup.php:77
+msgid "Close"
+msgstr "Закрити"
+
+#: templates/orders/mrkv-ua-ship-popup.php:8
+msgid "Create invoice by Order"
+msgstr "Створити ТТН з Замовлення"
+
+#: templates/orders/mrkv-ua-ship-popup.php:10
+msgid "Check the necessary fields that will be used to create the invoice"
+msgstr "Перевірте чи заповнені необхідні поля для створення ТТН"
+
+#: templates/orders/mrkv-ua-ship-popup.php:61
+msgid "Create invoice Failed by Order"
+msgstr "ТТН не створено з Замовлення"
+
+#: templates/orders/mrkv-ua-ship-popup.php:81
+msgid "Create invoice Completed by Order"
+msgstr "ТТН створено з Замовлення"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:7
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:7
+msgid "Use the list of invoices to get the status, print your orders"
+msgstr "Всі ваші відправлення за останні 30 днів в одному зручному списку: друкуйте, надсилайте, видаляйте масово"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:12
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:12
+msgid "Group actions"
+msgstr "Групові дії"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:23
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:24
+msgid "Print"
+msgstr "Друкувати"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:38
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:29
+msgid "Remove"
+msgstr "Видалити"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:44
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:47
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:35
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:38
+msgid "Search"
+msgstr "Пошук"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:46
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:37
+msgid "invoice number"
+msgstr "номер ТТН"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:171
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:377
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:218
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:442
+msgid "Shipment"
+msgstr "Відправлення"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-sidebar.php:2
+msgid "Statistics of shipments"
+msgstr "Статистика"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-sidebar.php:5
+msgid "Total invoices"
+msgstr "Всього ТТН"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-sidebar.php:11
+msgid "Last status update"
+msgstr "Останнє оновлення статусів"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-sidebar.php:12
+msgid "2022-05-17 06:50:02 (UTC)"
+msgstr "2022-05-17 06:50:02 (UTC)"
+
+#: templates/settings/methods/invoices/mrkv-ua-shipping-sidebar.php:13
+msgid "Update now"
+msgstr "Оновити зараз"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:3
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:2
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:3
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:2
+msgid "Basic settings"
+msgstr "Базові налаштування"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:7
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:314
+msgid "API Key"
+msgstr "API ключ"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:17
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:325
+msgid "API key correct"
+msgstr "API ключ вірний"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:20
+msgid "Not sure where to get the key? Take a look"
+msgstr "Не впевнені де отримати ключ? Гляньте тут"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:20
+msgid "this video"
+msgstr "це відео"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:22
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:330
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:15
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:24
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:35
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:54
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:61
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:70
+msgid "Enter the key..."
+msgstr "Введіть ключ…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:27
+msgid "Sender Settings"
+msgstr "Налаштування відправника"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:28
+msgid "Fill in the data for the sender, which will be used to create shipment"
+msgstr "Заповніть дані відправника"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:37
+msgid "Sender list empty"
+msgstr "Список відправників порожній"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:41
+msgid "Sender list loaded"
+msgstr "Список відправників завантажено"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:62
+msgid "Sender address"
+msgstr "Адреса відправника"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:63
+msgid "Specify the sender's address from which the goods will be sent"
+msgstr "Вкажіть адресу відправника з якою буде забір"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:69
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:88
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:110
+msgid "Enter the first 2-3 letters and wait for the data to load"
+msgstr "Введіть перші 2-3 літери та дочекайтеся підвантаження"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:71
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:364
+msgid "Enter the city..."
+msgstr "Введіть місто…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:83
+msgid "Sending from a branch"
+msgstr "Відправка з відділення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:90
+msgid "Enter the warehouse..."
+msgstr "Введіть склад…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:101
+msgid "Sending from the address"
+msgstr "Відправка з адреси"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:106
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:373
+msgid "Enter the street..."
+msgstr "Введіть вулицю…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:115
+msgid "Enter the house..."
+msgstr "Введіть номер будинку…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:121
+msgid "Apartment / Office"
+msgstr "Квартира / Офіс"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:166
+msgid "If filled in, for cash on delivery, this amount will be deducted from the shipment value"
+msgstr "Якщо заповнено, для післяплати, ця сума буде вирахована з оціночної вартості"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:168
+msgid "Prepayment"
+msgstr "Передоплата"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:172
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:378
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:219
+msgid "Fill in the default shipping data for the shipment"
+msgstr "Заповніть дані відправки по замовчуванню для відправлень"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:177
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:383
+msgid "Type"
+msgstr "Тип"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:189
+msgid "Payment type (Sender-related)"
+msgstr "Тип платежу (для відправника)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:193
+msgid "Cash"
+msgstr "Готівка"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:195
+msgid "Cashless payment for the sender is available only if the contract is signed."
+msgstr "Безготівкова оплата доступна лише для Відправника, який підписав відповідну угоду. Інакше виникне помилка при створенні ТТН."
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:63
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:205
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:399
+msgid "Weight, kg"
+msgstr "Вага, кг"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:73
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:215
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:409
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:250
+msgid "Dimensions, cm"
+msgstr "Розміри, см"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:109
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:251
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:445
+msgid "It is calculated automatically according to the dimensions in the settings."
+msgstr "Розраховується автоматично згідно розмірів в налаштуваннях."
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:111
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:253
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:447
+msgid "Volumetric weight"
+msgstr "Обʼємна вага"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:113
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:255
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:449
+msgid "These standard weight and dimensions apply when products do not have ones of their own"
+msgstr "Стандартні розміри та вага застосовуються у випадку, коли товари в замовленні не мають власних"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:284
+msgid "Click to insert the shortcode:"
+msgstr "Клікніть щоб вставити шорткод:"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:285
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:323
+msgid "Order number"
+msgstr "Номер замовлення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:286
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:324
+msgid "List of products"
+msgstr "Список товарів"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:287
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:325
+msgid "List of goods (with articles and quantity)"
+msgstr "Список товарів (з SKU та кількістю)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:288
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:326
+msgid "List of articles with quantity"
+msgstr "SKU та кількості"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:289
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:327
+msgid "Quantity of goods"
+msgstr "Кількість"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:290
+msgid " Number of positions"
+msgstr " Кількість місць"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:453
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:595
+msgid "Email settings"
+msgstr "Налаштування листа"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:454
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:596
+msgid "Create a custom message that will be sent after creating the shipment"
+msgstr "Створити повідомлення, яке буде відправлене після створення ТТН"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:463
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:605
+msgid "Email subject"
+msgstr "Тема листа"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:463
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:605
+msgid "Enter the subject..."
+msgstr "Введіть тему…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:471
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:613
+msgid "Send automatically"
+msgstr "Надсилати автоматично"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:474
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:616
+msgid "Enable if you want to send an email automatically after a shipment is created"
+msgstr "Ввімкніть щоб надсилати email автоматично після створення замовлення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:483
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:625
+msgid "Email text"
+msgstr "Текст листа"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:483
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:625
+msgid "Enter the email..."
+msgstr "Введіть емейл…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:486
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:628
+msgid "Default email template"
+msgstr "Стандартний шаблон"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:491
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:633
+msgid "Automation Settings"
+msgstr "Налаштування автоматизації"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:492
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:634
+msgid "Connect automation when working with shipments"
+msgstr "Налаштуйте автоматизацію створення ТТН"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:497
+msgid "Payment control"
+msgstr "Контроль оплати"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:515
+msgid "Automatically create shipments"
+msgstr "Автоматично створювати ТТН"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:522
+msgid "Automatically change order status"
+msgstr "Автоматично змінювати статус замовлення при зміні статусу відправлення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:117
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:528
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:7
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:650
+msgid "Checkout settings"
+msgstr "Налаштування чекауту"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:118
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:529
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:8
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:651
+msgid "Customize the output of the plugin fields in relation to your theme"
+msgstr "Налаштуйте вивід полів плагіна на сторінці чекаут"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:126
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:537
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:16
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:659
+msgid "After Payment data"
+msgstr "Після платіжних даних"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:127
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:538
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:17
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:660
+msgid "Before Notes to orders"
+msgstr "Перед примітками до замовлення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:130
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:541
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:20
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:663
+msgid "Select the position of the delivery method fields on the checkout page"
+msgstr "Виберіть розміщення полів способу доставки в чекауті"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:132
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:543
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:22
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:665
+msgid "Position of plugin fields in Checkout"
+msgstr "Розташування полів в чекауті"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:132
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:543
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:581
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:22
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:665
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:703
+msgid "Choose a position"
+msgstr "Виберіть позицію"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:553
+msgid "Enable patronymic"
+msgstr "Увімкнути по-батькові"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:555
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:677
+msgid "Remove the patronymic field from the checkout page"
+msgstr "Не відображати поле «по-батькові»"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:562
+msgid "Patronymic is required"
+msgstr "Поле по-батькові обовʼязкове"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:564
+msgid "Make the middle name field mandatory"
+msgstr "Зробити поле по-батькові обовʼязковим"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:153
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:598
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:43
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:720
+msgid "To keep an error log, enable it in the settings"
+msgstr "Щоб вести лог помилок, ввімкніть це налаштування"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:160
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:605
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:50
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:727
+msgid "Enable debug log"
+msgstr "Ввімкнути debug log"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:162
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:607
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:52
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:729
+msgid "Enable to receive request error logs"
+msgstr "Ввімкніть щоб отримувати логи помилок запитів"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:169
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:614
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:59
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:736
+msgid "Enable debug query"
+msgstr "Ввімкнути debug query"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:171
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:616
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:61
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:738
+msgid "Enable to receive request logs in order notes and log file"
+msgstr "Ввімкніть щоб отримувати логи помилок запитів в примітках замовлень та в лог-файлі"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:180
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:625
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:70
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:747
+msgid "Clear log"
+msgstr "Очистити лог"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:3
+msgid "For the shipping method to work, you need to get API keys from Ukrposhta (conclude an agreement at the branch). Details:"
+msgstr "Щоб спосіб доставки працював коректно, вам потрібні ключі АРІ від Укрпошти (адреси відділень підтягуються автоматично з бази даних Укрпошти, нічого не зберігається у БД сайту), тому укладіть угоду та отримайте ключі у вашого менеджера. Це просто і швидко! Деталі:"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:10
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:23
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:34
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:51
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:60
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:69
+msgid "Find it in an email from your Ukrposhta customer manager"
+msgstr "Цей ключ знайдете в емейлі від вашого менеджера Укрпошти"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:11
+msgid "PRODUCTION BEARER eCom"
+msgstr "PRODUCTION BEARER eCom"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:24
+msgid "PRODUCTION BEARER StatusTracking"
+msgstr "PRODUCTION BEARER StatusTracking"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:35
+msgid "PROD_COUNTERPARTY TOKEN"
+msgstr "PROD_COUNTERPARTY TOKEN"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:33
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:44
+msgid "Test mode"
+msgstr "Тестовий режим"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:52
+msgid "SANDBOX BEARER eCom"
+msgstr "SANDBOX BEARER eCom"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:61
+msgid "SANDBOX BEARER StatusTracking"
+msgstr "SANDBOX BEARER StatusTracking"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:70
+msgid "SAND_COUNTERPARTY TOKEN"
+msgstr "SAND_COUNTERPARTY TOKEN"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:78
+msgid "Domestic settings"
+msgstr "Налаштування доставки по Україні"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:79
+msgid "Data is used in case of missing values when creating a shipment"
+msgstr "Ці дані будуть використовуватися при створенні ТТН, якщо в товарах замовлення будуть відсутні"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:333
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:81
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:337
+msgid "Sender settings"
+msgstr "Налаштування відправника"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:119
+msgid "An individual"
+msgstr "Приватна особа"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:122
+msgid "The choice affects the fields that need to be filled in in the setup"
+msgstr "Вибір впливає на поля, які потрібно заповнити в налаштуванні"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:124
+msgid "The sender represents"
+msgstr "Представник відправника"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:124
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:455
+msgid "Choose a type"
+msgstr "Виберіть тип"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:130
+msgid "The index consists of five numbers"
+msgstr "Індекс містить пʼять цифр"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:131
+msgid "Enter the postal index..."
+msgstr "Введіть поштовий код…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:147
+msgid "Select Sender represents to continue filling in the data"
+msgstr "Виберіть представників відправника, щоб продовжити заповнення даних"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:157
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:353
+msgid "Enter the lastname..."
+msgstr "Введіть прізвище…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:164
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:344
+msgid "Name"
+msgstr "Імʼя"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:164
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:344
+msgid "Enter the name..."
+msgstr "Введіть імʼя…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:173
+msgid "Middlename"
+msgstr "По-батькові"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:173
+msgid "Enter the middlename..."
+msgstr "Введіть по-батькові…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:180
+msgid "Hint: the main format is 0987654321 (without +38)"
+msgstr "Підказка: формат номеру 0981234567 (без +38)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:181
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:404
+msgid "Enter the phone..."
+msgstr "Введіть номер телефону…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:188
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:411
+msgid "Payer"
+msgstr "Платник"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:189
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:412
+msgid "Check the default shipping payer for the shipment"
+msgstr "Перевірте платника за замовчуванням за відправлення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:244
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:481
+msgid "The value entered here will be used to calculate the cost of all shipments. The weight must be specified in grams."
+msgstr "Значення введене тут буде використано для розрахунку вартості всіх відправлень. Вагу потрібно вказувати у грамах."
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:492
+msgid "The value entered here will be used to calculate the cost of all shipments. The length must be specified in centimeters."
+msgstr "Значення введене тут буде використано для розрахунку вартості всіх відправлень. Довжину потрібно вказувати в сантиметрах."
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:284
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:564
+msgid "Sticker format"
+msgstr "Формат стікера"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:288
+msgid "100*100 mm"
+msgstr "100*100 мм"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:289
+msgid "100*100 mm for printing on A4 size"
+msgstr "100*100 мм для друку A4"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:290
+msgid "100*100 mm for printing on A5 size"
+msgstr "100*100 мм для друку A5"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:320
+msgid "Values of shortcodes that are added to the end of the text field when the buttons are pressed"
+msgstr "Натисніть на шорткод щоб додати його в текст"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:322
+msgid "Insert the shortcode:"
+msgstr "Вставити шорткод:"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:328
+msgid "Number of positions"
+msgstr "Кількість місць"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:329
+msgid "Cost"
+msgstr "Вартість"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:295
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:334
+msgid "International shipping settings"
+msgstr "Налаштування міжнародної доставки"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:335
+msgid "Customize international shipping to your needs"
+msgstr "Додати номер ТТН вручну"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:343
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:352
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:363
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:372
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:383
+msgid "The field must be filled in in Latin"
+msgstr "Поле повинно бути заповнене латинкою"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:384
+msgid "House number"
+msgstr "Номер будинку"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:384
+msgid "Enter the house number..."
+msgstr "Введіть номер будинку…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:393
+msgid "Enter the index..."
+msgstr "Введіть індекс…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:443
+msgid "Fill in the default shipping data for the international invoice"
+msgstr "Заповніть дані відправки по замовчуванню для міжнародних відправлень"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:455
+msgid "Type of international shipment"
+msgstr "Тип міжнародного відправлення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:468
+msgid "Category of shipment"
+msgstr "Категорія відправлення"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:468
+msgid "Choose a category"
+msgstr "Виберіть категорію"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:503
+msgid "Global HS code"
+msgstr "Глобальний HS-код"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:503
+msgid "Enter the HS code for all products..."
+msgstr "Введіть HS-код для всіх товарів…"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:505
+msgid "The code of the commodity invoice of foreign economic activity (CN VED) must contain only numbers (from 6 to 10 digits)."
+msgstr "Код ТН ЗЕД може містити лише цифри (від 6 до 10 знаків)."
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:517
+msgid "HS codes in attributes"
+msgstr "HS код з атрибуту"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:517
+msgid "Choose an attribute"
+msgstr "Виберіть атрибут"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:525
+msgid "Track a Banderole?"
+msgstr "Відслідковувати бандероль?"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:528
+msgid "Turn on if you need to track a Banderole in international delivery"
+msgstr "Ввімкніть якщо потрібно відслідковувати бандероль"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:537
+msgid "Bulky parcel"
+msgstr "Громіздка посилка"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:543
+msgid "Air delivery"
+msgstr "Авіадоставка"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:551
+msgid "Courier delivery"
+msgstr "Курʼєрська доставка"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:551
+msgid "(temporarily unavailable)"
+msgstr "(тимчасово недоступно)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:557
+msgid "SMS notification upon arrival"
+msgstr "SMS повідомлення про прибуття"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:561
+msgid "Options affect the shipping cost. Delivery is calculated in the currency specified "
+msgstr "Параметри впливають на вартість доставки. Вартість доставку рахується в валюті, вказаній "
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:561
+msgid "in the Woocommerce settings"
+msgstr "в налаштуваннях WooCommerce"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:569
+msgid "Covering address form (cp71)"
+msgstr "Форма CP71"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:570
+msgid "Customs declaration form (cn22)"
+msgstr "Форма митної декларації CN22"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:571
+msgid "Form for an envelope in the format (c6)"
+msgstr "Форма для конверта (C6)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:572
+msgid "Form for an envelope in (dl) format"
+msgstr "Форма для конверта (DL)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:573
+msgid "Post-it note (100mm x 100mm)"
+msgstr "Post-it note (100мм x 100мм)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:574
+msgid "Form for sending cash on delivery (tfp3)"
+msgstr "Форма для післяплати (TFP3)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:583
+msgid "Description of an international shipment (Latin)"
+msgstr "Опис міжнародного відправлення (латиницею)"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:641
+msgid "Auto-creation of a shipment"
+msgstr "Автостворення ТТН"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:644
+msgid "A shipment will be created after the order is placed"
+msgstr "Накладна буде створена при створенні замовлення"
+
+#: templates/settings/template-mrkv-ua-shipping-settings.php:15
+msgid "Shipping methods"
+msgstr "Способи доставки"
+
+#: templates/settings/template-mrkv-ua-shipping-settings.php:16
+msgid "Activate a shipping method of your choice from the list below. Then go to settings and set them up."
+msgstr "Активуйте спосіб доставки зі списку нижче та переходьте до налаштувань."
+
+#. Plugin Name of the plugin
+#: mrkv-ua-shipping.php
+msgid "Morkva UA Shipping"
+msgstr "Morkva UA Shipping"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:587
+msgid ""
+"The following words are not allowed in the name of the shipment in English:\n"
+"                BRYUKI, ACCESSEROISE, ACCESSORIES, GIFT, GIFT BOX, GIFTS, HANDMADE GIFT, KOSTYUM, KURTKA,\n"
+"                ODEZHDA, PODAROK, PRESENT, PREZENT, SHAPKA, SOLDATYKY, SOUVENIR, SOUVENIR SET, SOUVENIRS,\n"
+"                SUVENIER, SUVENIR, TAINA, XYDI, Other, item, cadeau, or only numbers (for example, 963258).\n"
+"                The length should not exceed 32 characters."
+msgstr ""
+"Наступні слова заборонені до використання:\n"
+"                BRYUKI, ACCESSEROISE, ACCESSORIES, GIFT, GIFT BOX, GIFTS, HANDMADE GIFT, KOSTYUM, KURTKA,\n"
+"                ODEZHDA, PODAROK, PRESENT, PREZENT, SHAPKA, SOLDATYKY, SOUVENIR, SOUVENIR SET, SOUVENIRS,\n"
+"                SUVENIER, SUVENIR, TAINA, XYDI, Other, item, cadeau, або лише цифри (наприклад, 963258).\n"
+"                Довжина не повинна перевищувати 32 знаки."
+
+#. Description of the plugin
+#: mrkv-ua-shipping.php
+msgid "2-in-1: Nova Poshta and Ukrposhta delivery services. Create shipping methods and shipments easily"
+msgstr "2 в 1: Нова Пошта та Укрпошта в одному плагіні. Способи доставки, створення ТТН та робота з відправленнями"
+
+#. Author of the plugin
+#: mrkv-ua-shipping.php
+msgid "MORKVA"
+msgstr "MORKVA"
+
+#: templates/orders/mrkv-ua-ship-popup-nova-poshta.php:269
+#: templates/settings/methods/invoices/mrkv-ua-shipping-nova-poshta.php:62
+#: templates/settings/methods/invoices/mrkv-ua-shipping-ukr-poshta.php:53
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:152
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:166
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:461
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:473
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:481
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:499
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:517
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:524
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:207
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:343
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:352
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:363
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:372
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:383
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:392
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:403
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:418
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:431
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:453
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:466
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:477
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:488
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:502
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:515
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:527
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:532
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:565
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:581
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:603
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:615
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:623
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:643
+msgid "Only in the Pro version"
+msgstr "Тільки у версії Pro"
+
+#. Plugin URI of the plugin
+#: mrkv-ua-shipping.php
+msgid "https://morkva.co.ua/product-category/plugins/"
+msgstr "https://morkva.co.ua/product-category/plugins/"
+
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-global.php:152
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-nova-poshta.php:597
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-rozetka-delivery.php:42
+#: templates/settings/methods/shipping_fields/mrkv-ua-shipping-ukr-poshta.php:719
+msgid "Debug Log"
+msgstr "Журнал налагодження"
