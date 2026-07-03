@@ -1,0 +1,22 @@
+{
+    "shop_name": "Gadgeto",
+    "company": "Gadgeto",
+    "site_url": "https://gadgeto.com.ua",
+
+    "input_file": "../woocommerce_export.csv",
+    "output_file": "rozetka.xml",
+
+    "currency": "UAH",
+
+    "export_only_published": true,
+    "export_only_in_stock": false,
+
+    "default_stock": 100,
+
+    "use_sale_price": true,
+
+    "max_images": 15,
+
+    "create_log": true,
+    "create_errors_file": true
+}

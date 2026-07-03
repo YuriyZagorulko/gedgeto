@@ -1,0 +1,6624 @@
+{
+    "+12V1": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "+12V2": {
+        "count": 272,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "+12V3": {
+        "count": 262,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "+12V4": {
+        "count": 266,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "+3.3V": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "+5V": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "+5Vsb": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "-12V": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "3.5 мм (mini-jack)": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "3G/4G": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "4+4 pin CPU": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "4-pin CPU": {
+        "count": 264,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "6.5 мм (jack)": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "8-pin CPU": {
+        "count": 264,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Adaptive Fast Charging (AFC)": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "AirPlay": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Android": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Audio": {
+        "count": 5078,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Beamforming": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Bluetooth": {
+        "count": 7560,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "CAS Latency (CL)": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "CF": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Chrome OS": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Chromecast": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Coaxial": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "D-Sub": {
+        "count": 5235,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "DVI": {
+        "count": 5536,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Display Port": {
+        "count": 6288,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "DisplayPort": {
+        "count": 495,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ethernet": {
+        "count": 249,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ethernet RJ45": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "FM-приймач": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Fast Charge": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Fast Charge Huawei (FCP)": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Fast Ethernet (10/100 Мбіт/с)": {
+        "count": 415,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Floppy": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Gigabit Ethernet (10/100/1000 Мбіт/с)": {
+        "count": 415,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Gigabit Ethernet (10/100/1000/10000 Мбіт/с)": {
+        "count": 415,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Gigabit Ethernet (10/100/1000/2500 Мбіт/с)": {
+        "count": 414,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "HDMI": {
+        "count": 6783,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "HDMI ARC": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "IOPS (читання/запис)": {
+        "count": 121,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "IOS": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "IPTV": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "IrDA": {
+        "count": 109,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Kensington Lock": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "LAN": {
+        "count": 101,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "LAN (RJ-45)": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Linux": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "M.2": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "MMC": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "MTBF": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "MU-MIMO": {
+        "count": 323,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Mac OS": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Memory Stick": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Mini-PCIe": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Molex": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "NFC": {
+        "count": 233,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "NLO (робота без навантаження)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "OCP (захист від перевантаження через струм)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "OPP/OLP (захист від перевантаження)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "OTP (захист від перегрівання)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "OVP (захист від підвищення напруги в мережі)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 16pin (Gen 5)": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 16x": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 1x": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 4x": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 6+2pin": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 6pin": {
+        "count": 264,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 8pin": {
+        "count": 264,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PCI-E 8x": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PFC (Power Factor Correction)": {
+        "count": 267,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PS/2": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PS/2 порти": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PoE In / PoE Out": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Power Delivery": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "PowerIQ": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Programmable Power Supply (PPS)": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "QSFP": {
+        "count": 299,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "QSFP+": {
+        "count": 302,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "QSFP28": {
+        "count": 284,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Qi": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Quick Charge": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "RAID 0": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "RAID 1": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "RAID 10": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "RAID 5": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "RCA": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "RS-232 (COM)": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "S/PDIF": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SATA": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SCP (захист від короткого замикання)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SD / USB-порт": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SD/SDHC/SDXC": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SFP": {
+        "count": 416,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SFP+": {
+        "count": 302,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SFP28": {
+        "count": 285,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SIP (захист від стрибків струму та напруги)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Smart TV": {
+        "count": 122,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1150": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1151": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1155": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1156": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1200": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1366": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1700": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1851": {
+        "count": 326,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 1954": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 2011": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 2011-3": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 2066": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket 775": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket AM1": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket AM2": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket AM2+": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket AM3": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket AM3+": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket AM4": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket AM5": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket FM1": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket FM2": {
+        "count": 353,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket FM2+": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket SP3": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket TR4": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Socket TRX4": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "SuperCharge (SCP)": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "TBW (ресурс записів)": {
+        "count": 121,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Thunderbolt 4": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Thunderbolt 5": {
+        "count": 794,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "U.2": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB": {
+        "count": 976,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB 2.0": {
+        "count": 11843,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB 3.0 / 3.1 Gen 1": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB 3.2 Gen 1 (USB 3.0/3.1 Gen 1)": {
+        "count": 6288,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB 3.2 Gen 2 (USB 3.1/3.1 Gen 2)": {
+        "count": 6288,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB 3.2 Gen 2x2": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB 3.x": {
+        "count": 5077,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB 3.х": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB Type-A": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB Type-C": {
+        "count": 6176,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB-порт": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB-приймач": {
+        "count": 648,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB-приймач у комплекті": {
+        "count": 377,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB-ресивер": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB2.0": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB2.0/eSATA": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB3.0": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "USB4": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "UVP (захист від зниження напруги в мережі)": {
+        "count": 259,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "VESA": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "VGA": {
+        "count": 123,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "VGA (D-Sub)": {
+        "count": 1425,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "VPN": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Vooc": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "WAN-порт": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "WPS": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Wi-Fi": {
+        "count": 7148,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Wi-Fi / Bluetooth": {
+        "count": 122,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Windows": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "XD": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "XLR / TRS / TS": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "XQD": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "micro USB": {
+        "count": 34,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "microSD/microSDHC/microSDXC": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "microUSB": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "mini USB": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "miniSD/miniSDHC/miniSDXC": {
+        "count": 91,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ємність": {
+        "count": 43,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ємність HDD накопичувача": {
+        "count": 92,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ємність SSD накопичувача": {
+        "count": 92,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ємність аккумулятору": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ємність акумулятора": {
+        "count": 585,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ємність акумулятору": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ємність батареї": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ігри": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ігрова": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ігрові технології": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ідентифікація відбитка пальця": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Індикатор активності": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інтерфейс": {
+        "count": 545,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Інтерфейс SSD": {
+        "count": 4721,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інтерфейс М.2": {
+        "count": 146,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інтерфейс вихідний": {
+        "count": 19,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Інтерфейс вхідний": {
+        "count": 14,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Інтерфейс накопичувача": {
+        "count": 61,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Інтерфейс передачі даних": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інтерфейс підключення": {
+        "count": 438,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Інтерфейс підключення відеокарти": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інтерфейси": {
+        "count": 227,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інтерфейсний роз'єм": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інтерфейсні роз'єми, наявність LCD дисплея, кард-рідера": {
+        "count": 51,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Інше": {
+        "count": 649,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інші поверхні друку": {
+        "count": 141,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інші порти": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Інші інтерфейси": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Їстівні": {
+        "count": 12,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автовимкнення": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автовідповідач": {
+        "count": 10,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автоматична подача документів (ADF)": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автоматичне подавання": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автоматичний двосторонній друк": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автомобільне кріплення": {
+        "count": 67,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автономність": {
+        "count": 2,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автоподавання": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Автостарт/стоп": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Адаптер у комплекті": {
+        "count": 48,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Акумуляторна батарея": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Антена": {
+        "count": 2,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Антиблікові": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Аудіо": {
+        "count": 93,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Аудіо роз'єми": {
+        "count": 482,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Аудіо формати": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Аудіо-порт": {
+        "count": 5133,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Аудіо-роз'єм 3.5 мм": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Аудіороз'єм": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Багатоканальний звук": {
+        "count": 5133,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Базова частота процесора": {
+        "count": 92,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Батарея": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Без шкідливих речовин": {
+        "count": 12,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Безгвинтове кріплення": {
+        "count": 701,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Бездротова зарядка": {
+        "count": 382,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Безрамковий дисплей": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Безрамковий монітор": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Блок живлення": {
+        "count": 4986,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Буферизація": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Бюджет PoE": {
+        "count": 303,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Бічна панель (опція)": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вага": {
+        "count": 5944,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вага без упаковки": {
+        "count": 44,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Вага загальна": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вага клавіатури": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вага миші": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вбудована аудіосистема": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вбудована камера": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вбудована пам'ять": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вбудований СБПЧ": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вбудований динамік": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вбудовані програми": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Веб-камера": {
+        "count": 1247,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Версія HDMI": {
+        "count": 380,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Версія PD": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Версія PowerIQ": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Версія QC": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Версія USB": {
+        "count": 942,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Версія ОС": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Верхня панель (опція)": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вес": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вигнутий екран": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вид": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вид аксесуара": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вид коннектора/кабеля": {
+        "count": 7,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Визначення нахилу": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Визначення номера": {
+        "count": 10,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Використання": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вимикач": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Випромінювання": {
+        "count": 8,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Виробник": {
+        "count": 400,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Виробник ОЗП": {
+        "count": 4985,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Виробник блоку живлення": {
+        "count": 36,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Виробник відеокарти": {
+        "count": 6149,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Виробник графічного процесора": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Виробник графічного чіпа": {
+        "count": 4746,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Виробник материнської плати": {
+        "count": 4985,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Виробник процесора": {
+        "count": 6141,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Виробник чипсета": {
+        "count": 1,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Висота": {
+        "count": 447,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Висота зчитування пера": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Висота системи охолодження": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихід USB1": {
+        "count": 282,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихід USB2": {
+        "count": 273,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихід USB3": {
+        "count": 272,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихід USB4": {
+        "count": 271,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихід USB5": {
+        "count": 271,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихід USB6": {
+        "count": 271,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихідна напруга": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихідна потужність": {
+        "count": 128,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вихідний струм": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Внутрішня пам'ять": {
+        "count": 652,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Внутрішня тактова частота (ГГц)": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Водонепроникний": {
+        "count": 887,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Волого-, пилостійкість": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вологозахист": {
+        "count": 177,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вологостійкість": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вологостійкість клавіатури": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Всепогодний корпус": {
+        "count": 118,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Встановлена ОС": {
+        "count": 387,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Встановлення": {
+        "count": 15,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Встановлені вентилятори на бічній панелі": {
+        "count": 448,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Встановлені вентилятори на верхній панелі": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Встановлені вентилятори на задній панелі": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Встановлені вентилятори на нижній панелі": {
+        "count": 380,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Встановлені вентилятори на передній панелі": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Входить до комплекту": {
+        "count": 427,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вхідна напруга": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Віддалене управління": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Відео порти": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Відключення ножів": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Відновлена": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Відновлений": {
+        "count": 58,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Відстань між затискачами": {
+        "count": 67,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Відстань передачі даних": {
+        "count": 25,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Вік": {
+        "count": 12,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Г-подібний": {
+        "count": 942,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити": {
+        "count": 6706,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити (ВхШхГ)": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити (Д*Ш*В)": {
+        "count": 50,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Габарити (ШхВхГ)": {
+        "count": 521,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити (ШхГхВ)": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити загальні": {
+        "count": 82,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити клавіатури": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити миші": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити сабвуфера": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити сателітів": {
+        "count": 85,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габарити, мм": {
+        "count": 342,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Габариты": {
+        "count": 34,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Гаряче ламінування": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Геймерська": {
+        "count": 51,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Геймерські": {
+        "count": 172,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Гель": {
+        "count": 26,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Глибина": {
+        "count": 389,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Глибина кольору вхід / вихід (колір)": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Глибина кольору вхід / вихід (сірий)": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Глибина перфорації": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Графічний процесор": {
+        "count": 126,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Графічний чіп": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Дальність передачі": {
+        "count": 20,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Дальність передачі даних": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Двостороннє сканування": {
+        "count": 11,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Декодери": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Денне навантаження": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Детектор руху": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Джерело живлення": {
+        "count": 384,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Дисплей": {
+        "count": 204,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для геймерів": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для комп'ютерів": {
+        "count": 121,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для магнітних тримачів": {
+        "count": 887,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для моніторів з підтримкою роздільної здатності": {
+        "count": 4758,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для ноутбуків": {
+        "count": 121,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для планшетів із діагоналлю": {
+        "count": 7,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для процесорів": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Для ігор": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина": {
+        "count": 631,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина відеокарти": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина кабелю": {
+        "count": 766,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина кабеля": {
+        "count": 1396,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина рулону": {
+        "count": 34,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина сполучного кабелю": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина у складеному вигляді": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Довжина хвилі": {
+        "count": 20,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Додаткова інформація": {
+        "count": 57,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Додаткове живлення": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Додатково": {
+        "count": 100,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Додаткові дані": {
+        "count": 1671,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Додаткові клавіші": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Додаткові режими роботи": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Додаткові роз'єми": {
+        "count": 392,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Документація": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Дополнительно": {
+        "count": 35,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Друк": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Друк без полів": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Друк із Cloud": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Друк із USB-накопичувачів": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Друк із карток пам'яті": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Друк із мобільних пристроїв": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діагональ": {
+        "count": 30,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діагональ дисплея": {
+        "count": 123,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діагональ екрану": {
+        "count": 2609,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діагональ пристрою": {
+        "count": 67,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діаметр": {
+        "count": 12,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діаметр вентилятора": {
+        "count": 588,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діаметр динаміків сабвуфера": {
+        "count": 83,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діаметр динаміків сателітів": {
+        "count": 83,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Діапазон частот": {
+        "count": 233,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Екранування": {
+        "count": 39,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Електрична провідність": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Елемент живлення пера": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Енергоспоживання": {
+        "count": 285,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ергономічна": {
+        "count": 650,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Живлення": {
+        "count": 520,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Живлення від акумулятора": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Живлення клавіатури": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Живлення миші": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "З малюнком/візерунком": {
+        "count": 1564,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "З підставкою": {
+        "count": 887,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Загальна кількість кнопок": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Загальна кількість портів": {
+        "count": 410,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Загальний об'єм пам`яті": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Задня панель (опція)": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Запис BD-R/RE": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Запис CD-R/RW": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Запис DVD-R/RW": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Застосування": {
+        "count": 8,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Застібка": {
+        "count": 584,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захисна шторка": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист від вологи та пилу": {
+        "count": 109,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист від короткого замикання": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист від перегріву": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист від перезапису": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист від перезаряду": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист від перенапруги": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист від пилу і вологи": {
+        "count": 382,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Захист паролем": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Зміна масштабу при скануванні": {
+        "count": 140,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Змінні наконечники": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Знищення компакт-дисків": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Знищення паперу": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Знищення платіжних карток": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Знищення скоб/скріпок": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Знімання в темряві": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Зовнішні антени": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Зовнішні кармани": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Зчитування BD-R/RE/ROM": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Зчитування CD-R/RW/ROM": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Зчитування DVD-R/RW/ROM": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "ККД": {
+        "count": 262,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "КПД": {
+        "count": 30,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Кабель": {
+        "count": 300,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кабель у комплекті": {
+        "count": 285,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кардридер": {
+        "count": 1698,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кардрідер": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Категорія": {
+        "count": 176,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Категорія LTE": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Керування": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кеш L1": {
+        "count": 64,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кеш L2": {
+        "count": 64,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кеш L3": {
+        "count": 64,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Клавіатура та миша в комплекті": {
+        "count": 92,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Клас швидкості": {
+        "count": 48,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Клас швидкості відео": {
+        "count": 45,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кнопка знімання на камері": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кодеки": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Коефіцієнт посилення антени": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Колесо прокрутки": {
+        "count": 656,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Количество в упаковке": {
+        "count": 30,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Количество портов": {
+        "count": 11,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Количество/тип вентиляторов": {
+        "count": 30,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Колір": {
+        "count": 15229,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Колір клавіатури": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Колір корпусу": {
+        "count": 504,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Колір корпусу/лицьової панелі/вставок": {
+        "count": 52,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Колір крильчатки": {
+        "count": 249,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Колір лінз": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Колір оправи": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Колір свитчів": {
+        "count": 7,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Комбо порт GE/SFP": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Комбінований слот": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Комплект": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Комплект поставки": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Комплект постачання": {
+        "count": 446,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Конектор (роз'єм), pin": {
+        "count": 101,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Конектори": {
+        "count": 1258,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Консольний порт": {
+        "count": 512,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Конструкція": {
+        "count": 67,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Конструкція антен": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Контрастність": {
+        "count": 301,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Контролер": {
+        "count": 148,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Контроль підсвічування": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Конференц-зв'язок": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Концентратор USB": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Корпус": {
+        "count": 4720,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Корпус клавіатури": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Коэффициент мощности - способ управления": {
+        "count": 30,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Кріплення": {
+        "count": 50,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кут обертання": {
+        "count": 67,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кут огляду": {
+        "count": 314,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість": {
+        "count": 58,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість HDD": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість SIM-карт": {
+        "count": 496,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість SIP акаунтів": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість USB 3.2 Gen 1 (USB 3.0/3.1 Gen 1)": {
+        "count": 93,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість USB 3.2 Gen 2 (USB 3.1/3.1 Gen 2)": {
+        "count": 93,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість USB портів": {
+        "count": 119,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість USB-портів": {
+        "count": 282,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість USB2.0": {
+        "count": 93,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість WAN-портів": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість антен": {
+        "count": 212,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість байт на сектор": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість в упаковці": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість валів": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість вентиляторів": {
+        "count": 504,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість виходів USB2.0": {
+        "count": 59,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість виходів USB3.0": {
+        "count": 59,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість встановлених вентиляторів": {
+        "count": 452,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість встановлених планок ОЗП": {
+        "count": 4986,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість встановленних вентиляторів": {
+        "count": 4720,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість відсіків 2.5\"": {
+        "count": 449,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість відсіків 2.5\"/ 3.5\"": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість відсіків 3,5/5.25\"": {
+        "count": 50,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Кількість відсіків 3.5\"": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість відсіків 5.25\"": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість градацій сірого": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість жил": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість займаних слотів": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість знищуваних аркушів за раз": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість каналов": {
+        "count": 3,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Кількість каналів": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість каналів пам'яті": {
+        "count": 209,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість карток в упаковці": {
+        "count": 45,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість клавіш": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість клавіш клавіатури": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість кнопок": {
+        "count": 657,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість кнопок миші": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість колонок": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість кольорів": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість комірок": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість користувачів": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість листів в упаковці": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість ліній": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість мегапікселів веб-камери": {
+        "count": 45,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість модулів у комплекті": {
+        "count": 168,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість наконечників у комплекті": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість основних камер": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість пар": {
+        "count": 39,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість портов": {
+        "count": 2,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Кількість портів": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість портів Ethernet": {
+        "count": 2,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість портів LAN": {
+        "count": 281,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість портів SFP/SFP+": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість портів SFP\\SFP+": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість портів з підтримкою PoE": {
+        "count": 302,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість потоків": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість програмованих клавіш": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість програмованих кнопок (ExpressKey)": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість підтримуємих моніторів": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість роз'ємів": {
+        "count": 198,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість розеток": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість слотів пам'яті": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість смуг": {
+        "count": 83,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість у комплекті": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість у коробці, шт": {
+        "count": 35,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Кількість у наборі": {
+        "count": 7,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість у ящику, шт": {
+        "count": 63,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Кількість ядер": {
+        "count": 388,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Кількість ядер процесора": {
+        "count": 6296,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ламінування світлин": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Листів у пачці": {
+        "count": 34,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Лоток для приладдя": {
+        "count": 15,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Лінійка": {
+        "count": 4834,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Лінійка пам'яті": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Магнітний роз'єм": {
+        "count": 563,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна висота кулера CPU": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна висота процесорного кулера": {
+        "count": 51,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Максимальна довжина": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна довжина блока живлення": {
+        "count": 90,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна довжина відеокарти": {
+        "count": 502,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Максимальна діагональ екрану": {
+        "count": 197,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна площа сканування": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна потужність": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна роздільна здатність": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна сила струму": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна сумарна потужність навантаження": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна товщина палітурки": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна товщина перфорації": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна товщина плівки": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна частота ЦАП (стерео)": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна частота кадрів відео": {
+        "count": 45,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна частота пам'яті": {
+        "count": 209,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна швидкість LAN портів": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна швидкість запису": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна швидкість обертання": {
+        "count": 342,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна швидкість обертів": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальна швидкість читання": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальная диагональ устройства": {
+        "count": 62,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальне енергоспоживання": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальний TDP (для ЦП і відеокарт)": {
+        "count": 341,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальний об'єм оперативної пам'яті": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальний обсяг підтримуваної SD-карти": {
+        "count": 109,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальний рівень шуму": {
+        "count": 59,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальний рівень шуму (дБ)": {
+        "count": 342,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Максимальний формат": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал": {
+        "count": 2894,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал корпуса": {
+        "count": 345,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал корпусу": {
+        "count": 2721,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Матеріал корпусу сабвуфера": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал корпусу сателітів": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал лінз": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал наконечника": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал оправи": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Матеріал радіатора": {
+        "count": 404,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Матеріал рамки": {
+        "count": 15,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Менеджмент кабелей": {
+        "count": 19,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Мережевий адаптер (LAN)": {
+        "count": 5133,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Металеве обплетення": {
+        "count": 944,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Метод нагріву": {
+        "count": 16,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Метраж": {
+        "count": 38,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Мова інтерфейсу": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Модель відеокарти": {
+        "count": 6241,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Модель книги": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Модель процесора": {
+        "count": 6242,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Модель інтегрованої графіки": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Модульне підключення": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Можливість гарячої заміни HDD": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Можливість кріплення до багажної сумки": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Можливість монтажу у стійку": {
+        "count": 302,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Можливість підключення зовнішніх LTE антен": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Монтаж": {
+        "count": 114,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Мощность": {
+        "count": 30,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Мікрофон": {
+        "count": 137,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Мікрофібра": {
+        "count": 28,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Мінімальна довжина": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Мінімальна частота пам'яті": {
+        "count": 146,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Місткість батареї": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Місткість кошика": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Місткість лотка ADF": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Місткість накопичувача": {
+        "count": 65,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Місця для вентиляторів": {
+        "count": 43,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "На бічній панелі": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "На верхній панелі": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "На задній панелі": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "На нижній панелі": {
+        "count": 382,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "На передній панелі": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Навантаження": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Навігаційна система": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Навігація": {
+        "count": 369,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Накопичувач": {
+        "count": 9,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Напрацювання на відмову": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Напруга": {
+        "count": 20,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Напруга живлення": {
+        "count": 378,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність HDMI": {
+        "count": 122,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність NFC": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність RGB": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність аудіо роз'єму 3.5 мм": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність бокового вікна": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність дисплея": {
+        "count": 524,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність зарядного пристрою / кабеля": {
+        "count": 382,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність кабеля живлення": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність клавіатури": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність кулера": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність малюнка/візерунка": {
+        "count": 584,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність навушників": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність підсвічування": {
+        "count": 1489,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність підсвічування екрану": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність підсвічування клавіатури": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність підставки": {
+        "count": 584,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність рамки": {
+        "count": 698,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність розгону (ОС)": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність стілусу": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність чохла / захисного скла": {
+        "count": 124,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наявність чохла / захисного скла(плівки) / стилуса": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Наяність NFC": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Нижня панель (опція)": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Номінальна напруга": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Номінальний струм": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об `єм": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єкти захисту": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм буфера": {
+        "count": 70,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм вбудованої пам'яті": {
+        "count": 496,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм жорсткого диска": {
+        "count": 35,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм накопичувача": {
+        "count": 121,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм одного модуля": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм оперативної пам'яті": {
+        "count": 6351,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм пам'яти": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм пам'яті": {
+        "count": 284,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм пам'яті відеокарти": {
+        "count": 5087,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Об'єм/маса": {
+        "count": 265,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Обсяг HDD": {
+        "count": 6141,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Обсяг SSD": {
+        "count": 6141,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Обсяг eMMC / UFS": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Обсяг друку на місяць": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Обсяг пам'яті": {
+        "count": 48,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Обсяг пам'яті відеокарти": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Окремий слот для карти пам'яті": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Оперативна пам'ять": {
+        "count": 514,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Операційна система": {
+        "count": 6249,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Оптична роздільна здатність": {
+        "count": 11,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Оптична щільність": {
+        "count": 8,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Оптичний привод": {
+        "count": 1256,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Оптичний привід": {
+        "count": 4670,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Опір": {
+        "count": 8,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Орієнтація": {
+        "count": 734,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Основна камера": {
+        "count": 496,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Особливості": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Отвір для підвішування": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Охолодження": {
+        "count": 286,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Охолодження процесора": {
+        "count": 4628,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пакування": {
+        "count": 12,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пам'ять": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пам'ять телефонних номерів": {
+        "count": 10,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Перевірка та корекція помилок (ECC)": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Перевірка і корекція помилок (ECC)": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Передня панель (опція)": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Переріз": {
+        "count": 43,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Перо": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Перфорований корпус": {
+        "count": 650,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пиловий фільтр": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Плаский кабель": {
+        "count": 943,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Платформа": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Площа покриття": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Поверхня": {
+        "count": 15,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Поверхня екрану": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Поворот на 360 градусів": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Поворотний екран (Pivot)": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Повітряний потік": {
+        "count": 590,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Повітрянний потік": {
+        "count": 59,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Покоління процесорів AMD Ryzen": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Покоління процесорів Intel": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Покриття": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Покриття екрану": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Поляризація": {
+        "count": 8,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Попередньо встановлені вентилятори": {
+        "count": 47,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Порт підключення": {
+        "count": 26,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Портативні": {
+        "count": 172,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти 10/100 Мбіт/с": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти 10/100/1000 Мбіт/с": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти 100/1000/2500 Мбіт/с": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти 10GbE SFP+": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти FXS": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти HDMI": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти LifeLine": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти RJ-11": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти RJ-9": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти SFP+": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти USB": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти eSATA": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти виходу": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Порти керування": {
+        "count": 118,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Потужність": {
+        "count": 392,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Потужність БЖ": {
+        "count": 92,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Потужність аудіосистеми": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Потужність блоку живлення": {
+        "count": 542,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Потужність заряджання": {
+        "count": 382,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Потужність сабвуфера": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Потужність сателітів": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Призначення": {
+        "count": 6006,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Призначення вентилятора": {
+        "count": 40,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Призначення роутера": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Примітка": {
+        "count": 15,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Провідник": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Програмовані кнопки": {
+        "count": 649,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пропускна спроможність": {
+        "count": 20,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Протиударний": {
+        "count": 994,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Процесор": {
+        "count": 514,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пріоритезація трафіку (QoS)": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пульт ДК": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Пульт ДУ": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підключення": {
+        "count": 130,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підключення по Bluetooth": {
+        "count": 734,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підключення по PS/2": {
+        "count": 733,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підключення по USB": {
+        "count": 735,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підключення по USB Type-C": {
+        "count": 733,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підключення по радіоканалу": {
+        "count": 650,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підключення по радіоканалу (USB-ресивер)": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підсвічування": {
+        "count": 6463,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підсвічування / Індикація": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підсвічування дисплея": {
+        "count": 10,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підсвічування клавіатури": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підсвічування клавіш": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підсвічування миші": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підставка": {
+        "count": 15,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підставка / чохол для пера": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підставка для монітора": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка 3G / 4G / 5G": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка 3G/4G/LTE (cлот для SIM-карти)": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка AMD CrossFireX": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка AirPrint": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка BTF (Back-Connect)": {
+        "count": 53,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка Bluetooth": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка MMX": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка Mesh": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка Multi-touch": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка NFC": {
+        "count": 1161,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка NVIDIA SLI": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка NVMe": {
+        "count": 121,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка OTG": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка PoE": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка PoE / PoE+ / PoE++": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка RAID": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка SD-карти": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка SD/TF-карти": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка SSE": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка SSE2": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка SSE3": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка SSE4": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка ОС": {
+        "count": 303,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка РоЕ": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка СНБЧ": {
+        "count": 143,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка гарячої заміни": {
+        "count": 38,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Підтримка еSim": {
+        "count": 122,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка картки пам'яті": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка протоколу NVMe": {
+        "count": 26,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка профілю AMD Expo": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка профілю Intel XMP": {
+        "count": 166,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка процесорів": {
+        "count": 340,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримка технологій": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримувані 3D API (DirectX, OpenGL)": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Підтримувані технології": {
+        "count": 5029,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Радіоінтерфейс (бездротовий модуль)": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Радіус дії": {
+        "count": 1064,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Раз'єми на задній панелі": {
+        "count": 9,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Разъемы": {
+        "count": 23,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Реверс": {
+        "count": 50,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Регульований знімний плечовий ремінь": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Регулювання ваги": {
+        "count": 650,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Регулювання глибини перфорації": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Регулювання обертів": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Регулювання по висоті": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Регулювання температури": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Редакція Windows": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Режим роботи пристрою": {
+        "count": 113,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рекомендована кількість сторінок на місяць": {
+        "count": 139,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рекомендована потужність блоку живлення": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ресурс": {
+        "count": 74,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ресурс картриджа": {
+        "count": 321,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ресурс чорно-білого картриджа у комплекті": {
+        "count": 140,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Робоча напруга": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Робоча температура": {
+        "count": 75,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм": {
+        "count": 435,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм 1": {
+        "count": 1151,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм 2": {
+        "count": 1152,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм SATA": {
+        "count": 147,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм для зарядного пристрою": {
+        "count": 107,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм для навушників": {
+        "count": 107,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм для процесора": {
+        "count": 51,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Роз'єм додаткового живлення на платі": {
+        "count": 3,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм живлення": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм кабеля": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єм управління підсвічуванням": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єми": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єми USB-C": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єми USB-А": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роз'єми на передній панелі": {
+        "count": 9,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розблокований множник": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розблокування за обличчям": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розблокування по обличчю": {
+        "count": 122,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розгін оперативної пам’яті": {
+        "count": 110,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розгін процесора": {
+        "count": 110,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність": {
+        "count": 90,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність дисплея": {
+        "count": 369,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність друку": {
+        "count": 158,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність екрану": {
+        "count": 1675,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність миші": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність при копіюванні": {
+        "count": 142,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність сенсора": {
+        "count": 657,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Роздільна здатність сканера оптична": {
+        "count": 158,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розкладка": {
+        "count": 389,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розкладка клавіатури": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розмір": {
+        "count": 695,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розмір (ВхШхГ)": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розмір SIM-карти": {
+        "count": 107,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розмір робочої поверхні": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розмір фрагментів": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розміри": {
+        "count": 931,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розміри (ШхВхГ)": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розміри вентилятора": {
+        "count": 62,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розміри вентилятора, мм": {
+        "count": 379,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Розміри внутрішні, мм": {
+        "count": 197,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розміри зовнішні, мм": {
+        "count": 197,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розміри поверхні": {
+        "count": 15,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розміри, мм": {
+        "count": 28,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Розміщення": {
+        "count": 19,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розпізнавання обличчя": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розрядність": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розрядність ЦАП": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розташування блоку живлення": {
+        "count": 448,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Розташування портів": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рукавичка": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ручка для транспортування": {
+        "count": 15,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рівень безпеки": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рівень керування": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рівень управління": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рівень чутливості пера": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рівень шуму": {
+        "count": 606,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Рівень шуму, дБ": {
+        "count": 78,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Рівні чутливості до натиску": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "СOM": {
+        "count": 5133,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сабвуфер": {
+        "count": 73,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сенсорне кільце Touch Ring": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сенсорний": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сенсорний дисплей": {
+        "count": 157,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сенсорний екран": {
+        "count": 1248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Серветка у комплекті": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Серветки": {
+        "count": 28,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Середній час безвідмовної роботи": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Середній час пошуку": {
+        "count": 57,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сертификаты": {
+        "count": 22,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Сертифіковані лінзи": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Серія": {
+        "count": 2095,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Серія AMD": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Серія NVIDIA": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Серія процесора": {
+        "count": 6243,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Система охолодження": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Системні вимоги": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сканер відбитків пальців": {
+        "count": 122,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сканер відбитків пальців на екрані": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сканер відбитків пальців на корпусі": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сканер сітківки ока": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Слайд-адаптер": {
+        "count": 11,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Словники": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Слоти карт розширення": {
+        "count": 492,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Слоти розширення": {
+        "count": 9,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сокет": {
+        "count": 211,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Спалах основної камери": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Споживана потужність": {
+        "count": 262,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Споживана потужність (в роботі)": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Споживана потужність в режимі запису/читання": {
+        "count": 61,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Споживання енергії": {
+        "count": 121,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Споживання потужності": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Споживання потужності в режимі очікування та сну": {
+        "count": 58,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Споживання потужності в режимі простою": {
+        "count": 58,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Спосіб введення": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Спосіб встановлення": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Спосіб закриття": {
+        "count": 197,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Спосіб палітурки": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Спосіб фіксації контейнера": {
+        "count": 58,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Спрей": {
+        "count": 30,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Співвідношення сигнал/шум": {
+        "count": 88,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Співвідношення сторін": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стан": {
+        "count": 97,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарт": {
+        "count": 30,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Стандарт 80 Plus": {
+        "count": 5617,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарт CompactFlash": {
+        "count": 48,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарт Wi-Fi": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарт зв'язку": {
+        "count": 371,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарт пам'яті": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарт швидкості Wi-Fi": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарти Wi-Fi": {
+        "count": 72,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарти зв'язку": {
+        "count": 236,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стандарти швидкого заряджання": {
+        "count": 274,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Стекування": {
+        "count": 297,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ступінь захисту": {
+        "count": 140,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сумісна модель": {
+        "count": 2869,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сумісний бренд": {
+        "count": 2878,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сумісні картриджі": {
+        "count": 160,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Суміснісний бренд": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сумісність": {
+        "count": 379,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сумісність з Apple": {
+        "count": 337,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сумісність з ОС": {
+        "count": 130,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сумісність із ОС": {
+        "count": 19,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Схема таймінгів": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сімейство процесора": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Сітка (Mesh)": {
+        "count": 451,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Таймінги": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Текстові формати": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тепловиділення": {
+        "count": 64,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тепловий опір": {
+        "count": 19,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тепловий пакет (TDP), Вт": {
+        "count": 60,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Теплопровідність": {
+        "count": 22,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Термін дії": {
+        "count": 22,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технологія": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технологія виготовлення матриці": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технологія друку": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технологія сенсора": {
+        "count": 649,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технології": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технології GPU": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технології захисту": {
+        "count": 372,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Технології підсвічування": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Техпроцес": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Техпроцесс": {
+        "count": 63,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип": {
+        "count": 4299,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Тип акумулятора": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип антени": {
+        "count": 118,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип антивируса": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип волокна": {
+        "count": 20,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип відеокарти": {
+        "count": 6233,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип датчика": {
+        "count": 11,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип дисплея": {
+        "count": 109,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип екрану": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип живлення": {
+        "count": 761,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип з'єднання": {
+        "count": 657,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип зовнішньої антени": {
+        "count": 323,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип карти": {
+        "count": 48,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип кейкапів": {
+        "count": 338,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип клавіатури": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип клавіш": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип клавіш клавіатури": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип користувача": {
+        "count": 22,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип корпусу": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип кріплення": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип кріплення автомобільного ЗУ": {
+        "count": 269,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип лампи": {
+        "count": 9,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип матриці": {
+        "count": 763,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип металу": {
+        "count": 39,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип миші": {
+        "count": 650,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип монтажу": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип накопичувача": {
+        "count": 5078,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип носія": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип оперативної пам'яті": {
+        "count": 6557,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип оправи": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип охолодження": {
+        "count": 360,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип пам'яті": {
+        "count": 313,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип пера": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип перемикачів": {
+        "count": 381,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип плівки": {
+        "count": 34,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип поверхні": {
+        "count": 4,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип порту": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип пристрою": {
+        "count": 146,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Тип продукту": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип підключення": {
+        "count": 446,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип підшипника": {
+        "count": 695,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Тип роз'єму": {
+        "count": 938,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип роз'єму антени": {
+        "count": 115,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип розміщення": {
+        "count": 113,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип різання": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип сенсора": {
+        "count": 716,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип сенсора миші": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип сканера": {
+        "count": 153,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип та кількість батарейок / акумулятора": {
+        "count": 650,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип тримача": {
+        "count": 67,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тип упаковки": {
+        "count": 148,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Типорозмір": {
+        "count": 547,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Тиск": {
+        "count": 248,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тканинне обплетення": {
+        "count": 942,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Товщина": {
+        "count": 252,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Товщина металу": {
+        "count": 517,
+        "suppliers": [
+            "dclink",
+            "itlink"
+        ]
+    },
+    "Товщина плівки": {
+        "count": 34,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Точність позиціонування": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тримач": {
+        "count": 67,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Тім пам'яті": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "У комплекті (сумка, чохол, рюкзак, стилус)": {
+        "count": 1155,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Удароміцність": {
+        "count": 26,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ударостійкий корпус": {
+        "count": 163,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ударостійкість": {
+        "count": 178,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Українська розкладка": {
+        "count": 86,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Упаковка": {
+        "count": 32,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Управління": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Факс": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Фокусування": {
+        "count": 45,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Фольгування": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Форм-фактор": {
+        "count": 4290,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Форм-фактор клавіатури": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Форм-фактор материнської плати": {
+        "count": 497,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Форма оправи": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Формат": {
+        "count": 342,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Формат SIM-карти": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Формат акустики": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Формат паперу": {
+        "count": 138,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Формат робочої поверхні": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Формати зображень": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Формфактор": {
+        "count": 82,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Фронтальна камера": {
+        "count": 496,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Фронтальний спалах": {
+        "count": 260,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Функція \"Backup\"": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Функція PFC": {
+        "count": 372,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Функція підставки": {
+        "count": 7,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Футляр у комплекті": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Фільтрування перешкод": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Хмарне сховище": {
+        "count": 21,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Холодне ламінування": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Цвет": {
+        "count": 15,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Цифровий блок": {
+        "count": 467,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Час відгуку": {
+        "count": 680,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Час нагріву": {
+        "count": 14,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Час напрацювання на відмову": {
+        "count": 206,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Час реакції": {
+        "count": 270,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Час роботи": {
+        "count": 85,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Час у режимі очікування": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Час у режимі розмови": {
+        "count": 5,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота": {
+        "count": 127,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота оновлення": {
+        "count": 271,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота оновлення екрану": {
+        "count": 1537,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота оперативної пам'яті": {
+        "count": 4986,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота пам'яті": {
+        "count": 167,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота пам'яті, МГц": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота процесора": {
+        "count": 6410,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота роботи Wi-Fi": {
+        "count": 189,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота роботи оперативної пам'яті": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота роботи шини": {
+        "count": 2,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частота ядра, МГц": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частотний діапазон": {
+        "count": 84,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Частотний діапазон сабвуфера": {
+        "count": 83,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Чіп": {
+        "count": 34,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Чіпсет": {
+        "count": 151,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Чіпсет материнської плати": {
+        "count": 4986,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидка зарядка": {
+        "count": 382,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість  сканування": {
+        "count": 140,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість Ethernet": {
+        "count": 36,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість Wi-Fi": {
+        "count": 320,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість WiFi": {
+        "count": 2,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість запису": {
+        "count": 370,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість знищення": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість зчитування": {
+        "count": 328,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість кольорового друку": {
+        "count": 158,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість кольорового сканування": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість копіювання": {
+        "count": 142,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість ламінування": {
+        "count": 17,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість монохромного сканування": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість обертання": {
+        "count": 62,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість обертання шпинделя": {
+        "count": 70,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість обертання, об/хв": {
+        "count": 84,
+        "suppliers": [
+            "itlink"
+        ]
+    },
+    "Швидкість передачі даних": {
+        "count": 77,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість передачі даних через електромережу": {
+        "count": 2,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість портів LAN": {
+        "count": 247,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість портів SFP/SFP+": {
+        "count": 223,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість портів SFP\\SFP+": {
+        "count": 24,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість читання": {
+        "count": 74,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Швидкість чорно-білого друку": {
+        "count": 158,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Шина пам'яті": {
+        "count": 102,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ширина": {
+        "count": 396,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ширина гнізда подачі": {
+        "count": 33,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ширина рулону": {
+        "count": 34,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Шифрування Wi-Fi": {
+        "count": 210,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Шумозаглушення": {
+        "count": 42,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Щільність": {
+        "count": 31,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Щільність паперу": {
+        "count": 159,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Щільність паперу (ADF)": {
+        "count": 6,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Щітка для очищення": {
+        "count": 27,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Ядро": {
+        "count": 1,
+        "suppliers": [
+            "dclink"
+        ]
+    },
+    "Яскравість": {
+        "count": 301,
+        "suppliers": [
+            "dclink"
+        ]
+    }
+}

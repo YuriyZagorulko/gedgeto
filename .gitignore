@@ -10,11 +10,18 @@ backup/
 # Only commit wp-content or specific parts of it
 # If you don't use the 'uploads' folder for user-uploaded media in Git, add it:
 wp-content/uploads/
+wp-content/languages/
+wp-content/litespeed/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
 # If you want to exclude all themes/plugins except your custom ones:
 wp-content/themes/*
 !wp-content/themes/your-custom-theme/ # Keep your custom theme
 wp-content/plugins/*
 !wp-content/plugins/your-custom-plugin/ # Keep your custom plugin
+
+# Catalog generated files
+catalog/DC-Link/.env
 
 # General
 .DS_Store

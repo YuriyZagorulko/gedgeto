@@ -1,0 +1,195 @@
+﻿Name,Slug,Type,Order by,Has archives
+Колір,kolir,select,menu_order,1
+Кількість,kilkist,select,menu_order,1
+Тип накопичувача,tip-nakopichuvacha,select,menu_order,1
+Об'єм пам'яті,ob-iem-pam-iati,select,menu_order,1
+Оперативна пам'ять,operativna-pam-iat,select,menu_order,1
+Процесор,protsesor,select,menu_order,1
+Операційна система,operatsiina-sistema,select,menu_order,1
+Тип оперативної пам'яті,tip-operativnoi-pam-iati,select,menu_order,1
+Графічний процесор,grafichnii-protsesor,select,menu_order,1
+Підсвічування,pidsvichuvannia,select,menu_order,1
+Частота процесора,chastota-protsesora,select,menu_order,1
+Тип відеокарти,tip-videokarti,select,menu_order,1
+Виробник відеокарти,virobnik-videokarti,select,menu_order,1
+Обсяг HDD,obsiag-hdd,select,menu_order,1
+Обсяг SSD,obsiag-ssd,select,menu_order,1
+Оптичний привід,optichnii-privid,select,menu_order,1
+Стандарт 80 Plus,standart-80-plus,select,menu_order,1
+Частота оперативної пам'яті,chastota-operativnoi-pam-iati,select,menu_order,1
+Аудіороз'єм,audioroz-iem,select,menu_order,1
+Чіпсет,chipset,select,menu_order,1
+Багатоканальний звук,bagatokanalnii-zvuk,select,menu_order,1
+Мережевий адаптер (LAN),merezhevii-adapter-lan,select,menu_order,1
+Блок живлення,blok-zhivlennia,select,menu_order,1
+Корпус,korpus,select,menu_order,1
+Для моніторів з підтримкою роздільної здатності,dlia-monitoriv-z-pidtrimkoiu-rozdilnoi-zdatnosti,select,menu_order,1
+Форм-фактор,form-faktor,select,menu_order,1
+Матеріал корпусу,material-korpusu,select,menu_order,1
+Сумісний бренд,sumisnii-brend,select,menu_order,1
+Сумісна модель,sumisna-model,select,menu_order,1
+Діагональ екрану,diagonal-ekranu,select,menu_order,1
+Роздільна здатність,rozdilna-zdatnist,select,menu_order,1
+Інтерфейси,interfeisi,select,menu_order,1
+Частота оновлення,chastota-onovlennia,select,menu_order,1
+Ємність акумулятора,emnist-akumuliatora,select,menu_order,1
+Кардридер,kardrider,select,menu_order,1
+Сенсорний екран,sensornii-ekran,select,menu_order,1
+VGA (D-Sub),vga-d-sub,select,menu_order,1
+Сумісність,sumisnist,select,menu_order,1
+Веб-камера,veb-kamera,select,menu_order,1
+Покриття екрану,pokrittia-ekranu,select,menu_order,1
+Ідентифікація відбитка пальця,identifikatsiia-vidbitka-paltsia,select,menu_order,1
+Радіус дії,radius-dii,select,menu_order,1
+"Кількість відсіків 2.5""/ 3.5""",kilkist-vidsikiv-2-5-3-5,select,menu_order,1
+Тип живлення,tip-zhivlennia,select,menu_order,1
+Аудіо роз'єми,audio-roz-iemi,select,menu_order,1
+Орієнтація,oriientatsiia,select,menu_order,1
+Тип сенсора,tip-sensora,select,menu_order,1
+Тип підшипника,tip-pidshipnika,select,menu_order,1
+Роздільна здатність сенсора,rozdilna-zdatnist-sensora,select,menu_order,1
+Внутрішня пам'ять,vnutrishnia-pam-iat,select,menu_order,1
+Тип миші,tip-mishi,select,menu_order,1
+Тип та кількість батарейок / акумулятора,tip-ta-kilkist-batareiok-akumuliatora,select,menu_order,1
+Повітряний потік,povitrianii-potik,select,menu_order,1
+Технологія сенсора,tekhnologiia-sensora,select,menu_order,1
+Стандарт зв'язку,standart-zv-iazku,select,menu_order,1
+Рівень шуму,riven-shumu,select,menu_order,1
+Діаметр вентилятора,diametr-ventiliatora,select,menu_order,1
+Швидкість портів LAN,shvidkist-portiv-lan,select,menu_order,1
+Потужність блоку живлення,potuzhnist-bloku-zhivlennia,select,menu_order,1
+Консольний порт,konsolnii-port,select,menu_order,1
+Стандарт Wi-Fi,standart-wi-fi,select,menu_order,1
+Максимальна довжина відеокарти,maksimalna-dovzhina-videokarti,select,menu_order,1
+Форм-фактор материнської плати,form-faktor-materinskoi-plati,select,menu_order,1
+Навігаційна система,navigatsiina-sistema,select,menu_order,1
+Слоти карт розширення,sloti-kart-rozshirennia,select,menu_order,1
+Цифровий блок,tsifrovii-blok,select,menu_order,1
+"Кількість відсіків 3.5""",kilkist-vidsikiv-3-5,select,menu_order,1
+"Кількість відсіків 5.25""",kilkist-vidsikiv-5-25,select,menu_order,1
+Максимальна висота кулера CPU,maksimalna-visota-kulera-cpu,select,menu_order,1
+Пиловий фільтр,pilovii-filtr,select,menu_order,1
+Розташування портів,roztashuvannia-portiv,select,menu_order,1
+Сітка (Mesh),sitka-mesh,select,menu_order,1
+Розташування блоку живлення,roztashuvannia-bloku-zhivlennia,select,menu_order,1
+Кількість портів,kilkist-portiv,select,menu_order,1
+Матеріал радіатора,material-radiatora,select,menu_order,1
+Розкладка,rozkladka,select,menu_order,1
+Потужність заряджання,potuzhnist-zariadzhannia,select,menu_order,1
+Швидка зарядка,shvidka-zariadka,select,menu_order,1
+Додаткові клавіші,dodatkovi-klavishi,select,menu_order,1
+Підсвічування клавіш,pidsvichuvannia-klavish,select,menu_order,1
+Тип клавіш,tip-klavish,select,menu_order,1
+Тип перемикачів,tip-peremikachiv,select,menu_order,1
+Технології захисту,tekhnologii-zakhistu,select,menu_order,1
+Швидкість запису,shvidkist-zapisu,select,menu_order,1
+Максимальний TDP (для ЦП і відеокарт),maksimalnii-tdp-dlia-tsp-i-videokart,select,menu_order,1
+Висота системи охолодження,visota-sistemi-okholodzhennia,select,menu_order,1
+Тип кейкапів,tip-keikapiv,select,menu_order,1
+Швидкість зчитування,shvidkist-zchituvannia,select,menu_order,1
+Тип зовнішньої антени,tip-zovnishnoi-anteni,select,menu_order,1
+Швидкість Wi-Fi,shvidkist-wi-fi,select,menu_order,1
+Кут огляду,kut-ogliadu,select,menu_order,1
+Тип пам'яті,tip-pam-iati,select,menu_order,1
+Бюджет PoE,biudzhet-poe,select,menu_order,1
+Можливість монтажу у стійку,mozhlivist-montazhu-u-stiiku,select,menu_order,1
+Контрастність,kontrastnist,select,menu_order,1
+Яскравість,iaskravist,select,menu_order,1
+Кабель,kabel,select,menu_order,1
+Рівень управління,riven-upravlinnia,select,menu_order,1
+Стекування,stekuvannia,select,menu_order,1
+Технології заряджання,tekhnologii-zariadzhannia,select,menu_order,1
+VESA,vesa,select,menu_order,1
+Вбудована аудіосистема,vbudovana-audiosistema,select,menu_order,1
+Вигнутий екран,vignutii-ekran,select,menu_order,1
+Концентратор USB,kontsentrator-usb,select,menu_order,1
+Максимальна потужність,maksimalna-potuzhnist,select,menu_order,1
+Поверхня екрану,poverkhnia-ekranu,select,menu_order,1
+Поворотний екран (Pivot),povorotnii-ekran-pivot,select,menu_order,1
+Потужність аудіосистеми,potuzhnist-audiosistemi,select,menu_order,1
+Регулювання по висоті,reguliuvannia-po-visoti,select,menu_order,1
+Споживана потужність (в роботі),spozhivana-potuzhnist-v-roboti,select,menu_order,1
+Співвідношення сторін,spivvidnoshennia-storin,select,menu_order,1
+Ігрові технології,igrovi-tekhnologii,select,menu_order,1
+Тип кріплення автомобільного ЗУ,tip-kriplennia-avtomobilnogo-zu,select,menu_order,1
+Модульне підключення,modulne-pidkliuchennia,select,menu_order,1
+Об'єм/маса,ob-iem-masa,select,menu_order,1
+Комбінований слот,kombinovanii-slot,select,menu_order,1
+Окремий слот для карти пам'яті,okremii-slot-dlia-karti-pam-iati,select,menu_order,1
+Розблокування за обличчям,rozblokuvannia-za-oblichchiam,select,menu_order,1
+Спалах основної камери,spalakh-osnovnoi-kameri,select,menu_order,1
+Формат SIM-карти,format-sim-karti,select,menu_order,1
+Фронтальний спалах,frontalnii-spalakh,select,menu_order,1
+Регулювання обертів,reguliuvannia-obertiv,select,menu_order,1
+Роз'єм управління підсвічуванням,roz-iem-upravlinnia-pidsvichuvanniam,select,menu_order,1
+Технології підсвічування,tekhnologii-pidsvichuvannia,select,menu_order,1
+Тиск,tisk,select,menu_order,1
+Швидкість портів SFP/SFP+,shvidkist-portiv-sfp-sfp,select,menu_order,1
+Діапазон частот,diapazon-chastot,select,menu_order,1
+Акумуляторна батарея,akumuliatorna-batareia,select,menu_order,1
+Конструкція антен,konstruktsiia-anten,select,menu_order,1
+Можливість підключення зовнішніх LTE антен,mozhlivist-pidkliuchennia-zovnishnikh-lte-anten,select,menu_order,1
+Площа покриття,ploshcha-pokrittia,select,menu_order,1
+Призначення роутера,priznachennia-routera,select,menu_order,1
+Сокет,soket,select,menu_order,1
+WAN-порт,wan-port,select,menu_order,1
+Пріоритезація трафіку (QoS),prioritezatsiia-trafiku-qos,select,menu_order,1
+Тип монтажу,tip-montazhu,select,menu_order,1
+Шифрування Wi-Fi,shifruvannia-wi-fi,select,menu_order,1
+Частота роботи Wi-Fi,chastota-roboti-wi-fi,select,menu_order,1
+Ударостійкість,udarostiikist,select,menu_order,1
+Перевірка та корекція помилок (ECC),perevirka-ta-korektsiia-pomilok-ecc,select,menu_order,1
+Стандарт пам'яті,standart-pam-iati,select,menu_order,1
+Захист від перезапису,zakhist-vid-perezapisu,select,menu_order,1
+Захист паролем,zakhist-parolem,select,menu_order,1
+Сумісні картриджі,sumisni-kartridzhi,select,menu_order,1
+Автоматичний двосторонній друк,avtomatichnii-dvostoronnii-druk,select,menu_order,1
+Друк,druk,select,menu_order,1
+Друк із карток пам'яті,druk-iz-kartok-pam-iati,select,menu_order,1
+Друк із мобільних пристроїв,druk-iz-mobilnikh-pristroiv,select,menu_order,1
+Обсяг друку на місяць,obsiag-druku-na-misiats,select,menu_order,1
+Технологія друку,tekhnologiia-druku,select,menu_order,1
+Факс,faks,select,menu_order,1
+Щільність паперу,shchilnist-paperu,select,menu_order,1
+Роздільна здатність друку,rozdilna-zdatnist-druku,select,menu_order,1
+Роздільна здатність сканера оптична,rozdilna-zdatnist-skanera-optichna,select,menu_order,1
+Швидкість кольорового друку,shvidkist-kolorovogo-druku,select,menu_order,1
+Швидкість чорно-білого друку,shvidkist-chorno-bilogo-druku,select,menu_order,1
+Тип сканера,tip-skanera,select,menu_order,1
+Сумісність з ОС,sumisnist-z-os,select,menu_order,1
+Контролер,kontroler,select,menu_order,1
+Тип пристрою,tip-pristroiu,select,menu_order,1
+Інтерфейс М.2,interfeis-m-2,select,menu_order,1
+Вбудований СБПЧ,vbudovanii-sbpch,select,menu_order,1
+Друк без полів,druk-bez-poliv,select,menu_order,1
+Друк із Cloud,druk-iz-cloud,select,menu_order,1
+Друк із USB-накопичувачів,druk-iz-usb-nakopichuvachiv,select,menu_order,1
+Живлення від акумулятора,zhivlennia-vid-akumuliatora,select,menu_order,1
+Кількість кольорів,kilkist-koloriv,select,menu_order,1
+Підтримка СНБЧ,pidtrimka-snbch,select,menu_order,1
+Роздільна здатність при копіюванні,rozdilna-zdatnist-pri-kopiiuvanni,select,menu_order,1
+Швидкість копіювання,shvidkist-kopiiuvannia,select,menu_order,1
+Інші поверхні друку,inshi-poverkhni-druku,select,menu_order,1
+Зміна масштабу при скануванні,zmina-masshtabu-pri-skanuvanni,select,menu_order,1
+Ступінь захисту,stupin-zakhistu,select,menu_order,1
+Швидкість  сканування,shvidkist-skanuvannia,select,menu_order,1
+Рекомендована кількість сторінок на місяць,rekomendovana-kilkist-storinok-na-misiats,select,menu_order,1
+Формат паперу,format-paperu,select,menu_order,1
+Мікрофон,mikrofon,select,menu_order,1
+Вихідна потужність,vikhidna-potuzhnist,select,menu_order,1
+Батарея,batareia,select,menu_order,1
+Коефіцієнт посилення антени,koefitsiient-posilennia-anteni,select,menu_order,1
+Частота,chastota,select,menu_order,1
+Порти керування,porti-keruvannia,select,menu_order,1
+Тип антени,tip-anteni,select,menu_order,1
+Тип роз'єму антени,tip-roz-iemu-anteni,select,menu_order,1
+Режим роботи пристрою,rezhim-roboti-pristroiu,select,menu_order,1
+Максимальний обсяг підтримуваної SD-карти,maksimalnii-obsiag-pidtrimuvanoi-sd-karti,select,menu_order,1
+micro USB,micro-usb,select,menu_order,1
+Додаткове живлення,dodatkove-zhivlennia,select,menu_order,1
+Кількість займаних слотів,kilkist-zaimanikh-slotiv,select,menu_order,1
+Кількість підтримуємих моніторів,kilkist-pidtrimuiemikh-monitoriv,select,menu_order,1
+"Підтримувані 3D API (DirectX, OpenGL)",pidtrimuvani-3d-api-directx-opengl,select,menu_order,1
+Рекомендована потужність блоку живлення,rekomendovana-potuzhnist-bloku-zhivlennia,select,menu_order,1
+"Частота ядра, МГц",chastota-iadra-mgts,select,menu_order,1
+Шина пам'яті,shina-pam-iati,select,menu_order,1

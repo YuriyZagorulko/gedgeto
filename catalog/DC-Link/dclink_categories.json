@@ -1,0 +1,6026 @@
+[
+  {
+    "categoryID": 1455,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Аудіо, фото, відео"
+  },
+  {
+    "categoryID": 1458,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Гральна зона"
+  },
+  {
+    "categoryID": 556,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Джерела живлення й альтернативна енергетика"
+  },
+  {
+    "categoryID": 985,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Дім, дача та сад"
+  },
+  {
+    "categoryID": 1547,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Дозвілля, навчання, розвиток"
+  },
+  {
+    "categoryID": 565,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Інструменти й автотовари"
+  },
+  {
+    "categoryID": 1379,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Комп`ютерна техніка, ноутбуки та планшети"
+  },
+  {
+    "categoryID": 1146,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Краса та здоров'я"
+  },
+  {
+    "categoryID": 1388,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Сервіси та софт"
+  },
+  {
+    "categoryID": 42,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Системи безпеки"
+  },
+  {
+    "categoryID": 1462,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Смарт-гаджети та електротранспорт"
+  },
+  {
+    "categoryID": 1371,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Смартфони та телефони"
+  },
+  {
+    "categoryID": 1003,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Спорт, туризм, активний відпочинок"
+  },
+  {
+    "categoryID": 1369,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Телевізори та мультимедіа"
+  },
+  {
+    "categoryID": 75,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Техніка для дому"
+  },
+  {
+    "categoryID": 1426,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Техніка для кухні"
+  },
+  {
+    "categoryID": 798,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Товари для бізнесу"
+  },
+  {
+    "categoryID": 152,
+    "parentID": 0,
+    "realcat": 0,
+    "name": "Товари для дітей"
+  },
+  {
+    "categoryID": 110,
+    "parentID": 42,
+    "realcat": 0,
+    "name": "Домофонні системи"
+  },
+  {
+    "categoryID": 107,
+    "parentID": 42,
+    "realcat": 0,
+    "name": "Контроль доступу"
+  },
+  {
+    "categoryID": 1076,
+    "parentID": 42,
+    "realcat": 0,
+    "name": "Системи відеонагляду"
+  },
+  {
+    "categoryID": 1105,
+    "parentID": 42,
+    "realcat": 0,
+    "name": "Системи охоронної сигналізації"
+  },
+  {
+    "categoryID": 1409,
+    "parentID": 42,
+    "realcat": 0,
+    "name": "Тепловізори"
+  },
+  {
+    "categoryID": 1404,
+    "parentID": 42,
+    "realcat": 0,
+    "name": "Трекери та датчики"
+  },
+  {
+    "categoryID": 1373,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Запчастини для телефонів"
+  },
+  {
+    "categoryID": 64,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Зарядні пристрої"
+  },
+  {
+    "categoryID": 1372,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Захисні плівки та скло до телефонів"
+  },
+  {
+    "categoryID": 58,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Кабелі синхронізації та перехідники (адаптери)"
+  },
+  {
+    "categoryID": 230,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Моноподи"
+  },
+  {
+    "categoryID": 86,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Підставки та кріплення для мобільних пристроїв"
+  },
+  {
+    "categoryID": 127,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Приладдя для ремонту телефонів та планшетів"
+  },
+  {
+    "categoryID": 981,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Стилуси та аксесуари"
+  },
+  {
+    "categoryID": 1358,
+    "parentID": 51,
+    "realcat": 0,
+    "name": "Чохли для телефонів"
+  },
+  {
+    "categoryID": 1400,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Аксесуари для ТЗД"
+  },
+  {
+    "categoryID": 1277,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Аксесуари для торгового обладнання"
+  },
+  {
+    "categoryID": 1005,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Ваги торговельні"
+  },
+  {
+    "categoryID": 1492,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Витратні матеріали для торгівельного обладнання"
+  },
+  {
+    "categoryID": 1430,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Грошові скрині"
+  },
+  {
+    "categoryID": 297,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Детектори валют"
+  },
+  {
+    "categoryID": 298,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Лічильники банкнот"
+  },
+  {
+    "categoryID": 781,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Принтери етикеток"
+  },
+  {
+    "categoryID": 1434,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Принтери чеків (POS-принтери)"
+  },
+  {
+    "categoryID": 780,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Сканери штрих-кодів"
+  },
+  {
+    "categoryID": 783,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Термінали збору даних"
+  },
+  {
+    "categoryID": 1259,
+    "parentID": 59,
+    "realcat": 0,
+    "name": "Фіскальні реєстратори"
+  },
+  {
+    "categoryID": 26,
+    "parentID": 72,
+    "realcat": 0,
+    "name": "Комп`ютери"
+  },
+  {
+    "categoryID": 582,
+    "parentID": 72,
+    "realcat": 0,
+    "name": "Моноблоки"
+  },
+  {
+    "categoryID": 1377,
+    "parentID": 72,
+    "realcat": 0,
+    "name": "Неттопи"
+  },
+  {
+    "categoryID": 146,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Action-камери"
+  },
+  {
+    "categoryID": 670,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Аксесуари до action-камер"
+  },
+  {
+    "categoryID": 666,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Аксесуари до фото та відео"
+  },
+  {
+    "categoryID": 440,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Батарейки, акумулятори та зарядні пристрої"
+  },
+  {
+    "categoryID": 99,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Відеокамери"
+  },
+  {
+    "categoryID": 158,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Об`єктиви"
+  },
+  {
+    "categoryID": 1057,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Студійне обладнання"
+  },
+  {
+    "categoryID": 35,
+    "parentID": 74,
+    "realcat": 0,
+    "name": "Фотоапарати"
+  },
+  {
+    "categoryID": 1427,
+    "parentID": 75,
+    "realcat": 0,
+    "name": "Велика техніка для дому"
+  },
+  {
+    "categoryID": 207,
+    "parentID": 75,
+    "realcat": 0,
+    "name": "Дрібна техніка для дому"
+  },
+  {
+    "categoryID": 313,
+    "parentID": 75,
+    "realcat": 0,
+    "name": "Кліматична техніка"
+  },
+  {
+    "categoryID": 266,
+    "parentID": 75,
+    "realcat": 0,
+    "name": "Професійна і комерційна техніка"
+  },
+  {
+    "categoryID": 1275,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Витратні матеріали для палітурки"
+  },
+  {
+    "categoryID": 599,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Для 3D-друку"
+  },
+  {
+    "categoryID": 95,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "ЗІП"
+  },
+  {
+    "categoryID": 29,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Картриджі для лазерних принтерів"
+  },
+  {
+    "categoryID": 598,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Картриджі для матричних принтерів"
+  },
+  {
+    "categoryID": 597,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Картриджі для світлодіодних принтерів"
+  },
+  {
+    "categoryID": 600,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Картриджі для струменевих принтерів"
+  },
+  {
+    "categoryID": 609,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Картриджі для факсів"
+  },
+  {
+    "categoryID": 603,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "КПК та СБПЧ"
+  },
+  {
+    "categoryID": 612,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Наклейки для друку"
+  },
+  {
+    "categoryID": 608,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Папір офісний"
+  },
+  {
+    "categoryID": 32,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Папір рулонний"
+  },
+  {
+    "categoryID": 611,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Плівки для друку"
+  },
+  {
+    "categoryID": 949,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Плівки для ламінування"
+  },
+  {
+    "categoryID": 610,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Термопапір для факсів"
+  },
+  {
+    "categoryID": 605,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Технологічні матеріали"
+  },
+  {
+    "categoryID": 596,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Тонери"
+  },
+  {
+    "categoryID": 601,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Фотопапір"
+  },
+  {
+    "categoryID": 602,
+    "parentID": 76,
+    "realcat": 0,
+    "name": "Чорнила"
+  },
+  {
+    "categoryID": 3,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "HDD-накопичувачі"
+  },
+  {
+    "categoryID": 27,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "SSD-накопичувачі"
+  },
+  {
+    "categoryID": 963,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Аксесуари для корпусів і кулерів"
+  },
+  {
+    "categoryID": 724,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Блоки живлення для корпусів"
+  },
+  {
+    "categoryID": 9,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Відеокарти"
+  },
+  {
+    "categoryID": 10,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Звукові карти"
+  },
+  {
+    "categoryID": 15,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Контролери"
+  },
+  {
+    "categoryID": 8,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Корпуси для ПК"
+  },
+  {
+    "categoryID": 6,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Материнські плати"
+  },
+  {
+    "categoryID": 2,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Оперативна пам`ять для ПК і ноутбуків"
+  },
+  {
+    "categoryID": 4,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Оптичні приводи"
+  },
+  {
+    "categoryID": 1465,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Плати розширення"
+  },
+  {
+    "categoryID": 1,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Процесори"
+  },
+  {
+    "categoryID": 1549,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Системи охолодження"
+  },
+  {
+    "categoryID": 964,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Термоінтерфейси"
+  },
+  {
+    "categoryID": 764,
+    "parentID": 77,
+    "realcat": 0,
+    "name": "Устаткування для майнінга"
+  },
+  {
+    "categoryID": 1072,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "3G / 4G-модеми"
+  },
+  {
+    "categoryID": 252,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "ADSL"
+  },
+  {
+    "categoryID": 995,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "IP-телефонія, відеоконференції"
+  },
+  {
+    "categoryID": 256,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "KVM комутатори"
+  },
+  {
+    "categoryID": 254,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Powerline"
+  },
+  {
+    "categoryID": 1493,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Аксесуари до мережевого обладнання"
+  },
+  {
+    "categoryID": 1466,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Бездротові мости"
+  },
+  {
+    "categoryID": 660,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Інструменти і тестери для мереж"
+  },
+  {
+    "categoryID": 643,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Кабель для мереж"
+  },
+  {
+    "categoryID": 260,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Комутатори"
+  },
+  {
+    "categoryID": 259,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Маршрутизатори (роутери)"
+  },
+  {
+    "categoryID": 255,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Мережеві адаптери"
+  },
+  {
+    "categoryID": 264,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Мережеві сховища"
+  },
+  {
+    "categoryID": 1581,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Обладнання PON"
+  },
+  {
+    "categoryID": 262,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Оптичне обладнання"
+  },
+  {
+    "categoryID": 631,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Системи зберігання даних"
+  },
+  {
+    "categoryID": 263,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Точки доступу"
+  },
+  {
+    "categoryID": 1467,
+    "parentID": 84,
+    "realcat": 0,
+    "name": "Шафи, стійки та елементи СКС"
+  },
+  {
+    "categoryID": 1387,
+    "parentID": 93,
+    "realcat": 0,
+    "name": "Акумулятори для планшетів"
+  },
+  {
+    "categoryID": 1447,
+    "parentID": 93,
+    "realcat": 0,
+    "name": "Блоки живлення для планшетів"
+  },
+  {
+    "categoryID": 1374,
+    "parentID": 93,
+    "realcat": 0,
+    "name": "Захисні плівки та скло для планшетів"
+  },
+  {
+    "categoryID": 309,
+    "parentID": 93,
+    "realcat": 0,
+    "name": "Клавіатури до планшетів"
+  },
+  {
+    "categoryID": 1375,
+    "parentID": 93,
+    "realcat": 0,
+    "name": "Чохли для планшетів"
+  },
+  {
+    "categoryID": 1103,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Аксесуари СККД"
+  },
+  {
+    "categoryID": 1096,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Готельні системи доступу"
+  },
+  {
+    "categoryID": 1097,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Замки, засувки"
+  },
+  {
+    "categoryID": 1099,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Зчитувачі"
+  },
+  {
+    "categoryID": 1098,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Кнопки входу / виходу"
+  },
+  {
+    "categoryID": 1100,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Контролери СККД"
+  },
+  {
+    "categoryID": 1101,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Пристрої запису карт"
+  },
+  {
+    "categoryID": 1104,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Програмне забезпечення СККД"
+  },
+  {
+    "categoryID": 1102,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Турнікети"
+  },
+  {
+    "categoryID": 1095,
+    "parentID": 107,
+    "realcat": 0,
+    "name": "Цифрові кодові панелі"
+  },
+  {
+    "categoryID": 1174,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Аксесуари для розумного будинку"
+  },
+  {
+    "categoryID": 1167,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Комплекти розумного будинку"
+  },
+  {
+    "categoryID": 1168,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Контролери розумного будинку"
+  },
+  {
+    "categoryID": 1172,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Розумні вимикачі"
+  },
+  {
+    "categoryID": 1171,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Розумні датчики"
+  },
+  {
+    "categoryID": 1602,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Розумні замки"
+  },
+  {
+    "categoryID": 1170,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Розумні реле, автомати та димери"
+  },
+  {
+    "categoryID": 1173,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Розумні розетки"
+  },
+  {
+    "categoryID": 1175,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Сенсорні панелі для розумного будинку"
+  },
+  {
+    "categoryID": 1169,
+    "parentID": 109,
+    "realcat": 0,
+    "name": "Системи захисту від протікання"
+  },
+  {
+    "categoryID": 1250,
+    "parentID": 110,
+    "realcat": 0,
+    "name": "Аксесуари для домофонів"
+  },
+  {
+    "categoryID": 1091,
+    "parentID": 110,
+    "realcat": 0,
+    "name": "Викличні панелі"
+  },
+  {
+    "categoryID": 1089,
+    "parentID": 110,
+    "realcat": 0,
+    "name": "Домофони"
+  },
+  {
+    "categoryID": 1093,
+    "parentID": 110,
+    "realcat": 0,
+    "name": "Комплекти відеодомофонів"
+  },
+  {
+    "categoryID": 1094,
+    "parentID": 110,
+    "realcat": 0,
+    "name": "Переговорні пристрої"
+  },
+  {
+    "categoryID": 1450,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Аксесуари до туристичних пальників"
+  },
+  {
+    "categoryID": 170,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Валізи, дорожні сумки"
+  },
+  {
+    "categoryID": 1482,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Запальнички та аксесуари"
+  },
+  {
+    "categoryID": 1290,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Надувні матраци, крісла, подушки"
+  },
+  {
+    "categoryID": 1064,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Ножі туристичні, мультитули"
+  },
+  {
+    "categoryID": 1489,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Радіостанції та аксесуари"
+  },
+  {
+    "categoryID": 1343,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Рюкзаки та гермомішки"
+  },
+  {
+    "categoryID": 1338,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Спальні мішки"
+  },
+  {
+    "categoryID": 1321,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Термопродукція"
+  },
+  {
+    "categoryID": 1025,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Туристичний посуд"
+  },
+  {
+    "categoryID": 1345,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Туристичні килимки"
+  },
+  {
+    "categoryID": 1340,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Туристичні намети"
+  },
+  {
+    "categoryID": 1448,
+    "parentID": 148,
+    "realcat": 0,
+    "name": "Туристичні пальники"
+  },
+  {
+    "categoryID": 1575,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Грумінг-аксесуари"
+  },
+  {
+    "categoryID": 1538,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Догляд і гігієна"
+  },
+  {
+    "categoryID": 1570,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Іграшки та кігтеточки для тварин"
+  },
+  {
+    "categoryID": 1346,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Інструменти для грумінгу"
+  },
+  {
+    "categoryID": 1524,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Корм для тварин"
+  },
+  {
+    "categoryID": 1571,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Повідці для тварин"
+  },
+  {
+    "categoryID": 1572,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Посуд для тварин"
+  },
+  {
+    "categoryID": 1569,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Спальні місця та переноски"
+  },
+  {
+    "categoryID": 1539,
+    "parentID": 151,
+    "realcat": 0,
+    "name": "Туалети, наповнювачі та аксесуари"
+  },
+  {
+    "categoryID": 910,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Дитячі меблі"
+  },
+  {
+    "categoryID": 921,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Для вагітних і годуючих мам"
+  },
+  {
+    "categoryID": 711,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Іграшки та творчість"
+  },
+  {
+    "categoryID": 898,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Коляски та автокрісла"
+  },
+  {
+    "categoryID": 858,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Прогулянка та активний відпочинок"
+  },
+  {
+    "categoryID": 853,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Розвиток і розваги для малюків"
+  },
+  {
+    "categoryID": 904,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Товари для школи"
+  },
+  {
+    "categoryID": 1476,
+    "parentID": 152,
+    "realcat": 0,
+    "name": "Щоденний догляд і гігієна"
+  },
+  {
+    "categoryID": 586,
+    "parentID": 155,
+    "realcat": 0,
+    "name": "Кухонні мийки"
+  },
+  {
+    "categoryID": 1270,
+    "parentID": 155,
+    "realcat": 0,
+    "name": "Підлоги, вікна, двері"
+  },
+  {
+    "categoryID": 382,
+    "parentID": 155,
+    "realcat": 0,
+    "name": "Рушникосушарки"
+  },
+  {
+    "categoryID": 755,
+    "parentID": 155,
+    "realcat": 0,
+    "name": "Фільтри-очисники води"
+  },
+  {
+    "categoryID": 1367,
+    "parentID": 169,
+    "realcat": 0,
+    "name": "Захисні окуляри"
+  },
+  {
+    "categoryID": 1428,
+    "parentID": 169,
+    "realcat": 0,
+    "name": "Захист органів слуху"
+  },
+  {
+    "categoryID": 1366,
+    "parentID": 169,
+    "realcat": 0,
+    "name": "Маски"
+  },
+  {
+    "categoryID": 174,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Аксесуари до електротранспорту"
+  },
+  {
+    "categoryID": 595,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Водні скутери"
+  },
+  {
+    "categoryID": 162,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Гіроборди"
+  },
+  {
+    "categoryID": 175,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Гіроскутери"
+  },
+  {
+    "categoryID": 450,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Електровелосипеди"
+  },
+  {
+    "categoryID": 567,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Електросамокати"
+  },
+  {
+    "categoryID": 675,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Електроскутери"
+  },
+  {
+    "categoryID": 176,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Запчастини до електротранспорту"
+  },
+  {
+    "categoryID": 427,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Мінібайки"
+  },
+  {
+    "categoryID": 173,
+    "parentID": 172,
+    "realcat": 0,
+    "name": "Моноколеса"
+  },
+  {
+    "categoryID": 179,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Аерогрилі та мультипечі"
+  },
+  {
+    "categoryID": 206,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Аксесуари до дрібної техніки для кухні"
+  },
+  {
+    "categoryID": 180,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Блендери"
+  },
+  {
+    "categoryID": 182,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Бутербродниці та вафельниці"
+  },
+  {
+    "categoryID": 183,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Ваги кухонні"
+  },
+  {
+    "categoryID": 1433,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Вакуумні пакувальники"
+  },
+  {
+    "categoryID": 184,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Грилі, барбекю, електрошашличниці"
+  },
+  {
+    "categoryID": 202,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Електропечі"
+  },
+  {
+    "categoryID": 203,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Електрочайники"
+  },
+  {
+    "categoryID": 205,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Інша дрібна техніка"
+  },
+  {
+    "categoryID": 185,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Йогуртниці"
+  },
+  {
+    "categoryID": 188,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Кухонні комбайни"
+  },
+  {
+    "categoryID": 195,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Мікрохвильові печі"
+  },
+  {
+    "categoryID": 189,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Міксери"
+  },
+  {
+    "categoryID": 181,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Млинниці"
+  },
+  {
+    "categoryID": 190,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Морозивниці"
+  },
+  {
+    "categoryID": 191,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Мультиварки"
+  },
+  {
+    "categoryID": 192,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "М'ясорубки"
+  },
+  {
+    "categoryID": 193,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Настільні плити"
+  },
+  {
+    "categoryID": 194,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Пароварки"
+  },
+  {
+    "categoryID": 196,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Подрібнювачі (чопери)"
+  },
+  {
+    "categoryID": 246,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Подрібнювачі побутових відходів"
+  },
+  {
+    "categoryID": 1583,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Скиборізки (слайсери)"
+  },
+  {
+    "categoryID": 197,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Соковижималки"
+  },
+  {
+    "categoryID": 198,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Сушарки для фруктів і овочів"
+  },
+  {
+    "categoryID": 199,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Тостери"
+  },
+  {
+    "categoryID": 200,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Фритюрниці"
+  },
+  {
+    "categoryID": 201,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Хлібопічки"
+  },
+  {
+    "categoryID": 204,
+    "parentID": 178,
+    "realcat": 0,
+    "name": "Яйцеварки"
+  },
+  {
+    "categoryID": 215,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Аксесуари до дрібної техніки для дому"
+  },
+  {
+    "categoryID": 284,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Аксесуари до мінімийок"
+  },
+  {
+    "categoryID": 279,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Будильники, радіо-годинники"
+  },
+  {
+    "categoryID": 293,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Відпарювачі"
+  },
+  {
+    "categoryID": 1534,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Віконні пилососи"
+  },
+  {
+    "categoryID": 276,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Дошки прасувальні"
+  },
+  {
+    "categoryID": 1592,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Електрощітки"
+  },
+  {
+    "categoryID": 1495,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Машинки для стрижки катишків"
+  },
+  {
+    "categoryID": 213,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Мінімийки (АВТ)"
+  },
+  {
+    "categoryID": 208,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Пароочищувачі"
+  },
+  {
+    "categoryID": 209,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Пилососи"
+  },
+  {
+    "categoryID": 210,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Праски"
+  },
+  {
+    "categoryID": 935,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Роботи-пилососи"
+  },
+  {
+    "categoryID": 1533,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Ручні пилососи"
+  },
+  {
+    "categoryID": 211,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Сушарки для взуття"
+  },
+  {
+    "categoryID": 212,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Швейна техніка"
+  },
+  {
+    "categoryID": 843,
+    "parentID": 207,
+    "realcat": 0,
+    "name": "Швейні аксесуари"
+  },
+  {
+    "categoryID": 224,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Випрямлячі для волосся"
+  },
+  {
+    "categoryID": 1463,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Засоби по догляду за волоссям"
+  },
+  {
+    "categoryID": 222,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Машинки для стрижки та тримери"
+  },
+  {
+    "categoryID": 217,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Перукарські інструменти"
+  },
+  {
+    "categoryID": 1262,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Плойки та стайлери"
+  },
+  {
+    "categoryID": 1263,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Термобігуді"
+  },
+  {
+    "categoryID": 1249,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Фени"
+  },
+  {
+    "categoryID": 1258,
+    "parentID": 216,
+    "realcat": 0,
+    "name": "Фен-щітки"
+  },
+  {
+    "categoryID": 729,
+    "parentID": 217,
+    "realcat": 0,
+    "name": "Бритви для стрижки"
+  },
+  {
+    "categoryID": 732,
+    "parentID": 217,
+    "realcat": 0,
+    "name": "Ваги колориста, таймери"
+  },
+  {
+    "categoryID": 727,
+    "parentID": 217,
+    "realcat": 0,
+    "name": "Гребінці та брашинги"
+  },
+  {
+    "categoryID": 728,
+    "parentID": 217,
+    "realcat": 0,
+    "name": "Ножиці для стрижки волосся"
+  },
+  {
+    "categoryID": 730,
+    "parentID": 217,
+    "realcat": 0,
+    "name": "Перукарське приладдя"
+  },
+  {
+    "categoryID": 232,
+    "parentID": 239,
+    "realcat": 0,
+    "name": "АТС"
+  },
+  {
+    "categoryID": 233,
+    "parentID": 239,
+    "realcat": 0,
+    "name": "АТС опції"
+  },
+  {
+    "categoryID": 241,
+    "parentID": 239,
+    "realcat": 0,
+    "name": "Опції до телефонії"
+  },
+  {
+    "categoryID": 236,
+    "parentID": 239,
+    "realcat": 0,
+    "name": "Телефони аналогові і DECT"
+  },
+  {
+    "categoryID": 235,
+    "parentID": 239,
+    "realcat": 0,
+    "name": "Телефони системні"
+  },
+  {
+    "categoryID": 841,
+    "parentID": 249,
+    "realcat": 0,
+    "name": "Зберігання продуктів"
+  },
+  {
+    "categoryID": 265,
+    "parentID": 249,
+    "realcat": 0,
+    "name": "Кухонне приладдя та аксесуари"
+  },
+  {
+    "categoryID": 837,
+    "parentID": 249,
+    "realcat": 0,
+    "name": "Кухонні ножі, ножиці, сокирки"
+  },
+  {
+    "categoryID": 821,
+    "parentID": 249,
+    "realcat": 0,
+    "name": "Посуд для приготування"
+  },
+  {
+    "categoryID": 800,
+    "parentID": 249,
+    "realcat": 0,
+    "name": "Посуд для чаю та кави"
+  },
+  {
+    "categoryID": 812,
+    "parentID": 249,
+    "realcat": 0,
+    "name": "Сервірування столу"
+  },
+  {
+    "categoryID": 1410,
+    "parentID": 255,
+    "realcat": 0,
+    "name": "Бездротові мережеві адаптери"
+  },
+  {
+    "categoryID": 1411,
+    "parentID": 255,
+    "realcat": 0,
+    "name": "Дротові мережеві адаптери"
+  },
+  {
+    "categoryID": 1000,
+    "parentID": 262,
+    "realcat": 0,
+    "name": "Медіаконвертери"
+  },
+  {
+    "categoryID": 999,
+    "parentID": 262,
+    "realcat": 0,
+    "name": "Оптичні витратні матеріали"
+  },
+  {
+    "categoryID": 1001,
+    "parentID": 262,
+    "realcat": 0,
+    "name": "Оптичні модулі"
+  },
+  {
+    "categoryID": 998,
+    "parentID": 262,
+    "realcat": 0,
+    "name": "Оптичні патч-корди"
+  },
+  {
+    "categoryID": 791,
+    "parentID": 265,
+    "realcat": 0,
+    "name": "Дошки обробні"
+  },
+  {
+    "categoryID": 793,
+    "parentID": 265,
+    "realcat": 0,
+    "name": "Кондитерські набори та приладдя"
+  },
+  {
+    "categoryID": 792,
+    "parentID": 265,
+    "realcat": 0,
+    "name": "Кухонні набори та приладдя"
+  },
+  {
+    "categoryID": 790,
+    "parentID": 265,
+    "realcat": 0,
+    "name": "Спецовники, подрібнювачі спецій"
+  },
+  {
+    "categoryID": 248,
+    "parentID": 265,
+    "realcat": 0,
+    "name": "Терки, овочерізки"
+  },
+  {
+    "categoryID": 687,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Ваги ювелірні"
+  },
+  {
+    "categoryID": 391,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Винні шафи"
+  },
+  {
+    "categoryID": 1129,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Кулери для води"
+  },
+  {
+    "categoryID": 267,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Льодогенератори"
+  },
+  {
+    "categoryID": 946,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Поломиючі машини"
+  },
+  {
+    "categoryID": 1269,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Приладдя та аксесуари до професійної техніки"
+  },
+  {
+    "categoryID": 291,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Професійні конвекційні печі"
+  },
+  {
+    "categoryID": 286,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Професійні пилососи"
+  },
+  {
+    "categoryID": 289,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Професійні посудомиючі машини"
+  },
+  {
+    "categoryID": 287,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Професійні пральні машини"
+  },
+  {
+    "categoryID": 288,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Професійні сушильні машини"
+  },
+  {
+    "categoryID": 275,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Сушарки для рук"
+  },
+  {
+    "categoryID": 1314,
+    "parentID": 266,
+    "realcat": 0,
+    "name": "Холодильні вітрини"
+  },
+  {
+    "categoryID": 1006,
+    "parentID": 282,
+    "realcat": 0,
+    "name": "Ковдри"
+  },
+  {
+    "categoryID": 789,
+    "parentID": 282,
+    "realcat": 0,
+    "name": "Матраци"
+  },
+  {
+    "categoryID": 1579,
+    "parentID": 282,
+    "realcat": 0,
+    "name": "Пледи"
+  },
+  {
+    "categoryID": 1007,
+    "parentID": 282,
+    "realcat": 0,
+    "name": "Подушки"
+  },
+  {
+    "categoryID": 1287,
+    "parentID": 282,
+    "realcat": 0,
+    "name": "Рушники"
+  },
+  {
+    "categoryID": 1274,
+    "parentID": 282,
+    "realcat": 0,
+    "name": "Футони та топери"
+  },
+  {
+    "categoryID": 451,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Аксесуари для теплої підлоги"
+  },
+  {
+    "categoryID": 318,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Вентилятори"
+  },
+  {
+    "categoryID": 321,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Газове обладнання, колонки"
+  },
+  {
+    "categoryID": 1062,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Електричні каміни"
+  },
+  {
+    "categoryID": 314,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Запчастини й аксесуари до кліматичної техніки"
+  },
+  {
+    "categoryID": 316,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Зволожувачі повітря"
+  },
+  {
+    "categoryID": 950,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Кліматичні панелі"
+  },
+  {
+    "categoryID": 320,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Кондиціонери"
+  },
+  {
+    "categoryID": 422,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Кондиціонери мульті-спліт"
+  },
+  {
+    "categoryID": 447,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Котли електричні"
+  },
+  {
+    "categoryID": 322,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Котли твердопаливні"
+  },
+  {
+    "categoryID": 280,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Метеоприлади"
+  },
+  {
+    "categoryID": 319,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Обігрівачі"
+  },
+  {
+    "categoryID": 1496,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Озонатори"
+  },
+  {
+    "categoryID": 1485,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Осушувачі повітря"
+  },
+  {
+    "categoryID": 1484,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Очищувачі повітря"
+  },
+  {
+    "categoryID": 323,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Радіатори опалення"
+  },
+  {
+    "categoryID": 449,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Тепла підлога"
+  },
+  {
+    "categoryID": 469,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Теплові гармати"
+  },
+  {
+    "categoryID": 471,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Теплові завіси"
+  },
+  {
+    "categoryID": 324,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Теплові насоси"
+  },
+  {
+    "categoryID": 988,
+    "parentID": 313,
+    "realcat": 0,
+    "name": "Терморегулятори для радіаторів опалення"
+  },
+  {
+    "categoryID": 384,
+    "parentID": 383,
+    "realcat": 0,
+    "name": "Аксесуари до ВПТ"
+  },
+  {
+    "categoryID": 385,
+    "parentID": 383,
+    "realcat": 0,
+    "name": "Морозильні камери й ларі"
+  },
+  {
+    "categoryID": 386,
+    "parentID": 383,
+    "realcat": 0,
+    "name": "Плити"
+  },
+  {
+    "categoryID": 388,
+    "parentID": 383,
+    "realcat": 0,
+    "name": "Посудомийні машини"
+  },
+  {
+    "categoryID": 387,
+    "parentID": 383,
+    "realcat": 0,
+    "name": "Холодильники"
+  },
+  {
+    "categoryID": 393,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Аксесуари та комплектуючі до вбудованої техніки"
+  },
+  {
+    "categoryID": 394,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Варильні поверхні"
+  },
+  {
+    "categoryID": 401,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Вбудовані винні шафи"
+  },
+  {
+    "categoryID": 404,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Вбудовані мікрохвильові печі"
+  },
+  {
+    "categoryID": 397,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Вбудовані морозильні камери"
+  },
+  {
+    "categoryID": 398,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Вбудовані посудомийні машини"
+  },
+  {
+    "categoryID": 399,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Вбудовані пральні машини"
+  },
+  {
+    "categoryID": 400,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Вбудовані холодильники"
+  },
+  {
+    "categoryID": 405,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Вбудовувані кавомашини"
+  },
+  {
+    "categoryID": 395,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Витяжки"
+  },
+  {
+    "categoryID": 396,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Духові шафи"
+  },
+  {
+    "categoryID": 403,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Комплекти вбудованої техніки"
+  },
+  {
+    "categoryID": 402,
+    "parentID": 392,
+    "realcat": 0,
+    "name": "Шафи для підігріву посуду"
+  },
+  {
+    "categoryID": 1595,
+    "parentID": 410,
+    "realcat": 0,
+    "name": "Аксесуари для комп`ютерних столів"
+  },
+  {
+    "categoryID": 1027,
+    "parentID": 410,
+    "realcat": 0,
+    "name": "Комп`ютерні та офісні столи"
+  },
+  {
+    "categoryID": 411,
+    "parentID": 410,
+    "realcat": 0,
+    "name": "Офісні крісла та стільці"
+  },
+  {
+    "categoryID": 1308,
+    "parentID": 410,
+    "realcat": 0,
+    "name": "Сейфи"
+  },
+  {
+    "categoryID": 1073,
+    "parentID": 422,
+    "realcat": 0,
+    "name": "Внутрішні блоки (мульти-спліт)"
+  },
+  {
+    "categoryID": 1074,
+    "parentID": 422,
+    "realcat": 0,
+    "name": "Зовнішні блоки (мульти-спліт)"
+  },
+  {
+    "categoryID": 1075,
+    "parentID": 422,
+    "realcat": 0,
+    "name": "Опції (мульти-спліт)"
+  },
+  {
+    "categoryID": 441,
+    "parentID": 440,
+    "realcat": 0,
+    "name": "Акумулятори"
+  },
+  {
+    "categoryID": 139,
+    "parentID": 440,
+    "realcat": 0,
+    "name": "Батарейки"
+  },
+  {
+    "categoryID": 442,
+    "parentID": 440,
+    "realcat": 0,
+    "name": "Зарядні пристрої для акумуляторів"
+  },
+  {
+    "categoryID": 1279,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Аксесуари для АКБ"
+  },
+  {
+    "categoryID": 557,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Аксесуари для ДБЖ"
+  },
+  {
+    "categoryID": 554,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Акумуляторні батареї"
+  },
+  {
+    "categoryID": 583,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Альтернативні джерела енергії"
+  },
+  {
+    "categoryID": 135,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Генератори"
+  },
+  {
+    "categoryID": 22,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Джерела безперебійного живлення (ДБЖ)"
+  },
+  {
+    "categoryID": 1535,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Зарядні станції"
+  },
+  {
+    "categoryID": 1349,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Інвертори"
+  },
+  {
+    "categoryID": 45,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Мережеві фільтри, подовжувачі та адаптери"
+  },
+  {
+    "categoryID": 1442,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Приладдя для УМБ та зарядних станцій"
+  },
+  {
+    "categoryID": 1593,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Системи зберігання енергії"
+  },
+  {
+    "categoryID": 555,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Стабілізатори напруги"
+  },
+  {
+    "categoryID": 448,
+    "parentID": 556,
+    "realcat": 0,
+    "name": "Універсальні мобільні батареї"
+  },
+  {
+    "categoryID": 844,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Автоелектроніка"
+  },
+  {
+    "categoryID": 1357,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Автозапчастини"
+  },
+  {
+    "categoryID": 846,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Автообладнання"
+  },
+  {
+    "categoryID": 848,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Автохімія й масла"
+  },
+  {
+    "categoryID": 1210,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Будівельне обладнання"
+  },
+  {
+    "categoryID": 1221,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Вимірювальний інструмент"
+  },
+  {
+    "categoryID": 1365,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Витратний матеріал до інструменту та приладдя"
+  },
+  {
+    "categoryID": 1362,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Електроінструмент"
+  },
+  {
+    "categoryID": 1200,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Зварювальне обладнання"
+  },
+  {
+    "categoryID": 1339,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Мотоаксесуари"
+  },
+  {
+    "categoryID": 1364,
+    "parentID": 565,
+    "realcat": 0,
+    "name": "Ручний інструмент"
+  },
+  {
+    "categoryID": 577,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "LED аксесуари"
+  },
+  {
+    "categoryID": 576,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "LED блоки живлення"
+  },
+  {
+    "categoryID": 580,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "LED-комплекти"
+  },
+  {
+    "categoryID": 579,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "LED-профіль"
+  },
+  {
+    "categoryID": 1446,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "USB-світильники"
+  },
+  {
+    "categoryID": 1070,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Аксесуари для ліхтариків"
+  },
+  {
+    "categoryID": 578,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Диммери, підсилювачі, контролери"
+  },
+  {
+    "categoryID": 679,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Драйвери світлодіодів"
+  },
+  {
+    "categoryID": 974,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Електрогірлянди"
+  },
+  {
+    "categoryID": 134,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Лампочки"
+  },
+  {
+    "categoryID": 87,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Ліхтарики"
+  },
+  {
+    "categoryID": 1247,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Настільні лампи"
+  },
+  {
+    "categoryID": 1248,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Прожектори"
+  },
+  {
+    "categoryID": 948,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Світильники"
+  },
+  {
+    "categoryID": 673,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Світлодіодні модулі"
+  },
+  {
+    "categoryID": 575,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Світлодіодні стрічки"
+  },
+  {
+    "categoryID": 1251,
+    "parentID": 573,
+    "realcat": 0,
+    "name": "Торшери"
+  },
+  {
+    "categoryID": 592,
+    "parentID": 578,
+    "realcat": 0,
+    "name": "RGB контролери LED-стрічок"
+  },
+  {
+    "categoryID": 593,
+    "parentID": 578,
+    "realcat": 0,
+    "name": "Підсилювачі LED-стрічок"
+  },
+  {
+    "categoryID": 1037,
+    "parentID": 581,
+    "realcat": 0,
+    "name": "Ресивери цифрового телебачення"
+  },
+  {
+    "categoryID": 1038,
+    "parentID": 581,
+    "realcat": 0,
+    "name": "ТВ-антени"
+  },
+  {
+    "categoryID": 1566,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "BMS та аксесуари для АКБ"
+  },
+  {
+    "categoryID": 588,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "Допоміжне обладнання"
+  },
+  {
+    "categoryID": 1567,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "Допоміжне обладнання для інверторів"
+  },
+  {
+    "categoryID": 585,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "Інвертори для сонячних батарей"
+  },
+  {
+    "categoryID": 589,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "Комплекти кріплення"
+  },
+  {
+    "categoryID": 1435,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "Комплекти сонячних енергосистем"
+  },
+  {
+    "categoryID": 1520,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "Портативні сонячні панелі"
+  },
+  {
+    "categoryID": 584,
+    "parentID": 583,
+    "realcat": 0,
+    "name": "Фотоелектричні панелі"
+  },
+  {
+    "categoryID": 630,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Blade-системи"
+  },
+  {
+    "categoryID": 628,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Аксесуари для серверів"
+  },
+  {
+    "categoryID": 1028,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Додаткове обладнання для серверів"
+  },
+  {
+    "categoryID": 618,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Жорсткі диски для серверів"
+  },
+  {
+    "categoryID": 626,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Контролери RAID"
+  },
+  {
+    "categoryID": 619,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Корпоративні SSD"
+  },
+  {
+    "categoryID": 623,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Корпуси і БП для серверів"
+  },
+  {
+    "categoryID": 620,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Материнські плати для серверів"
+  },
+  {
+    "categoryID": 621,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Оперативна пам`ять для серверів"
+  },
+  {
+    "categoryID": 625,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Платформи"
+  },
+  {
+    "categoryID": 622,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Процесори для серверів"
+  },
+  {
+    "categoryID": 624,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Сервери"
+  },
+  {
+    "categoryID": 627,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Серверні мережеві адаптери"
+  },
+  {
+    "categoryID": 1598,
+    "parentID": 617,
+    "realcat": 0,
+    "name": "Системи охолодження для серверів"
+  },
+  {
+    "categoryID": 636,
+    "parentID": 631,
+    "realcat": 0,
+    "name": "Аксесуари для дискових СЗД"
+  },
+  {
+    "categoryID": 638,
+    "parentID": 631,
+    "realcat": 0,
+    "name": "Картриджі для стрічкових СЗД"
+  },
+  {
+    "categoryID": 984,
+    "parentID": 642,
+    "realcat": 0,
+    "name": "Відеорозгалужувачі, відеокомутатори"
+  },
+  {
+    "categoryID": 649,
+    "parentID": 642,
+    "realcat": 0,
+    "name": "Кабелі живлення"
+  },
+  {
+    "categoryID": 648,
+    "parentID": 642,
+    "realcat": 0,
+    "name": "Кабелі мультимедійні та перехідники (адаптери)"
+  },
+  {
+    "categoryID": 650,
+    "parentID": 642,
+    "realcat": 0,
+    "name": "Кабелі передачі даних внутрішні"
+  },
+  {
+    "categoryID": 1518,
+    "parentID": 642,
+    "realcat": 0,
+    "name": "Органайзери для кабелю"
+  },
+  {
+    "categoryID": 662,
+    "parentID": 643,
+    "realcat": 0,
+    "name": "Вита пара для внутрішніх робіт"
+  },
+  {
+    "categoryID": 663,
+    "parentID": 643,
+    "realcat": 0,
+    "name": "Вита пара для зовнішніх робіт"
+  },
+  {
+    "categoryID": 646,
+    "parentID": 643,
+    "realcat": 0,
+    "name": "Кабель коаксіальний"
+  },
+  {
+    "categoryID": 644,
+    "parentID": 643,
+    "realcat": 0,
+    "name": "Кабель силовий"
+  },
+  {
+    "categoryID": 645,
+    "parentID": 643,
+    "realcat": 0,
+    "name": "Кабель телефонний"
+  },
+  {
+    "categoryID": 647,
+    "parentID": 643,
+    "realcat": 0,
+    "name": "Оптичний кабель"
+  },
+  {
+    "categoryID": 733,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Акумулятори для фото і відеокамер"
+  },
+  {
+    "categoryID": 736,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Зарядні пристрої для фото та відео"
+  },
+  {
+    "categoryID": 68,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Інші аксесуари до фото та відео"
+  },
+  {
+    "categoryID": 1059,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Кабелі для фото і відео"
+  },
+  {
+    "categoryID": 745,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Накамерне світло"
+  },
+  {
+    "categoryID": 1053,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Світлофільтри"
+  },
+  {
+    "categoryID": 1055,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Сумки, футляри, кофри для фото і відео"
+  },
+  {
+    "categoryID": 1061,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Фотоальбоми"
+  },
+  {
+    "categoryID": 1052,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Фоторамки"
+  },
+  {
+    "categoryID": 159,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Фотоспалахи"
+  },
+  {
+    "categoryID": 1054,
+    "parentID": 666,
+    "realcat": 0,
+    "name": "Штативи та аксесуари"
+  },
+  {
+    "categoryID": 991,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "3D-принтери"
+  },
+  {
+    "categoryID": 992,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "3D-ручки"
+  },
+  {
+    "categoryID": 1556,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "3D-сканери"
+  },
+  {
+    "categoryID": 1301,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Аксесуари для дошок"
+  },
+  {
+    "categoryID": 989,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Аксесуари до друкуючої техніки"
+  },
+  {
+    "categoryID": 956,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Аксесуари до знищувачів документів"
+  },
+  {
+    "categoryID": 954,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Аксесуари до різальної обладнання"
+  },
+  {
+    "categoryID": 953,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Біговальні верстати"
+  },
+  {
+    "categoryID": 788,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Біндери"
+  },
+  {
+    "categoryID": 990,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "БФП та принтери"
+  },
+  {
+    "categoryID": 76,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Витратні матеріали"
+  },
+  {
+    "categoryID": 1300,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Дошки офісні, фліпчарти"
+  },
+  {
+    "categoryID": 680,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Калькулятори"
+  },
+  {
+    "categoryID": 696,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Ламінатори"
+  },
+  {
+    "categoryID": 994,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Плоттери"
+  },
+  {
+    "categoryID": 951,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Різальне обладнання"
+  },
+  {
+    "categoryID": 13,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Сканери"
+  },
+  {
+    "categoryID": 239,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Телефонія"
+  },
+  {
+    "categoryID": 955,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Термоклейові машини"
+  },
+  {
+    "categoryID": 952,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Типографські степлери, заклепочники"
+  },
+  {
+    "categoryID": 697,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Факси"
+  },
+  {
+    "categoryID": 18,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Шредери (знищувачі документів)"
+  },
+  {
+    "categoryID": 1307,
+    "parentID": 698,
+    "realcat": 0,
+    "name": "Штемпельна продукція"
+  },
+  {
+    "categoryID": 705,
+    "parentID": 703,
+    "realcat": 0,
+    "name": "Аксесуари для насосів"
+  },
+  {
+    "categoryID": 708,
+    "parentID": 703,
+    "realcat": 0,
+    "name": "Дощовики"
+  },
+  {
+    "categoryID": 706,
+    "parentID": 703,
+    "realcat": 0,
+    "name": "Конектори для шлангів"
+  },
+  {
+    "categoryID": 1189,
+    "parentID": 703,
+    "realcat": 0,
+    "name": "Мотопомпи"
+  },
+  {
+    "categoryID": 707,
+    "parentID": 703,
+    "realcat": 0,
+    "name": "Насадки для шлангів"
+  },
+  {
+    "categoryID": 154,
+    "parentID": 703,
+    "realcat": 0,
+    "name": "Рідинні електронасоси"
+  },
+  {
+    "categoryID": 704,
+    "parentID": 703,
+    "realcat": 0,
+    "name": "Шланги"
+  },
+  {
+    "categoryID": 712,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Аксесуари до іграшок"
+  },
+  {
+    "categoryID": 870,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Дитячі комп`ютери, електронні ігри"
+  },
+  {
+    "categoryID": 856,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Дитячі музичні інструменти"
+  },
+  {
+    "categoryID": 862,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Іграшкова зброя"
+  },
+  {
+    "categoryID": 786,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Ігрові набори"
+  },
+  {
+    "categoryID": 855,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Інтерактивні іграшки, роботи"
+  },
+  {
+    "categoryID": 564,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Квадрокоптери-іграшки"
+  },
+  {
+    "categoryID": 721,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Конструктори"
+  },
+  {
+    "categoryID": 779,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Ляльки, набори для ляльок"
+  },
+  {
+    "categoryID": 774,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "М`які іграшки"
+  },
+  {
+    "categoryID": 713,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Машинки, техніка"
+  },
+  {
+    "categoryID": 930,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Навчання, творчість"
+  },
+  {
+    "categoryID": 715,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Настільні ігри, головоломки"
+  },
+  {
+    "categoryID": 1558,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Наукові дослідження"
+  },
+  {
+    "categoryID": 720,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Пазли"
+  },
+  {
+    "categoryID": 857,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Персонажі мультфільмів, ігрові фігурки"
+  },
+  {
+    "categoryID": 1599,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Планшети для малювання"
+  },
+  {
+    "categoryID": 787,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Радіокеровані моделі, іграшки"
+  },
+  {
+    "categoryID": 762,
+    "parentID": 711,
+    "realcat": 0,
+    "name": "Спінери"
+  },
+  {
+    "categoryID": 1245,
+    "parentID": 755,
+    "realcat": 0,
+    "name": "Картриджі для очищувачів води"
+  },
+  {
+    "categoryID": 1246,
+    "parentID": 755,
+    "realcat": 0,
+    "name": "Комплектуючі до фільтрів води"
+  },
+  {
+    "categoryID": 1242,
+    "parentID": 755,
+    "realcat": 0,
+    "name": "Кухонні фільтри"
+  },
+  {
+    "categoryID": 1243,
+    "parentID": 755,
+    "realcat": 0,
+    "name": "Системи зворотного осмосу"
+  },
+  {
+    "categoryID": 937,
+    "parentID": 764,
+    "realcat": 0,
+    "name": "Корпуси та стійки для майнінга"
+  },
+  {
+    "categoryID": 936,
+    "parentID": 764,
+    "realcat": 0,
+    "name": "Майнінг ферми"
+  },
+  {
+    "categoryID": 938,
+    "parentID": 764,
+    "realcat": 0,
+    "name": "Райзери"
+  },
+  {
+    "categoryID": 59,
+    "parentID": 798,
+    "realcat": 0,
+    "name": "Торгове обладнання"
+  },
+  {
+    "categoryID": 250,
+    "parentID": 800,
+    "realcat": 0,
+    "name": "Гейзерні кавоварки та турки"
+  },
+  {
+    "categoryID": 797,
+    "parentID": 800,
+    "realcat": 0,
+    "name": "Френч-преси та заварники"
+  },
+  {
+    "categoryID": 796,
+    "parentID": 800,
+    "realcat": 0,
+    "name": "Чайники"
+  },
+  {
+    "categoryID": 809,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Глечики, графини, набори"
+  },
+  {
+    "categoryID": 808,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Додаткові предмети для сервірування"
+  },
+  {
+    "categoryID": 810,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Келихи, склянки, чарки"
+  },
+  {
+    "categoryID": 802,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Сервізи столові"
+  },
+  {
+    "categoryID": 803,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Сервізи чайні"
+  },
+  {
+    "categoryID": 807,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Столові прибори"
+  },
+  {
+    "categoryID": 801,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Тарілки, піали, салатники, блюда"
+  },
+  {
+    "categoryID": 804,
+    "parentID": 812,
+    "realcat": 0,
+    "name": "Чашки"
+  },
+  {
+    "categoryID": 832,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Гусятниці, жаровні"
+  },
+  {
+    "categoryID": 820,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Казани"
+  },
+  {
+    "categoryID": 814,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Каструлі"
+  },
+  {
+    "categoryID": 815,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Ковші"
+  },
+  {
+    "categoryID": 816,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Кришки для посуду"
+  },
+  {
+    "categoryID": 817,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Марміт"
+  },
+  {
+    "categoryID": 813,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Набори посуду"
+  },
+  {
+    "categoryID": 831,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Посуд з жароміцного скла"
+  },
+  {
+    "categoryID": 1361,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Сковороди, сотейники"
+  },
+  {
+    "categoryID": 818,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Фондю"
+  },
+  {
+    "categoryID": 830,
+    "parentID": 821,
+    "realcat": 0,
+    "name": "Форми для випічки і запікання"
+  },
+  {
+    "categoryID": 835,
+    "parentID": 837,
+    "realcat": 0,
+    "name": "Кухонні ножі"
+  },
+  {
+    "categoryID": 836,
+    "parentID": 837,
+    "realcat": 0,
+    "name": "Мусати і точила"
+  },
+  {
+    "categoryID": 834,
+    "parentID": 837,
+    "realcat": 0,
+    "name": "Набори ножів"
+  },
+  {
+    "categoryID": 842,
+    "parentID": 837,
+    "realcat": 0,
+    "name": "Підставки для ножів"
+  },
+  {
+    "categoryID": 251,
+    "parentID": 837,
+    "realcat": 0,
+    "name": "Топірці, молотки кухонні"
+  },
+  {
+    "categoryID": 839,
+    "parentID": 841,
+    "realcat": 0,
+    "name": "Банки та ємності для зберігання"
+  },
+  {
+    "categoryID": 794,
+    "parentID": 841,
+    "realcat": 0,
+    "name": "Термоси та термокухолі"
+  },
+  {
+    "categoryID": 838,
+    "parentID": 841,
+    "realcat": 0,
+    "name": "Харчові контейнери"
+  },
+  {
+    "categoryID": 840,
+    "parentID": 841,
+    "realcat": 0,
+    "name": "Хлібниці"
+  },
+  {
+    "categoryID": 231,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "FM-трансмітери"
+  },
+  {
+    "categoryID": 773,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "GPS-навігатори"
+  },
+  {
+    "categoryID": 78,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Автомагнітоли та DVD"
+  },
+  {
+    "categoryID": 1264,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Автомобільні сабвуфери"
+  },
+  {
+    "categoryID": 1600,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Автосканери"
+  },
+  {
+    "categoryID": 983,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Автохолодильники"
+  },
+  {
+    "categoryID": 1009,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Аксесуари для відеореєстраторів"
+  },
+  {
+    "categoryID": 381,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Алкотестери"
+  },
+  {
+    "categoryID": 150,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Антирадари"
+  },
+  {
+    "categoryID": 96,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Відеореєстратори автомобільні"
+  },
+  {
+    "categoryID": 1234,
+    "parentID": 844,
+    "realcat": 0,
+    "name": "Контроль тиску в шинах"
+  },
+  {
+    "categoryID": 1309,
+    "parentID": 846,
+    "realcat": 0,
+    "name": "Автоінструменти"
+  },
+  {
+    "categoryID": 1036,
+    "parentID": 846,
+    "realcat": 0,
+    "name": "Автомобільні компресори"
+  },
+  {
+    "categoryID": 847,
+    "parentID": 846,
+    "realcat": 0,
+    "name": "Аксесуари для салону і багажника"
+  },
+  {
+    "categoryID": 758,
+    "parentID": 846,
+    "realcat": 0,
+    "name": "Зарядні та пуско-зарядні пристрої"
+  },
+  {
+    "categoryID": 1261,
+    "parentID": 846,
+    "realcat": 0,
+    "name": "Манометри"
+  },
+  {
+    "categoryID": 849,
+    "parentID": 848,
+    "realcat": 0,
+    "name": "Автомастила"
+  },
+  {
+    "categoryID": 850,
+    "parentID": 848,
+    "realcat": 0,
+    "name": "Автохімія для стекол"
+  },
+  {
+    "categoryID": 1237,
+    "parentID": 848,
+    "realcat": 0,
+    "name": "Догляд за салоном авто"
+  },
+  {
+    "categoryID": 1239,
+    "parentID": 848,
+    "realcat": 0,
+    "name": "Мастила та консерванти"
+  },
+  {
+    "categoryID": 88,
+    "parentID": 848,
+    "realcat": 0,
+    "name": "Паливо"
+  },
+  {
+    "categoryID": 865,
+    "parentID": 853,
+    "realcat": 0,
+    "name": "Брязкальця, підвіски, прорізувачі"
+  },
+  {
+    "categoryID": 854,
+    "parentID": 853,
+    "realcat": 0,
+    "name": "Іграшки для самих маленьких"
+  },
+  {
+    "categoryID": 864,
+    "parentID": 853,
+    "realcat": 0,
+    "name": "Музичні каруселі, мобілі"
+  },
+  {
+    "categoryID": 866,
+    "parentID": 853,
+    "realcat": 0,
+    "name": "Розвиваючі килимки"
+  },
+  {
+    "categoryID": 885,
+    "parentID": 858,
+    "realcat": 0,
+    "name": "Самокати"
+  },
+  {
+    "categoryID": 899,
+    "parentID": 898,
+    "realcat": 0,
+    "name": "Автокрісла"
+  },
+  {
+    "categoryID": 900,
+    "parentID": 898,
+    "realcat": 0,
+    "name": "Аксесуари для автокрісел"
+  },
+  {
+    "categoryID": 901,
+    "parentID": 898,
+    "realcat": 0,
+    "name": "Аксесуари для колясок"
+  },
+  {
+    "categoryID": 906,
+    "parentID": 904,
+    "realcat": 0,
+    "name": "Мольберти, дошки для малювання"
+  },
+  {
+    "categoryID": 1033,
+    "parentID": 904,
+    "realcat": 0,
+    "name": "Рюкзаки шкільні"
+  },
+  {
+    "categoryID": 911,
+    "parentID": 910,
+    "realcat": 0,
+    "name": "Аксесуари до стульчикам для годування"
+  },
+  {
+    "categoryID": 913,
+    "parentID": 910,
+    "realcat": 0,
+    "name": "Дитячі ліжечка, колиски, манежі"
+  },
+  {
+    "categoryID": 914,
+    "parentID": 910,
+    "realcat": 0,
+    "name": "Дитячі столи та стільці"
+  },
+  {
+    "categoryID": 919,
+    "parentID": 910,
+    "realcat": 0,
+    "name": "Стільчики для годування"
+  },
+  {
+    "categoryID": 924,
+    "parentID": 921,
+    "realcat": 0,
+    "name": "Молоковідсоси"
+  },
+  {
+    "categoryID": 925,
+    "parentID": 921,
+    "realcat": 0,
+    "name": "Підігрівачі, стерилізатори"
+  },
+  {
+    "categoryID": 927,
+    "parentID": 921,
+    "realcat": 0,
+    "name": "Радіо-, відеоняні"
+  },
+  {
+    "categoryID": 928,
+    "parentID": 921,
+    "realcat": 0,
+    "name": "Рюкзаки-кенгуру, слінги, віжки"
+  },
+  {
+    "categoryID": 929,
+    "parentID": 921,
+    "realcat": 0,
+    "name": "Товари для годування"
+  },
+  {
+    "categoryID": 778,
+    "parentID": 930,
+    "realcat": 0,
+    "name": "Набори для творчості, рукоділля"
+  },
+  {
+    "categoryID": 1561,
+    "parentID": 930,
+    "realcat": 0,
+    "name": "Розмальовки"
+  },
+  {
+    "categoryID": 978,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Акумулятори для ноутбуків"
+  },
+  {
+    "categoryID": 977,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Блоки живлення для ноутбуків"
+  },
+  {
+    "categoryID": 980,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Док-станції для ноутбуків"
+  },
+  {
+    "categoryID": 43,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Замки для ноутбуків"
+  },
+  {
+    "categoryID": 1596,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Клавіатури для ноутбуків"
+  },
+  {
+    "categoryID": 979,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Наклейки, захисні плівки для ноутбуків"
+  },
+  {
+    "categoryID": 976,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Підставки та столики для ноутбуків"
+  },
+  {
+    "categoryID": 607,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Приладдя для чищення"
+  },
+  {
+    "categoryID": 50,
+    "parentID": 975,
+    "realcat": 0,
+    "name": "Сумки, чохли та рюкзаки для ноутбуків"
+  },
+  {
+    "categoryID": 703,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Водопостачання та полив"
+  },
+  {
+    "categoryID": 1008,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Господарські товари"
+  },
+  {
+    "categoryID": 282,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Домашній текстиль"
+  },
+  {
+    "categoryID": 996,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Електрика"
+  },
+  {
+    "categoryID": 151,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Зоотовари"
+  },
+  {
+    "categoryID": 1004,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Інтер`єр"
+  },
+  {
+    "categoryID": 410,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Меблі"
+  },
+  {
+    "categoryID": 1253,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Новорічні товари"
+  },
+  {
+    "categoryID": 573,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Освітлення"
+  },
+  {
+    "categoryID": 1477,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Побутова хімія"
+  },
+  {
+    "categoryID": 249,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Посуд"
+  },
+  {
+    "categoryID": 1586,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Продукти харчування"
+  },
+  {
+    "categoryID": 1193,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Ручний садово-городній інструмент"
+  },
+  {
+    "categoryID": 1177,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Садова техніка та інвентар"
+  },
+  {
+    "categoryID": 1178,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Садові меблі, інтер`єр"
+  },
+  {
+    "categoryID": 155,
+    "parentID": 985,
+    "realcat": 0,
+    "name": "Сантехніка та ремонт"
+  },
+  {
+    "categoryID": 234,
+    "parentID": 995,
+    "realcat": 0,
+    "name": "Voip шлюзи"
+  },
+  {
+    "categoryID": 237,
+    "parentID": 995,
+    "realcat": 0,
+    "name": "Телефони IP"
+  },
+  {
+    "categoryID": 665,
+    "parentID": 996,
+    "realcat": 0,
+    "name": "Вимикачі та розетки"
+  },
+  {
+    "categoryID": 933,
+    "parentID": 996,
+    "realcat": 0,
+    "name": "Запобіжники"
+  },
+  {
+    "categoryID": 931,
+    "parentID": 996,
+    "realcat": 0,
+    "name": "УЗО, автомати, реле"
+  },
+  {
+    "categoryID": 1023,
+    "parentID": 996,
+    "realcat": 0,
+    "name": "Щити розподільні"
+  },
+  {
+    "categoryID": 1031,
+    "parentID": 1002,
+    "realcat": 0,
+    "name": "Гаманці, портмоне, візитниці"
+  },
+  {
+    "categoryID": 1278,
+    "parentID": 1002,
+    "realcat": 0,
+    "name": "Парасолі"
+  },
+  {
+    "categoryID": 1030,
+    "parentID": 1002,
+    "realcat": 0,
+    "name": "Рюкзаки міські"
+  },
+  {
+    "categoryID": 1289,
+    "parentID": 1002,
+    "realcat": 0,
+    "name": "Сонцезахисні окуляри"
+  },
+  {
+    "categoryID": 1029,
+    "parentID": 1002,
+    "realcat": 0,
+    "name": "Сумки, портфелі, барсетки"
+  },
+  {
+    "categoryID": 1065,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Велосипеди та аксесуари"
+  },
+  {
+    "categoryID": 1412,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Військові товари"
+  },
+  {
+    "categoryID": 1002,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Галантерея (сумки, аксесуари)"
+  },
+  {
+    "categoryID": 1140,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Дайвінг, водний спорт"
+  },
+  {
+    "categoryID": 1280,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Засоби самооборони"
+  },
+  {
+    "categoryID": 1265,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Оптичні прилади"
+  },
+  {
+    "categoryID": 1145,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Пікнік, кемпінг, пляж"
+  },
+  {
+    "categoryID": 1138,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Полювання і риболовля"
+  },
+  {
+    "categoryID": 1298,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Роликові ковзани"
+  },
+  {
+    "categoryID": 1142,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Спортивні ігри"
+  },
+  {
+    "categoryID": 1139,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Тренажери, фітнес, єдиноборства"
+  },
+  {
+    "categoryID": 148,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Туризм, подорожі"
+  },
+  {
+    "categoryID": 1557,
+    "parentID": 1003,
+    "realcat": 0,
+    "name": "Туристичні грілки"
+  },
+  {
+    "categoryID": 1353,
+    "parentID": 1004,
+    "realcat": 0,
+    "name": "Кімнатні рослини"
+  },
+  {
+    "categoryID": 277,
+    "parentID": 1004,
+    "realcat": 0,
+    "name": "Настінні годинники"
+  },
+  {
+    "categoryID": 1517,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Аксесуари для акустичних систем"
+  },
+  {
+    "categoryID": 36,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Акустика Hi-Fi"
+  },
+  {
+    "categoryID": 149,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Диктофони"
+  },
+  {
+    "categoryID": 970,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Мікрофони"
+  },
+  {
+    "categoryID": 103,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Музичні центри та аудіосистеми"
+  },
+  {
+    "categoryID": 48,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Плеєри MP3 / MP4"
+  },
+  {
+    "categoryID": 1420,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Портативні колонки"
+  },
+  {
+    "categoryID": 1042,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Радіоприймачі"
+  },
+  {
+    "categoryID": 160,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Саундбари"
+  },
+  {
+    "categoryID": 238,
+    "parentID": 1040,
+    "realcat": 0,
+    "name": "Устаткування для аудіо-, відеоконференцій"
+  },
+  {
+    "categoryID": 1046,
+    "parentID": 1043,
+    "realcat": 0,
+    "name": "Аксесуари для проєкторів та екранів"
+  },
+  {
+    "categoryID": 1045,
+    "parentID": 1043,
+    "realcat": 0,
+    "name": "Інтерактивні дошки"
+  },
+  {
+    "categoryID": 1276,
+    "parentID": 1043,
+    "realcat": 0,
+    "name": "Інформаційні дисплеї"
+  },
+  {
+    "categoryID": 62,
+    "parentID": 1043,
+    "realcat": 0,
+    "name": "Проєктори"
+  },
+  {
+    "categoryID": 1044,
+    "parentID": 1043,
+    "realcat": 0,
+    "name": "Проєкційні екрани"
+  },
+  {
+    "categoryID": 1047,
+    "parentID": 1046,
+    "realcat": 0,
+    "name": "Кріплення для проєкторів та екранів"
+  },
+  {
+    "categoryID": 1048,
+    "parentID": 1046,
+    "realcat": 0,
+    "name": "Лампи для проєкторів"
+  },
+  {
+    "categoryID": 1050,
+    "parentID": 1046,
+    "realcat": 0,
+    "name": "Опції до проєкторів та екранів"
+  },
+  {
+    "categoryID": 1049,
+    "parentID": 1046,
+    "realcat": 0,
+    "name": "Сумки для проєкторів та екранів"
+  },
+  {
+    "categoryID": 1299,
+    "parentID": 1057,
+    "realcat": 0,
+    "name": "Постійне світло"
+  },
+  {
+    "categoryID": 1060,
+    "parentID": 1057,
+    "realcat": 0,
+    "name": "Столи для предметної зйомки і куби"
+  },
+  {
+    "categoryID": 1390,
+    "parentID": 1057,
+    "realcat": 0,
+    "name": "Фони для студії"
+  },
+  {
+    "categoryID": 1066,
+    "parentID": 1065,
+    "realcat": 0,
+    "name": "Аксесуари для велосипедів"
+  },
+  {
+    "categoryID": 1069,
+    "parentID": 1065,
+    "realcat": 0,
+    "name": "Велозапчасті"
+  },
+  {
+    "categoryID": 133,
+    "parentID": 1065,
+    "realcat": 0,
+    "name": "Велосипеди"
+  },
+  {
+    "categoryID": 1067,
+    "parentID": 1066,
+    "realcat": 0,
+    "name": "Велокомп`ютери"
+  },
+  {
+    "categoryID": 1393,
+    "parentID": 1066,
+    "realcat": 0,
+    "name": "Велосипедні насоси"
+  },
+  {
+    "categoryID": 1071,
+    "parentID": 1066,
+    "realcat": 0,
+    "name": "Кріплення та стійки"
+  },
+  {
+    "categoryID": 1068,
+    "parentID": 1066,
+    "realcat": 0,
+    "name": "Навісне велосипедне обладнання"
+  },
+  {
+    "categoryID": 1322,
+    "parentID": 1066,
+    "realcat": 0,
+    "name": "Чохли та накидки"
+  },
+  {
+    "categoryID": 1114,
+    "parentID": 1076,
+    "realcat": 0,
+    "name": "Аксесуари для систем відеонагляду"
+  },
+  {
+    "categoryID": 1077,
+    "parentID": 1076,
+    "realcat": 0,
+    "name": "Відеореєстратори"
+  },
+  {
+    "categoryID": 1083,
+    "parentID": 1076,
+    "realcat": 0,
+    "name": "Камери відеоспостереження"
+  },
+  {
+    "categoryID": 1078,
+    "parentID": 1076,
+    "realcat": 0,
+    "name": "Карти відеозахоплення"
+  },
+  {
+    "categoryID": 1081,
+    "parentID": 1076,
+    "realcat": 0,
+    "name": "Комплекти для відеоспостереження"
+  },
+  {
+    "categoryID": 1111,
+    "parentID": 1105,
+    "realcat": 0,
+    "name": "Аксесуари для охоронних сигналізацій"
+  },
+  {
+    "categoryID": 1109,
+    "parentID": 1105,
+    "realcat": 0,
+    "name": "Датчики для охоронних сигналізацій"
+  },
+  {
+    "categoryID": 1106,
+    "parentID": 1105,
+    "realcat": 0,
+    "name": "Комплекти сигналізацій"
+  },
+  {
+    "categoryID": 1112,
+    "parentID": 1105,
+    "realcat": 0,
+    "name": "Приймально-контрольні прилади"
+  },
+  {
+    "categoryID": 1108,
+    "parentID": 1105,
+    "realcat": 0,
+    "name": "Системи оповіщення"
+  },
+  {
+    "categoryID": 1124,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "CCTV об`єктиви"
+  },
+  {
+    "categoryID": 1118,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Блоки живлення для відеоспостереження"
+  },
+  {
+    "categoryID": 1119,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Зовнішні мікрофони (безпека)"
+  },
+  {
+    "categoryID": 1123,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "ІК-прожектори"
+  },
+  {
+    "categoryID": 1131,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Інші аксесуари для систем відеоспостереження"
+  },
+  {
+    "categoryID": 1115,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Кабелі для відеоспостереження"
+  },
+  {
+    "categoryID": 1117,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Кожухи, кронштейни"
+  },
+  {
+    "categoryID": 1126,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Монітори для відеоспостереження"
+  },
+  {
+    "categoryID": 1122,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Монтажний інструмент для відеоспостереження"
+  },
+  {
+    "categoryID": 1125,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Програмне забезпечення для відеоспостереження"
+  },
+  {
+    "categoryID": 1121,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Пульти управління"
+  },
+  {
+    "categoryID": 1116,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Роз`єми для відеоспостереження"
+  },
+  {
+    "categoryID": 1130,
+    "parentID": 1114,
+    "realcat": 0,
+    "name": "Управління та передача відео"
+  },
+  {
+    "categoryID": 1360,
+    "parentID": 1138,
+    "realcat": 0,
+    "name": "Аксесуари для риболовлі"
+  },
+  {
+    "categoryID": 1359,
+    "parentID": 1138,
+    "realcat": 0,
+    "name": "Аксесуари та догляд за зброєю"
+  },
+  {
+    "categoryID": 1344,
+    "parentID": 1138,
+    "realcat": 0,
+    "name": "Котушки"
+  },
+  {
+    "categoryID": 1336,
+    "parentID": 1138,
+    "realcat": 0,
+    "name": "Надувні човни"
+  },
+  {
+    "categoryID": 1335,
+    "parentID": 1138,
+    "realcat": 0,
+    "name": "Рибальські сумки, ящики, коробки"
+  },
+  {
+    "categoryID": 1312,
+    "parentID": 1138,
+    "realcat": 0,
+    "name": "Човни та аксесуари"
+  },
+  {
+    "categoryID": 1334,
+    "parentID": 1138,
+    "realcat": 0,
+    "name": "Чохли, тубуси, сумки для вудилищ"
+  },
+  {
+    "categoryID": 1326,
+    "parentID": 1139,
+    "realcat": 0,
+    "name": "Пояси для важкої атлетики"
+  },
+  {
+    "categoryID": 1327,
+    "parentID": 1139,
+    "realcat": 0,
+    "name": "Рукавички для фітнесу"
+  },
+  {
+    "categoryID": 1368,
+    "parentID": 1139,
+    "realcat": 0,
+    "name": "Спортивні аксесуари"
+  },
+  {
+    "categoryID": 1329,
+    "parentID": 1139,
+    "realcat": 0,
+    "name": "Товари для фітнесу, гімнастики"
+  },
+  {
+    "categoryID": 1330,
+    "parentID": 1139,
+    "realcat": 0,
+    "name": "Тренажери"
+  },
+  {
+    "categoryID": 1328,
+    "parentID": 1139,
+    "realcat": 0,
+    "name": "Тренувальні байк-станції"
+  },
+  {
+    "categoryID": 1324,
+    "parentID": 1140,
+    "realcat": 0,
+    "name": "Комп'ютери, годинники для дайвінгу"
+  },
+  {
+    "categoryID": 1451,
+    "parentID": 1142,
+    "realcat": 0,
+    "name": "Настільний теніс"
+  },
+  {
+    "categoryID": 1342,
+    "parentID": 1145,
+    "realcat": 0,
+    "name": "Аксесуари для мангалів і барбекю"
+  },
+  {
+    "categoryID": 242,
+    "parentID": 1145,
+    "realcat": 0,
+    "name": "Кемпінгові меблі"
+  },
+  {
+    "categoryID": 1341,
+    "parentID": 1145,
+    "realcat": 0,
+    "name": "Мангали, барбекю"
+  },
+  {
+    "categoryID": 377,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Аксесуари до техніки догляду за тілом і волоссям"
+  },
+  {
+    "categoryID": 219,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Ваги підлогові"
+  },
+  {
+    "categoryID": 216,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Догляд за волоссям"
+  },
+  {
+    "categoryID": 1148,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Догляд за тілом та обличчям"
+  },
+  {
+    "categoryID": 229,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Зубні електрощітки, іригатори та аксесуари"
+  },
+  {
+    "categoryID": 723,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Косметичні прилади"
+  },
+  {
+    "categoryID": 1147,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Медичні товари"
+  },
+  {
+    "categoryID": 380,
+    "parentID": 1146,
+    "realcat": 0,
+    "name": "Текстиль із підігрівом"
+  },
+  {
+    "categoryID": 379,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Глюкометри"
+  },
+  {
+    "categoryID": 227,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Інгалятори"
+  },
+  {
+    "categoryID": 221,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Масажери"
+  },
+  {
+    "categoryID": 138,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Медичні принтери"
+  },
+  {
+    "categoryID": 1323,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Прилади для домашньої терапії"
+  },
+  {
+    "categoryID": 1474,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Слухові апарати"
+  },
+  {
+    "categoryID": 378,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Термометри медичні"
+  },
+  {
+    "categoryID": 226,
+    "parentID": 1147,
+    "realcat": 0,
+    "name": "Тонометри"
+  },
+  {
+    "categoryID": 1149,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Дзеркала косметичні"
+  },
+  {
+    "categoryID": 1545,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Доглядова косметика для обличчя"
+  },
+  {
+    "categoryID": 223,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Електробритви"
+  },
+  {
+    "categoryID": 225,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Епілятори"
+  },
+  {
+    "categoryID": 1151,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Засоби для депіляції"
+  },
+  {
+    "categoryID": 1444,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Засоби особистої гігієни"
+  },
+  {
+    "categoryID": 1491,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Засоби по догляду за шкірою"
+  },
+  {
+    "categoryID": 1150,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Інструменти для манікюру та педикюру"
+  },
+  {
+    "categoryID": 973,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Лампи для манікюру"
+  },
+  {
+    "categoryID": 220,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Манікюрні набори"
+  },
+  {
+    "categoryID": 1156,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Піна, гель, лосьйон для гоління"
+  },
+  {
+    "categoryID": 1155,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Станки, помазки для гоління"
+  },
+  {
+    "categoryID": 1500,
+    "parentID": 1148,
+    "realcat": 0,
+    "name": "Фотоепілятори"
+  },
+  {
+    "categoryID": 1235,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Аксесуари для садової техніки"
+  },
+  {
+    "categoryID": 472,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Газонокосарки, тримери, мотокоси"
+  },
+  {
+    "categoryID": 725,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Кущорізи, висоторізи"
+  },
+  {
+    "categoryID": 1183,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Ланцюги для пилок"
+  },
+  {
+    "categoryID": 478,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Мотоблоки та грунтофрези"
+  },
+  {
+    "categoryID": 693,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Обприскувачі"
+  },
+  {
+    "categoryID": 479,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Пили ланцюгові"
+  },
+  {
+    "categoryID": 1591,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Підмітальні машини"
+  },
+  {
+    "categoryID": 474,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Садові пилососи"
+  },
+  {
+    "categoryID": 473,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Садові подрібнювачі"
+  },
+  {
+    "categoryID": 476,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Секатори, гілкорізи, садові ножиці"
+  },
+  {
+    "categoryID": 1184,
+    "parentID": 1177,
+    "realcat": 0,
+    "name": "Шини для пилок"
+  },
+  {
+    "categoryID": 281,
+    "parentID": 1178,
+    "realcat": 0,
+    "name": "Пастки й відлякувачі"
+  },
+  {
+    "categoryID": 986,
+    "parentID": 1178,
+    "realcat": 0,
+    "name": "Садовий декор"
+  },
+  {
+    "categoryID": 1199,
+    "parentID": 1193,
+    "realcat": 0,
+    "name": "Граблі, лопати, вила"
+  },
+  {
+    "categoryID": 1195,
+    "parentID": 1193,
+    "realcat": 0,
+    "name": "Рукоятки подовжувальні"
+  },
+  {
+    "categoryID": 1194,
+    "parentID": 1193,
+    "realcat": 0,
+    "name": "Садові пилки, ножі"
+  },
+  {
+    "categoryID": 1198,
+    "parentID": 1193,
+    "realcat": 0,
+    "name": "Сапки, ручні культиватори, сівалки"
+  },
+  {
+    "categoryID": 480,
+    "parentID": 1193,
+    "realcat": 0,
+    "name": "Тачки садово-будівельні"
+  },
+  {
+    "categoryID": 947,
+    "parentID": 1200,
+    "realcat": 0,
+    "name": "Аксесуари для зварювальних робіт"
+  },
+  {
+    "categoryID": 491,
+    "parentID": 1200,
+    "realcat": 0,
+    "name": "Витратні зварювальні матеріали"
+  },
+  {
+    "categoryID": 470,
+    "parentID": 1200,
+    "realcat": 0,
+    "name": "Зварювальні апарати"
+  },
+  {
+    "categoryID": 1201,
+    "parentID": 1200,
+    "realcat": 0,
+    "name": "Індивідуальний захист для зварювальних робіт"
+  },
+  {
+    "categoryID": 445,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Бетономішалки"
+  },
+  {
+    "categoryID": 488,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Будівельні кріплення"
+  },
+  {
+    "categoryID": 1288,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Будівельні пилососи, підмітальні машини"
+  },
+  {
+    "categoryID": 446,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Компресори"
+  },
+  {
+    "categoryID": 1134,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Лебідки і талі"
+  },
+  {
+    "categoryID": 463,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Ломи, цвяходери"
+  },
+  {
+    "categoryID": 1214,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Мотобури"
+  },
+  {
+    "categoryID": 525,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Плиткорізи"
+  },
+  {
+    "categoryID": 695,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Подовжувачі на котушці"
+  },
+  {
+    "categoryID": 1218,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Приладдя для віброплит, глибинних вібраторів"
+  },
+  {
+    "categoryID": 1220,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Приладдя для компресорів"
+  },
+  {
+    "categoryID": 1215,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Склорізи"
+  },
+  {
+    "categoryID": 694,
+    "parentID": 1210,
+    "realcat": 0,
+    "name": "Сходи і драбини"
+  },
+  {
+    "categoryID": 494,
+    "parentID": 1221,
+    "realcat": 0,
+    "name": "Лазерний, оптичний вимірювальний інструмент"
+  },
+  {
+    "categoryID": 1223,
+    "parentID": 1221,
+    "realcat": 0,
+    "name": "Мультиметри (тестери)"
+  },
+  {
+    "categoryID": 529,
+    "parentID": 1221,
+    "realcat": 0,
+    "name": "Рулетки"
+  },
+  {
+    "categoryID": 534,
+    "parentID": 1221,
+    "realcat": 0,
+    "name": "Ручний вимірювальний інструмент"
+  },
+  {
+    "categoryID": 1255,
+    "parentID": 1253,
+    "realcat": 0,
+    "name": "Ялинкові іграшки, прикраси"
+  },
+  {
+    "categoryID": 1257,
+    "parentID": 1265,
+    "realcat": 0,
+    "name": "Біноклі, монокуляри, підзорні труби"
+  },
+  {
+    "categoryID": 1267,
+    "parentID": 1265,
+    "realcat": 0,
+    "name": "Лупи"
+  },
+  {
+    "categoryID": 1268,
+    "parentID": 1265,
+    "realcat": 0,
+    "name": "Мікроскопи"
+  },
+  {
+    "categoryID": 1271,
+    "parentID": 1270,
+    "realcat": 0,
+    "name": "Дверна фурнітура"
+  },
+  {
+    "categoryID": 1563,
+    "parentID": 1270,
+    "realcat": 0,
+    "name": "Плівки на вікна"
+  },
+  {
+    "categoryID": 1313,
+    "parentID": 1312,
+    "realcat": 0,
+    "name": "Ехолоти, картплоттери"
+  },
+  {
+    "categoryID": 1543,
+    "parentID": 1330,
+    "realcat": 0,
+    "name": "Бігові доріжки"
+  },
+  {
+    "categoryID": 1331,
+    "parentID": 1330,
+    "realcat": 0,
+    "name": "Велотренажери"
+  },
+  {
+    "categoryID": 1544,
+    "parentID": 1330,
+    "realcat": 0,
+    "name": "Гребні тренажери"
+  },
+  {
+    "categoryID": 1568,
+    "parentID": 1330,
+    "realcat": 0,
+    "name": "Орбітреки"
+  },
+  {
+    "categoryID": 1578,
+    "parentID": 1330,
+    "realcat": 0,
+    "name": "Силові тренажери"
+  },
+  {
+    "categoryID": 701,
+    "parentID": 1357,
+    "realcat": 0,
+    "name": "Автолампи"
+  },
+  {
+    "categoryID": 700,
+    "parentID": 1357,
+    "realcat": 0,
+    "name": "Автомобільні акумулятори"
+  },
+  {
+    "categoryID": 1443,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Аксесуари та комплектуючі для електроінструментів"
+  },
+  {
+    "categoryID": 497,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Багатофункціональні інструменти"
+  },
+  {
+    "categoryID": 503,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Верстати"
+  },
+  {
+    "categoryID": 1212,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Віброплити, глибинні вібратори"
+  },
+  {
+    "categoryID": 498,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Відбійні молотки"
+  },
+  {
+    "categoryID": 1363,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Гайковерти"
+  },
+  {
+    "categoryID": 1209,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Додаткове обладнання для верстатів"
+  },
+  {
+    "categoryID": 509,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Електродрилі, шуруповерти"
+  },
+  {
+    "categoryID": 510,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Електролобзики"
+  },
+  {
+    "categoryID": 511,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Електроножиці"
+  },
+  {
+    "categoryID": 512,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Електроножовки"
+  },
+  {
+    "categoryID": 513,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Електрорубанки"
+  },
+  {
+    "categoryID": 1229,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Електростеплера, цвяхозабивні пістолети"
+  },
+  {
+    "categoryID": 495,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Клейові пістолети"
+  },
+  {
+    "categoryID": 504,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "КШМ (болгарки)"
+  },
+  {
+    "categoryID": 1227,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Металошукачі"
+  },
+  {
+    "categoryID": 461,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Паяльні станції і паяльники"
+  },
+  {
+    "categoryID": 500,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Перфоратори"
+  },
+  {
+    "categoryID": 501,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Пили дискові"
+  },
+  {
+    "categoryID": 496,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Фарбопульти"
+  },
+  {
+    "categoryID": 505,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Фени будівельні"
+  },
+  {
+    "categoryID": 506,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Фрезер"
+  },
+  {
+    "categoryID": 507,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Шліфувальні і полірувальні машини"
+  },
+  {
+    "categoryID": 493,
+    "parentID": 1362,
+    "realcat": 0,
+    "name": "Штроборізи"
+  },
+  {
+    "categoryID": 499,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Валики, малярські кисті"
+  },
+  {
+    "categoryID": 522,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Викрутки, насадки"
+  },
+  {
+    "categoryID": 515,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Гайкові ключі"
+  },
+  {
+    "categoryID": 285,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Заклепник"
+  },
+  {
+    "categoryID": 1024,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Затирання, шпателі"
+  },
+  {
+    "categoryID": 514,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Кліщі господарські"
+  },
+  {
+    "categoryID": 516,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Кусачки"
+  },
+  {
+    "categoryID": 532,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Лещата"
+  },
+  {
+    "categoryID": 741,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Міксери-насадки"
+  },
+  {
+    "categoryID": 464,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Мітчики і плашки"
+  },
+  {
+    "categoryID": 523,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Молотки, сокири, зубила"
+  },
+  {
+    "categoryID": 533,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Мультітули"
+  },
+  {
+    "categoryID": 517,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Набори інструментів"
+  },
+  {
+    "categoryID": 484,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Набори приладдя"
+  },
+  {
+    "categoryID": 518,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Напилки, щітки"
+  },
+  {
+    "categoryID": 520,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Ножиці господарські"
+  },
+  {
+    "categoryID": 519,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Ножі будівельні, леза"
+  },
+  {
+    "categoryID": 521,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Ножівки, пили, полотна"
+  },
+  {
+    "categoryID": 465,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Пильні полотна"
+  },
+  {
+    "categoryID": 1233,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Пістолети для герметиків, піни"
+  },
+  {
+    "categoryID": 524,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Плоскогубці"
+  },
+  {
+    "categoryID": 527,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Рашпілі"
+  },
+  {
+    "categoryID": 528,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Рубанки"
+  },
+  {
+    "categoryID": 530,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Степлери"
+  },
+  {
+    "categoryID": 487,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Столи, стійки, насадки"
+  },
+  {
+    "categoryID": 531,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Струбцини"
+  },
+  {
+    "categoryID": 932,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Труборізи"
+  },
+  {
+    "categoryID": 490,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Шліфувальні елементи"
+  },
+  {
+    "categoryID": 742,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Щітки зачисні"
+  },
+  {
+    "categoryID": 535,
+    "parentID": 1364,
+    "realcat": 0,
+    "name": "Ящики для інструментів"
+  },
+  {
+    "categoryID": 492,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Акумулятори та ЗП"
+  },
+  {
+    "categoryID": 482,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Біти"
+  },
+  {
+    "categoryID": 458,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Бури"
+  },
+  {
+    "categoryID": 459,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Диски для пилок і відрізні"
+  },
+  {
+    "categoryID": 1232,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Ємності будівельні"
+  },
+  {
+    "categoryID": 169,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Засоби захисту"
+  },
+  {
+    "categoryID": 483,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Зубила і піки"
+  },
+  {
+    "categoryID": 765,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Ізоляційні матеріали"
+  },
+  {
+    "categoryID": 1590,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Маркетинг Click (товари не для продажу)"
+  },
+  {
+    "categoryID": 508,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Паяльне приладдя"
+  },
+  {
+    "categoryID": 526,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Рукавички"
+  },
+  {
+    "categoryID": 467,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Свердла"
+  },
+  {
+    "categoryID": 1230,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Стрижні для клейових пістолетів"
+  },
+  {
+    "categoryID": 489,
+    "parentID": 1365,
+    "realcat": 0,
+    "name": "Фрези для верстатів"
+  },
+  {
+    "categoryID": 44,
+    "parentID": 1369,
+    "realcat": 0,
+    "name": "TV-тюнери"
+  },
+  {
+    "categoryID": 1457,
+    "parentID": 1369,
+    "realcat": 0,
+    "name": "Аксесуари до телевізорів"
+  },
+  {
+    "categoryID": 71,
+    "parentID": 1369,
+    "realcat": 0,
+    "name": "Медіаплеєри"
+  },
+  {
+    "categoryID": 1580,
+    "parentID": 1369,
+    "realcat": 0,
+    "name": "Підписки на сервіси"
+  },
+  {
+    "categoryID": 1043,
+    "parentID": 1369,
+    "realcat": 0,
+    "name": "Проєктори та екрани"
+  },
+  {
+    "categoryID": 30,
+    "parentID": 1369,
+    "realcat": 0,
+    "name": "Телевізори"
+  },
+  {
+    "categoryID": 51,
+    "parentID": 1371,
+    "realcat": 0,
+    "name": "Аксесуари до мобільних телефонів"
+  },
+  {
+    "categoryID": 641,
+    "parentID": 1371,
+    "realcat": 0,
+    "name": "Кнопкові мобільні телефони"
+  },
+  {
+    "categoryID": 1391,
+    "parentID": 1371,
+    "realcat": 0,
+    "name": "Пошукові мітки та GPS-трекери"
+  },
+  {
+    "categoryID": 20,
+    "parentID": 1371,
+    "realcat": 0,
+    "name": "Смартфони"
+  },
+  {
+    "categoryID": 1385,
+    "parentID": 1373,
+    "realcat": 0,
+    "name": "Акумулятори для мобільних телефонів"
+  },
+  {
+    "categoryID": 1386,
+    "parentID": 1373,
+    "realcat": 0,
+    "name": "Дисплеї і тачскріни для телефонів"
+  },
+  {
+    "categoryID": 959,
+    "parentID": 1378,
+    "realcat": 0,
+    "name": "Flash карти пам`яті"
+  },
+  {
+    "categoryID": 47,
+    "parentID": 1378,
+    "realcat": 0,
+    "name": "Flash накопичувачі USB"
+  },
+  {
+    "categoryID": 94,
+    "parentID": 1378,
+    "realcat": 0,
+    "name": "Flash накопичувачі USB під нанесення"
+  },
+  {
+    "categoryID": 19,
+    "parentID": 1378,
+    "realcat": 0,
+    "name": "Диски CD, DVD, Blue-ray"
+  },
+  {
+    "categoryID": 40,
+    "parentID": 1378,
+    "realcat": 0,
+    "name": "Кишені для HDD / SSD"
+  },
+  {
+    "categoryID": 965,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Аксесуари дo графічних планшетів"
+  },
+  {
+    "categoryID": 975,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Аксесуари для ноутбуків"
+  },
+  {
+    "categoryID": 771,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Аксесуари для ПК"
+  },
+  {
+    "categoryID": 93,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Аксесуари для планшетів"
+  },
+  {
+    "categoryID": 104,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Аксесуари до електронних книг"
+  },
+  {
+    "categoryID": 63,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Графічні планшети"
+  },
+  {
+    "categoryID": 92,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Електронні книги"
+  },
+  {
+    "categoryID": 72,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Комп`ютери, моноблоки, неттопи"
+  },
+  {
+    "categoryID": 77,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Комплектуючі для ПК"
+  },
+  {
+    "categoryID": 1419,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Комп'ютерна периферія "
+  },
+  {
+    "categoryID": 84,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Мережеве обладнання"
+  },
+  {
+    "categoryID": 5,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Монітори"
+  },
+  {
+    "categoryID": 31,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Ноутбуки"
+  },
+  {
+    "categoryID": 1589,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Ноутбуки Б/у"
+  },
+  {
+    "categoryID": 1519,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Окуляри для комп`ютера"
+  },
+  {
+    "categoryID": 698,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Офісна техніка"
+  },
+  {
+    "categoryID": 91,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Планшети"
+  },
+  {
+    "categoryID": 17,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Програмне забезпечення"
+  },
+  {
+    "categoryID": 617,
+    "parentID": 1379,
+    "realcat": 0,
+    "name": "Серверне обладнання"
+  },
+  {
+    "categoryID": 1384,
+    "parentID": 1381,
+    "realcat": 0,
+    "name": "Аксесуари для музичного обладнання"
+  },
+  {
+    "categoryID": 1382,
+    "parentID": 1381,
+    "realcat": 0,
+    "name": "Мікшерні пульти"
+  },
+  {
+    "categoryID": 1383,
+    "parentID": 1381,
+    "realcat": 0,
+    "name": "Підсилювачі"
+  },
+  {
+    "categoryID": 1501,
+    "parentID": 1388,
+    "realcat": 0,
+    "name": "Додаткова гарантія"
+  },
+  {
+    "categoryID": 1504,
+    "parentID": 1388,
+    "realcat": 0,
+    "name": "Додатковий захист"
+  },
+  {
+    "categoryID": 1507,
+    "parentID": 1388,
+    "realcat": 0,
+    "name": "Послуги магазину"
+  },
+  {
+    "categoryID": 1481,
+    "parentID": 1388,
+    "realcat": 0,
+    "name": "Сертифікати"
+  },
+  {
+    "categoryID": 1407,
+    "parentID": 1404,
+    "realcat": 0,
+    "name": "GPS трекери"
+  },
+  {
+    "categoryID": 1406,
+    "parentID": 1404,
+    "realcat": 0,
+    "name": "Аксесуари для трекерів"
+  },
+  {
+    "categoryID": 1405,
+    "parentID": 1404,
+    "realcat": 0,
+    "name": "Датчики"
+  },
+  {
+    "categoryID": 1413,
+    "parentID": 1412,
+    "realcat": 0,
+    "name": "Тактична медицина"
+  },
+  {
+    "categoryID": 1414,
+    "parentID": 1412,
+    "realcat": 0,
+    "name": "Тактичне спорядження"
+  },
+  {
+    "categoryID": 966,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "USB-хаби та картрідери"
+  },
+  {
+    "categoryID": 1429,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Аксесуари до клавіатур та мишей"
+  },
+  {
+    "categoryID": 54,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Веб-камери"
+  },
+  {
+    "categoryID": 969,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Геймінг і аксесуари"
+  },
+  {
+    "categoryID": 85,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Зовнішні HDD-накопичувачі"
+  },
+  {
+    "categoryID": 568,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Зовнішні SSD-накопичувачі"
+  },
+  {
+    "categoryID": 24,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Ігрові поверхні"
+  },
+  {
+    "categoryID": 642,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Кабелі та перехідники"
+  },
+  {
+    "categoryID": 33,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Клавіатури"
+  },
+  {
+    "categoryID": 968,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Комплекти: клавіатура та миша"
+  },
+  {
+    "categoryID": 25,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Комп'ютерні колонки"
+  },
+  {
+    "categoryID": 11,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Миші"
+  },
+  {
+    "categoryID": 1378,
+    "parentID": 1419,
+    "realcat": 0,
+    "name": "Накопичувачі інформації інші"
+  },
+  {
+    "categoryID": 392,
+    "parentID": 1426,
+    "realcat": 0,
+    "name": "Вбудована побутова техніка"
+  },
+  {
+    "categoryID": 383,
+    "parentID": 1426,
+    "realcat": 0,
+    "name": "Велика побутова техніка"
+  },
+  {
+    "categoryID": 178,
+    "parentID": 1426,
+    "realcat": 0,
+    "name": "Дрібна техніка для кухні"
+  },
+  {
+    "categoryID": 1530,
+    "parentID": 1426,
+    "realcat": 0,
+    "name": "Світ кави"
+  },
+  {
+    "categoryID": 317,
+    "parentID": 1427,
+    "realcat": 0,
+    "name": "Водонагрівачі"
+  },
+  {
+    "categoryID": 389,
+    "parentID": 1427,
+    "realcat": 0,
+    "name": "Пральні машини"
+  },
+  {
+    "categoryID": 390,
+    "parentID": 1427,
+    "realcat": 0,
+    "name": "Сушильні машини"
+  },
+  {
+    "categoryID": 1445,
+    "parentID": 1444,
+    "realcat": 0,
+    "name": "Антисептики"
+  },
+  {
+    "categoryID": 1165,
+    "parentID": 1444,
+    "realcat": 0,
+    "name": "Ватні диски"
+  },
+  {
+    "categoryID": 1163,
+    "parentID": 1444,
+    "realcat": 0,
+    "name": "Засоби інтимної гігієни"
+  },
+  {
+    "categoryID": 1333,
+    "parentID": 1451,
+    "realcat": 0,
+    "name": "Ракетки для настільного тенісу"
+  },
+  {
+    "categoryID": 1337,
+    "parentID": 1451,
+    "realcat": 0,
+    "name": "Тенісні столи"
+  },
+  {
+    "categoryID": 1594,
+    "parentID": 1455,
+    "realcat": 0,
+    "name": "Аксесуари для стрімінгу (Stream Deck)"
+  },
+  {
+    "categoryID": 1422,
+    "parentID": 1455,
+    "realcat": 0,
+    "name": "Аксесуари до навушників і гарнітур"
+  },
+  {
+    "categoryID": 1040,
+    "parentID": 1455,
+    "realcat": 0,
+    "name": "Аудіо"
+  },
+  {
+    "categoryID": 1381,
+    "parentID": 1455,
+    "realcat": 0,
+    "name": "Музичні інструменти та обладнання"
+  },
+  {
+    "categoryID": 56,
+    "parentID": 1455,
+    "realcat": 0,
+    "name": "Навушники та гарнітури"
+  },
+  {
+    "categoryID": 74,
+    "parentID": 1455,
+    "realcat": 0,
+    "name": "Фото і відео техніка"
+  },
+  {
+    "categoryID": 90,
+    "parentID": 1457,
+    "realcat": 0,
+    "name": "Кронштейни та кріплення"
+  },
+  {
+    "categoryID": 683,
+    "parentID": 1457,
+    "realcat": 0,
+    "name": "Настільні кріплення"
+  },
+  {
+    "categoryID": 1305,
+    "parentID": 1457,
+    "realcat": 0,
+    "name": "Рамки для телевізорів"
+  },
+  {
+    "categoryID": 682,
+    "parentID": 1457,
+    "realcat": 0,
+    "name": "Стійки, тумби, відео стіни, полиці"
+  },
+  {
+    "categoryID": 581,
+    "parentID": 1457,
+    "realcat": 0,
+    "name": "ТВ-антени та ресівери"
+  },
+  {
+    "categoryID": 1039,
+    "parentID": 1457,
+    "realcat": 0,
+    "name": "Універсальні пульти ДК, чохли"
+  },
+  {
+    "categoryID": 1490,
+    "parentID": 1458,
+    "realcat": 0,
+    "name": "Аксесуари до ігрових приставок"
+  },
+  {
+    "categoryID": 1597,
+    "parentID": 1458,
+    "realcat": 0,
+    "name": "Атрибутика та сувеніри для геймерів"
+  },
+  {
+    "categoryID": 1460,
+    "parentID": 1458,
+    "realcat": 0,
+    "name": "Геймерські меблі"
+  },
+  {
+    "categoryID": 972,
+    "parentID": 1458,
+    "realcat": 0,
+    "name": "Ігри"
+  },
+  {
+    "categoryID": 69,
+    "parentID": 1458,
+    "realcat": 0,
+    "name": "Ігрові приставки"
+  },
+  {
+    "categoryID": 1564,
+    "parentID": 1458,
+    "realcat": 0,
+    "name": "Одяг для геймерів"
+  },
+  {
+    "categoryID": 1515,
+    "parentID": 1460,
+    "realcat": 0,
+    "name": "Аксесуари для крісел"
+  },
+  {
+    "categoryID": 125,
+    "parentID": 1460,
+    "realcat": 0,
+    "name": "Крісла для геймерів"
+  },
+  {
+    "categoryID": 1376,
+    "parentID": 1460,
+    "realcat": 0,
+    "name": "Столи для геймерів"
+  },
+  {
+    "categoryID": 686,
+    "parentID": 1461,
+    "realcat": 0,
+    "name": "Аксесуари для квадрокоптера"
+  },
+  {
+    "categoryID": 271,
+    "parentID": 1461,
+    "realcat": 0,
+    "name": "Квадрокоптери"
+  },
+  {
+    "categoryID": 982,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Аксесуари для смарт-годинників і фітнес-браслетів"
+  },
+  {
+    "categoryID": 172,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Електротранспорт"
+  },
+  {
+    "categoryID": 1461,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Квадрокоптери та аксесуари"
+  },
+  {
+    "categoryID": 109,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Розумний будинок"
+  },
+  {
+    "categoryID": 164,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Смарт-годинники"
+  },
+  {
+    "categoryID": 1555,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Смарт-кільця"
+  },
+  {
+    "categoryID": 1424,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Фітнес-браслети"
+  },
+  {
+    "categoryID": 1154,
+    "parentID": 1463,
+    "realcat": 0,
+    "name": "Для укладання волосся"
+  },
+  {
+    "categoryID": 1162,
+    "parentID": 1463,
+    "realcat": 0,
+    "name": "Шампуні, кондиціонери, бальзами"
+  },
+  {
+    "categoryID": 1468,
+    "parentID": 1467,
+    "realcat": 0,
+    "name": "Кріплення для монтажу"
+  },
+  {
+    "categoryID": 652,
+    "parentID": 1467,
+    "realcat": 0,
+    "name": "Патч-корди"
+  },
+  {
+    "categoryID": 653,
+    "parentID": 1467,
+    "realcat": 0,
+    "name": "Патч-панелі й організатори"
+  },
+  {
+    "categoryID": 658,
+    "parentID": 1467,
+    "realcat": 0,
+    "name": "Шафи і бокси"
+  },
+  {
+    "categoryID": 657,
+    "parentID": 1468,
+    "realcat": 0,
+    "name": "Витратні матеріали (мережеве)"
+  },
+  {
+    "categoryID": 67,
+    "parentID": 1468,
+    "realcat": 0,
+    "name": "Ковпачки для конекторів"
+  },
+  {
+    "categoryID": 654,
+    "parentID": 1468,
+    "realcat": 0,
+    "name": "Конектори"
+  },
+  {
+    "categoryID": 659,
+    "parentID": 1468,
+    "realcat": 0,
+    "name": "Короб (кабельний канал)"
+  },
+  {
+    "categoryID": 656,
+    "parentID": 1468,
+    "realcat": 0,
+    "name": "Розетки"
+  },
+  {
+    "categoryID": 655,
+    "parentID": 1468,
+    "realcat": 0,
+    "name": "Стяжки"
+  },
+  {
+    "categoryID": 1475,
+    "parentID": 1476,
+    "realcat": 0,
+    "name": "Аспіратори"
+  },
+  {
+    "categoryID": 1577,
+    "parentID": 1477,
+    "realcat": 0,
+    "name": "Засоби від комах"
+  },
+  {
+    "categoryID": 1479,
+    "parentID": 1477,
+    "realcat": 0,
+    "name": "Засоби для посудомийних машин"
+  },
+  {
+    "categoryID": 1478,
+    "parentID": 1477,
+    "realcat": 0,
+    "name": "Засоби для чищення техніки"
+  },
+  {
+    "categoryID": 1480,
+    "parentID": 1477,
+    "realcat": 0,
+    "name": "Пральні засоби"
+  },
+  {
+    "categoryID": 536,
+    "parentID": 1477,
+    "realcat": 0,
+    "name": "Чистячі засоби до мінімийок"
+  },
+  {
+    "categoryID": 1487,
+    "parentID": 1489,
+    "realcat": 0,
+    "name": "Акумулятори для радіостанцій"
+  },
+  {
+    "categoryID": 1332,
+    "parentID": 1489,
+    "realcat": 0,
+    "name": "Радіостанції (рації)"
+  },
+  {
+    "categoryID": 770,
+    "parentID": 1490,
+    "realcat": 0,
+    "name": "Геймпади, джойстики, керма"
+  },
+  {
+    "categoryID": 1514,
+    "parentID": 1490,
+    "realcat": 0,
+    "name": "Інші аксесуари для ігрових консолей"
+  },
+  {
+    "categoryID": 455,
+    "parentID": 1490,
+    "realcat": 0,
+    "name": "Окуляри віртуальної реальності"
+  },
+  {
+    "categoryID": 1160,
+    "parentID": 1491,
+    "realcat": 0,
+    "name": "Гелі для душа"
+  },
+  {
+    "categoryID": 1157,
+    "parentID": 1491,
+    "realcat": 0,
+    "name": "Дезодоранти"
+  },
+  {
+    "categoryID": 1158,
+    "parentID": 1491,
+    "realcat": 0,
+    "name": "Мило"
+  },
+  {
+    "categoryID": 615,
+    "parentID": 1492,
+    "realcat": 0,
+    "name": "Картриджі для касових апаратів"
+  },
+  {
+    "categoryID": 616,
+    "parentID": 1492,
+    "realcat": 0,
+    "name": "Картриджі для маркувальних принтерів"
+  },
+  {
+    "categoryID": 257,
+    "parentID": 1493,
+    "realcat": 0,
+    "name": "PoE інжектори"
+  },
+  {
+    "categoryID": 1182,
+    "parentID": 1493,
+    "realcat": 0,
+    "name": "Аксесуари до мережевого"
+  },
+  {
+    "categoryID": 261,
+    "parentID": 1493,
+    "realcat": 0,
+    "name": "Антени"
+  },
+  {
+    "categoryID": 1502,
+    "parentID": 1501,
+    "realcat": 0,
+    "name": "+1 рік гарантії"
+  },
+  {
+    "categoryID": 1503,
+    "parentID": 1501,
+    "realcat": 0,
+    "name": "+2 роки гарантії"
+  },
+  {
+    "categoryID": 1582,
+    "parentID": 1501,
+    "realcat": 0,
+    "name": "Додаткова гарантія для зарядних станцій"
+  },
+  {
+    "categoryID": 1505,
+    "parentID": 1504,
+    "realcat": 0,
+    "name": "Захист від пошкоджень"
+  },
+  {
+    "categoryID": 1506,
+    "parentID": 1504,
+    "realcat": 0,
+    "name": "Суперсервіс"
+  },
+  {
+    "categoryID": 1509,
+    "parentID": 1507,
+    "realcat": 0,
+    "name": "Встановлення програм"
+  },
+  {
+    "categoryID": 1521,
+    "parentID": 1507,
+    "realcat": 0,
+    "name": "Допомога онлайн"
+  },
+  {
+    "categoryID": 1511,
+    "parentID": 1507,
+    "realcat": 0,
+    "name": "Налаштування Apple"
+  },
+  {
+    "categoryID": 1510,
+    "parentID": 1507,
+    "realcat": 0,
+    "name": "Налаштування гаджетів"
+  },
+  {
+    "categoryID": 1512,
+    "parentID": 1507,
+    "realcat": 0,
+    "name": "Налаштування телевізорів"
+  },
+  {
+    "categoryID": 1508,
+    "parentID": 1507,
+    "realcat": 0,
+    "name": "Сервіси для гаджетів"
+  },
+  {
+    "categoryID": 1526,
+    "parentID": 1524,
+    "realcat": 0,
+    "name": "Корм для котів"
+  },
+  {
+    "categoryID": 1525,
+    "parentID": 1524,
+    "realcat": 0,
+    "name": "Корм для собак"
+  },
+  {
+    "categoryID": 1585,
+    "parentID": 1530,
+    "realcat": 0,
+    "name": "Електричні гейзерні кавоварки і турки"
+  },
+  {
+    "categoryID": 1531,
+    "parentID": 1530,
+    "realcat": 0,
+    "name": "Кавоварки"
+  },
+  {
+    "categoryID": 186,
+    "parentID": 1530,
+    "realcat": 0,
+    "name": "Кавомашини"
+  },
+  {
+    "categoryID": 187,
+    "parentID": 1530,
+    "realcat": 0,
+    "name": "Кавомолки"
+  },
+  {
+    "categoryID": 1536,
+    "parentID": 1530,
+    "realcat": 0,
+    "name": "Капучінатори (спінювачі молока)"
+  },
+  {
+    "categoryID": 799,
+    "parentID": 1530,
+    "realcat": 0,
+    "name": "Ручні кавомолки"
+  },
+  {
+    "categoryID": 1542,
+    "parentID": 1539,
+    "realcat": 0,
+    "name": "Аксесуари до туалетів для тварин"
+  },
+  {
+    "categoryID": 1540,
+    "parentID": 1539,
+    "realcat": 0,
+    "name": "Наповнювачі туалетів"
+  },
+  {
+    "categoryID": 1541,
+    "parentID": 1539,
+    "realcat": 0,
+    "name": "Туалети для тварин"
+  },
+  {
+    "categoryID": 1559,
+    "parentID": 1547,
+    "realcat": 0,
+    "name": "Паперова продукція"
+  },
+  {
+    "categoryID": 1548,
+    "parentID": 1547,
+    "realcat": 0,
+    "name": "Усі книги"
+  },
+  {
+    "categoryID": 1560,
+    "parentID": 1547,
+    "realcat": 0,
+    "name": "Щоденники, планери, блокноти"
+  },
+  {
+    "categoryID": 1552,
+    "parentID": 1549,
+    "realcat": 0,
+    "name": "Охолодження для SSD та жорстких дисків"
+  },
+  {
+    "categoryID": 1551,
+    "parentID": 1549,
+    "realcat": 0,
+    "name": "Охолодження для відеокарт"
+  },
+  {
+    "categoryID": 1550,
+    "parentID": 1549,
+    "realcat": 0,
+    "name": "Охолодження для корпусів"
+  },
+  {
+    "categoryID": 1553,
+    "parentID": 1549,
+    "realcat": 0,
+    "name": "Охолодження для пам`яті"
+  },
+  {
+    "categoryID": 23,
+    "parentID": 1549,
+    "realcat": 0,
+    "name": "Охолодження для процесорів"
+  },
+  {
+    "categoryID": 1562,
+    "parentID": 1559,
+    "realcat": 0,
+    "name": "Блокноти, зошити офісні"
+  },
+  {
+    "categoryID": 726,
+    "parentID": 1580,
+    "realcat": 0,
+    "name": "Доступи до сервісів"
+  },
+  {
+    "categoryID": 1523,
+    "parentID": 1580,
+    "realcat": 0,
+    "name": "Онлайн-кінотеатри та ТБ підписки"
+  },
+  {
+    "categoryID": 1587,
+    "parentID": 1586,
+    "realcat": 0,
+    "name": "Напої"
+  },
+  {
+    "categoryID": 1584,
+    "parentID": 1587,
+    "realcat": 0,
+    "name": "Кава"
+  },
+  {
+    "categoryID": 1588,
+    "parentID": 1587,
+    "realcat": 0,
+    "name": "Чай"
+  }
+]

@@ -1,0 +1,30 @@
+@media (min-width: 1200px) {
+    .ast-container, 
+    .ast-plain-container.ast-no-sidebar #primary,
+    .ast-plain-container #primary {
+        margin-top: 0;
+        padding-top: 0;
+    }
+}
+
+.ast-single-post .entry-content .wc-block-product a { /*заголовок карточки товару на головній сторінці у дві строки максимум*/
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.4;
+    min-height: 2.8em;
+}
+.wc-block-components-totals-footer-item .wc-block-components-totals-item__label {
+    font-size: 0 !important; /*переклад тексту Total price*/
+}
+
+.wc-block-components-totals-footer-item .wc-block-components-totals-item__label::after {
+    content: "Орієнтовна сума"; /*переклад тексту Total price*/
+    font-size: 18px;
+    font-weight: 600;
+}
+.wp-block-woocommerce-cart-order-summary-block .wp-block-woocommerce-cart-order-summary-totals-block {
+  display: none !important; /*Не показувати блок підсумки кошика: безкоштовна доставка*/
+}
+
