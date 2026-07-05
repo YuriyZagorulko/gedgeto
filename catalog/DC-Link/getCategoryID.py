@@ -9,7 +9,7 @@ import csv
 # =========================
 def load_env():
     env_path = os.path.join(
-        os.path.dirname(__file__), ".env"
+        os.path.dirname(__file__), "../.env"
     )
     with open(env_path, "r", encoding="utf-8") as f:
         for line in f:

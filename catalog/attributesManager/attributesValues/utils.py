@@ -136,9 +136,11 @@ def normalize_attribute_name(
     """
     Применяет:
 
-    1) attribute_remove.json
+    1) attribute_remove.json (original name)
 
     2) attributes_final.json
+
+    3) attribute_remove.json (mapped name)
 
     Возвращает None если атрибут удален.
     """
@@ -151,7 +153,13 @@ def normalize_attribute_name(
     if name in remove_set:
         return None
 
-    return mapping.get(name, name)
+    mapped = mapping.get(name, name)
+
+    # Also check if the mapped name is in the remove set
+    if mapped in remove_set:
+        return None
+
+    return mapped
 
 
 def normalize_attribute_value(

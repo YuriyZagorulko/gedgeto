@@ -40,6 +40,14 @@ SUPPORTED_EXTENSIONS = {
     ".json"
 }
 
+REPORT_DIR = SCRIPT_DIR / "reports"
+
+REPORT_NEW_VALUES = REPORT_DIR / "new_attribute_values.json"
+
+REPORT_STATISTICS = REPORT_DIR / "attribute_statistics.json"
+
+REPORT_UNKNOWN = REPORT_DIR / "unknown_attributes.json"
+
 
 # ==========================================================
 # MAIN
@@ -150,6 +158,25 @@ def main():
     #
 
     mapping.save()
+
+    #
+    # save reports
+    #
+
+    save_json(
+        REPORT_NEW_VALUES,
+        stats.export_new_values()
+    )
+
+    save_json(
+        REPORT_STATISTICS,
+        stats.export_attribute_statistics()
+    )
+
+    save_json(
+        REPORT_UNKNOWN,
+        stats.export_unknown_attributes()
+    )
 
     #
     # report

@@ -21,7 +21,7 @@ wp-content/plugins/*
 !wp-content/plugins/your-custom-plugin/ # Keep your custom plugin
 
 # Catalog generated files
-catalog/DC-Link/.env
+catalog/.env
 
 # General
 .DS_Store
