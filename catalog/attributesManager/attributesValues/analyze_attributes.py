@@ -10,7 +10,6 @@ from pathlib import Path
 
 from utils import (
     find_supplier_files,
-    normalize_attribute_name,
     save_json
 )
 
@@ -18,12 +17,18 @@ from mapping import MappingManager
 from parsers import parse_file, can_parse
 from statistics import Statistics
 
-
 # ==========================================================
 # SETTINGS
 # ==========================================================
 
 SCRIPT_DIR = Path(__file__).resolve().parent
+
+# Path to attributes_final.json for syncing
+ATTRIBUTES_FINAL_FILE = (
+    SCRIPT_DIR.parent.parent /
+    "attributesManager" /
+    "attributes_final.json"
+)
 
 SUPPLIERS_ROOTS = [
     SCRIPT_DIR.parent.parent / "suppliers",   # catalog/suppliers
@@ -122,14 +127,10 @@ def main():
                 processed_products.add(product_key)
 
             #
-            # attribute remove + mapping
+            # attribute remove + mapping + is_allowed
             #
 
-            mapped_attribute = normalize_attribute_name(
-                attribute,
-                mapping.attribute_remove,
-                mapping.attribute_mapping
-            )
+            mapped_attribute = mapping.map_attribute(attribute)
 
             if mapped_attribute is None:
                 stats.add_removed()
@@ -168,6 +169,22 @@ def main():
 
             if mapping.ensure_value(mapped_attribute, value):
                 stats.add_new_value(mapped_attribute, value)
+
+    #
+    # deduplicate attributes
+    #
+
+    dedup_report = mapping.deduplicate_attributes()
+
+    if dedup_report["merged"] or dedup_report["removed"]:
+        print()
+        print("=" * 60)
+        print("DEDUPLICATION")
+        print("=" * 60)
+        for item in dedup_report["merged"]:
+            print(f"  Merged: {item['from']} -> {item['to']} ({item['values_merged']} values)")
+        for key in dedup_report["removed"]:
+            print(f"  Removed empty: {key}")
 
     #
     # save mapping
