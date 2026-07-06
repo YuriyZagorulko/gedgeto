@@ -12,6 +12,50 @@ from utils import (
 )
 
 
+# Максимальная длина значения атрибута
+# Всё длиннее — не атрибут, а описание
+MAX_VALUE_LENGTH = 150
+
+# Значения-шум, которые не стоит добавлять в маппинг
+NOISE_VALUES = {
+    "-",
+    "—",
+    "немає даних",
+    "немає даниих",
+    "N/A",
+    "n/a",
+    "",
+}
+
+# Глобальные значения, общие для многих атрибутов
+# Автоматически добавляются в __global__ при запуске
+GLOBAL_MAPPING = {
+    "є": "Є",
+    "немає": "Немає",
+    "нет": "Немає",
+    "так": "Так",
+    "ні": "Ні",
+    "Немає даних": "Немає даних",
+    "немає даних": "Немає даних",
+    "Нет": "Немає",
+    "не": "Немає",
+    "no": "Ні",
+    "No": "Ні",
+    "yes": "Так",
+    "Yes": "Так",
+}
+
+
+def _is_noise(value):
+    """Проверяет, является ли значение шумом."""
+    return value in NOISE_VALUES
+
+
+def _is_too_long(value):
+    """Проверяет, не слишком ли длинное значение."""
+    return len(value) > MAX_VALUE_LENGTH
+
+
 class MappingManager:
 
     def __init__(self, config_dir="../config"):
@@ -63,6 +107,16 @@ class MappingManager:
                 "__global__": {}
             }
         )
+
+        # Гарантируем наличие __global__
+        if "__global__" not in self.value_mapping:
+            self.value_mapping["__global__"] = {}
+
+        # Добавляем глобальные значения, которых ещё нет
+        # (никогда не перезаписываем существующие)
+        for key, val in GLOBAL_MAPPING.items():
+            if key not in self.value_mapping["__global__"]:
+                self.value_mapping["__global__"][key] = val
 
     # =======================================================
     # ATTRIBUTE NAME
@@ -119,6 +173,19 @@ class MappingManager:
         attribute,
         value
     ):
+        """
+        Добавляет новое значение если его еще нет.
+        Пропускает шумовые значения и слишком длинные.
+        Возвращает True если было добавлено.
+        """
+
+        # Пропускаем шумовые значения
+        if _is_noise(value):
+            return False
+
+        # Пропускаем слишком длинные значения (описания, а не атрибуты)
+        if _is_too_long(value):
+            return False
 
         if attribute not in self.value_mapping:
             self.value_mapping[attribute] = {}

@@ -15,10 +15,31 @@ from utils import normalize_text
 # PUBLIC
 # ==========================================================
 
-def parse_file(file):
+def can_parse(file):
+    """
+    Проверяет, можно ли парсить файл.
+    Возвращает False для нетоварных файлов
+    (например, категории, конфиги).
+    """
 
     file = Path(file)
+    suffix = file.suffix.lower()
 
+    if suffix == ".json":
+        return _can_parse_dclink(file)
+
+    if suffix in (".xml", ".yml"):
+        return True  # itlink
+
+    return False
+
+
+def parse_file(file):
+    """
+    Парсит файл и возвращает строки атрибутов.
+    """
+
+    file = Path(file)
     suffix = file.suffix.lower()
 
     if suffix == ".json":
@@ -37,31 +58,23 @@ def parse_file(file):
 
 def parse_itlink(file):
     """
-    Возвращает
-
-    supplier
-    sku
-    attribute
-    value
+    Yield: supplier, sku, product_idx, attribute, value
     """
 
     tree = ET.parse(file)
     root = tree.getroot()
 
-    # Detect supplier by parent folder name
     supplier = file.parent.name.lower()
 
-    for offer in root.findall(".//offer"):
+    for offer_idx, offer in enumerate(root.findall(".//offer")):
 
-        sku = (
+        sku = normalize_text(
             offer.findtext("vendorCode")
             or
             offer.findtext("id")
             or
             ""
         )
-
-        sku = normalize_text(sku)
 
         for param in offer.findall("param"):
 
@@ -82,6 +95,7 @@ def parse_itlink(file):
             yield {
                 "supplier": supplier,
                 "sku": sku,
+                "product_idx": offer_idx,
                 "attribute": attribute,
                 "value": value
             }
@@ -91,31 +105,46 @@ def parse_itlink(file):
 # DCLINK
 # ==========================================================
 
+def _can_parse_dclink(file):
+    """
+    Проверяет, что json-файл содержит product_code
+    (товары, а не категории/конфиги).
+    """
+
+    try:
+        with open(file, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return False
+
+    if not isinstance(data, list) or len(data) == 0:
+        return False
+
+    # Товарный файл должен иметь product_code
+    first = data[0]
+    if not isinstance(first, dict):
+        return False
+
+    return "product_code" in first
+
+
 def parse_dclink(file):
     """
-    dclink_products.json
+    Yield: supplier, sku, product_idx, attribute, value
     """
 
-    # Detect supplier by parent folder name
     supplier = file.parent.name.lower()
 
-    with open(
-        file,
-        encoding="utf-8"
-    ) as f:
-
+    with open(file, encoding="utf-8") as f:
         products = json.load(f)
 
-    for product in products:
+    for product_idx, product in enumerate(products):
 
         sku = normalize_text(
             product.get("product_code")
         )
 
-        options = product.get(
-            "options",
-            []
-        )
+        options = product.get("options", [])
 
         for option in options:
 
@@ -136,6 +165,7 @@ def parse_dclink(file):
             yield {
                 "supplier": supplier,
                 "sku": sku,
+                "product_idx": product_idx,
                 "attribute": attribute,
                 "value": value
             }
@@ -149,6 +179,7 @@ def detect_supplier(file):
     """
     Detect supplier by parent folder name.
     """
+
     file = Path(file)
     parent = file.parent.name.lower()
 
@@ -158,7 +189,6 @@ def detect_supplier(file):
     if parent == "itlink":
         return "itlink"
 
-    # Fallback: guess by format
     if file.suffix.lower() == ".json":
         return "dclink"
 
