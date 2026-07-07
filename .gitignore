@@ -22,6 +22,7 @@ wp-content/plugins/*
 
 # Catalog generated files
 catalog/.env
+catalog/DC-Link/dclink_products.json
 
 # General
 .DS_Store
