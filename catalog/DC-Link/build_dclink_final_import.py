@@ -1,6 +1,25 @@
 import json
 import csv
+import sys
+import os
 from collections import Counter, defaultdict
+
+
+# Add attributesManager to the Python path so imports work from the DC-Link directory
+_ATTR_MANAGER_DIR = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    "..",
+    "attributesManager"
+)
+if _ATTR_MANAGER_DIR not in sys.path:
+    sys.path.insert(0, _ATTR_MANAGER_DIR)
+
+from attribute_processor import (
+    process_attribute,
+    supplier_name_to_woo_name,
+    is_global_woo_name,
+    merge_attributes,
+)
 
 
 # =========================
@@ -11,7 +30,7 @@ SUPPLIER_SLUG = "dclink"
 SKU_PREFIX = "DCL-"
 
 USD_TO_UAH = 44.3
-MARKUP = 1.40
+MARKUP = 1.30
 
 JSON_FILE = "dclink_products.json"
 WC_EXPORT_FILE = "../woocommerce_export.csv"
@@ -20,6 +39,7 @@ OUTPUT_FILE = "woocommerce_import_dclink_final.csv"
 CATEGORIES_FILE = "dclink_categories.json"
 CATEGORY_MAPPING_FILE = "../category_mapping.json"
 UNKNOWN_CATEGORY_FILE = "unknown_categories_dclink.txt"
+UNKNOWN_ATTRIBUTES_FILE = "unknown_attributes_dclink.txt"
 
 DUPLICATE_REPORT = "dclink_duplicate_report.txt"
 
@@ -198,6 +218,11 @@ new_products = {}
 duplicate_skus = 0
 duplicate_list = defaultdict(list)
 empty_sku = 0
+
+# State for unknown attributes log and dynamic column count
+unknown_attributes_log = set()   # set of (supplier_name, woo_name, sku)
+max_attr_count = 0
+
 # =========================
 # BUILD PRODUCTS
 # =========================
@@ -276,6 +301,32 @@ for item in feed:
     )
 
 
+    # Process raw attributes through the attribute processor
+    raw_options = item.get("options") or []
+    processed_attrs = []
+    for opt in raw_options:
+        opt_name = (opt.get("OptionName") or "").strip()
+        opt_value = (opt.get("ValueName") or "").strip()
+        if opt_name and opt_value:
+            result = process_attribute(opt_name, opt_value)
+            if result is not None:
+                processed_attrs.append(result)
+            else:
+                # Attribute was skipped — log if because mapped name is not global
+                woo_candidate = supplier_name_to_woo_name(opt_name)
+                if not is_global_woo_name(woo_candidate):
+                    unknown_attributes_log.add(
+                        (opt_name, woo_candidate, sku)
+                    )
+
+    # Merge duplicate WooCommerce attribute names (combine values with " | ")
+    merged_dict = merge_attributes(processed_attrs)
+    merged_list = list(merged_dict.items())
+
+    # Track maximum attribute count for dynamic column generation
+    if len(merged_list) > max_attr_count:
+        max_attr_count = len(merged_list)
+
     new_products[sku] = {
 
         "Name":
@@ -312,7 +363,10 @@ for item in feed:
             "1",
 
         "supplier_sku":
-            sku_raw
+            sku_raw,
+
+        "Attributes":
+            merged_list     # deduplicated list of (woo_name, value)
     }
 
 
@@ -656,7 +710,7 @@ print(
 
 
 # =========================
-# EXPORT
+# EXPORT (dynamic columns)
 # =========================
 
 with open(
@@ -668,6 +722,17 @@ with open(
 
     writer = csv.writer(f)
 
+
+    # Build attribute column headers — determine count dynamically
+    dynamic_attr_count = max_attr_count
+    attr_headers = []
+    for i in range(1, dynamic_attr_count + 1):
+        attr_headers.extend([
+            f"Назва {i} атрибуту",
+            f"{i} значення атрибуту",
+            f"Атрибут {i} видимий",
+            f"Атрибут {i} глобальний"
+        ])
 
     writer.writerow([
 
@@ -687,7 +752,8 @@ with open(
         "Brand",
         "In stock?",
         "Meta: supplier_slug",
-        "Meta: supplier_sku"
+        "Meta: supplier_sku",
+        *attr_headers
 
     ])
 
@@ -698,6 +764,15 @@ with open(
             p.get("Visibility") == "hidden"
         )
 
+        # Build attribute columns — use merged + deduplicated Attributes list
+        attrs = p.get("Attributes") or []
+        attr_cols = []
+        for i in range(dynamic_attr_count):
+            if i < len(attrs):
+                woo_name, woo_value = attrs[i]
+                attr_cols.extend([woo_name, woo_value, "1", "1"])
+            else:
+                attr_cols.extend(["", "", "", ""])
 
         writer.writerow([
 
@@ -739,7 +814,9 @@ with open(
             p.get(
                 "supplier_sku",
                 ""
-            )
+            ),
+
+            *attr_cols
 
         ])
 
@@ -762,6 +839,26 @@ with open(
 
         f.write(
             cat + "\n"
+        )
+
+
+
+# =========================
+# UNKNOWN ATTRIBUTES
+# =========================
+
+with open(
+    UNKNOWN_ATTRIBUTES_FILE,
+    "w",
+    encoding="utf-8"
+) as f:
+
+    for supplier_name, woo_name, sku in sorted(
+        unknown_attributes_log,
+        key=lambda x: (x[1], x[0])
+    ):
+        f.write(
+            f"{supplier_name}\t{woo_name}\t{sku}\n"
         )
 
 
@@ -796,6 +893,11 @@ print(
 )
 
 print(
+    f"Неизвестных атрибутов (не в woocommerce_global_attributes.csv):",
+    len(unknown_attributes_log)
+)
+
+print(
     f"Продуктов в Uncategorized: {len(uncategorized_items)}"
 )
 
@@ -808,4 +910,8 @@ print(
 
 print(
     f"Файл неизвестных категорий: {UNKNOWN_CATEGORY_FILE}"
+)
+
+print(
+    f"Файл неизвестных атрибутов: {UNKNOWN_ATTRIBUTES_FILE}"
 )

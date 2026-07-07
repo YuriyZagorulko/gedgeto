@@ -28,3 +28,4 @@ catalog/DC-Link/dclink_products.json
 .DS_Store
 *.log
 *.bak
+__pycache__/

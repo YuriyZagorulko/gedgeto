@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-06-21 15:46">
+<yml_catalog date="2026-07-07 13:54">
   <shop>
     <name>IT-Link</name>
     <company>IT-Link</company>
@@ -9,7 +9,7 @@
     <url>https://it-link.ua/</url>
     <currencies>
       <currency id="UAH" rate="1" plus="0" />
-      <currency id="UAH" rate="44.95" plus="0" />
+      <currency id="UAH" rate="44.6" plus="0" />
     </currencies>
     <categories>
       <category id="4d06d5ac-d49f-11ea-80c4-000c29e58d51">Кулери</category>
@@ -27,8 +27,8 @@
     <offers>
       <offer id="46871" available="true">
         <url>https://it-link.ua/catalog/item/46871</url>
-        <price>155.1</price>
-        <rrp>189</rrp>
+        <price>157.2</price>
+        <rrp>199</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00146871.jpg</picture>
         <name>DeepCool Розгалужувач живлення FH-04 для підключення 4х PWM 12V 3/4-pin вентиляторів до материнської</name>
@@ -64,20 +64,6 @@
         <vendorCode>USB-NIC-1427-100</vendorCode>
         <vendor>Dynamode</vendor>
         <barcode>6907590632151</barcode>
-        <categoryId>4d06d5ca-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Виробник">Dynamode</param>
-      </offer>
-      <offer id="39625" available="true">
-        <url>https://it-link.ua/catalog/item/39625</url>
-        <price>134.04</price>
-        <rrp>179</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00139625.jpg</picture>
-        <name>Адаптер Dynamode USB 2.0 A Male - 1*RS-232 (COM) брелок, чипсет CH340, длина кабеля 60 см</name>
-        <vendorCode>USB-SERIAL-2</vendorCode>
-        <vendor>Dynamode</vendor>
-        <barcode>6901270278974</barcode>
         <categoryId>4d06d5ca-d49f-11ea-80c4-000c29e58d51</categoryId>
         <manufacturer_warranty>12</manufacturer_warranty>
         <param name="Виробник">Dynamode</param>
@@ -244,8 +230,8 @@
       </offer>
       <offer id="44558" available="true">
         <url>https://it-link.ua/catalog/item/44558</url>
-        <price>29.34</price>
-        <rrp>85</rrp>
+        <price>26.04</price>
+        <rrp>79</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00144558.jpg</picture>
         <name>Адаптер Lapara USB 3.1 Type-C male на Micro USB female OTG для заряджання, білий</name>
@@ -301,7 +287,7 @@
       </offer>
       <offer id="44157" available="true">
         <url>https://it-link.ua/catalog/item/44157</url>
-        <price>7.02</price>
+        <price>5.04</price>
         <rrp>25</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00144157.jpg</picture>
@@ -315,7 +301,7 @@
       </offer>
       <offer id="44059" available="true">
         <url>https://it-link.ua/catalog/item/44059</url>
-        <price>7.02</price>
+        <price>5.04</price>
         <rrp>25</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00144059.jpg</picture>
@@ -343,8 +329,8 @@
       </offer>
       <offer id="43984" available="true">
         <url>https://it-link.ua/catalog/item/43984</url>
-        <price>29.34</price>
-        <rrp>85</rrp>
+        <price>26.04</price>
+        <rrp>79</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00143984.jpg</picture>
         <name>Адаптер Lapara компактний OTG USB 2.0 Female - USB-Micro Male для смартфонів/планшів. з підтрим. OTG</name>
@@ -505,8 +491,8 @@
       </offer>
       <offer id="45219" available="true">
         <url>https://it-link.ua/catalog/item/45219</url>
-        <price>107.94</price>
-        <rrp>159</rrp>
+        <price>99.96</price>
+        <rrp>155</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00145219.jpg</picture>
         <name>Адаптер STLab HDMI male - VGA F емулятор монітора, без додадкових кабелів, чорний</name>
@@ -519,8 +505,8 @@
       </offer>
       <offer id="44449" available="true">
         <url>https://it-link.ua/catalog/item/44449</url>
-        <price>107.94</price>
-        <rrp>159</rrp>
+        <price>99.96</price>
+        <rrp>155</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00144449.jpg</picture>
         <name>Адаптер STLab HDMI (PC/laptop) - VGA F(Monitor) для підкл. PS3/PS4, аудіо та кабель USB у комплекті</name>
@@ -603,8 +589,8 @@
       </offer>
       <offer id="46533" available="true">
         <url>https://it-link.ua/catalog/item/46533</url>
-        <price>641.04</price>
-        <rrp>729</rrp>
+        <price>679.02</price>
+        <rrp>769</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00146533.jpg</picture>
         <name>Адаптер підключ. HDD 2,5"/3,5" SATA/SSD до порту USB3.0 +контейнер Maiwo захисний для HDD 3,5", чорн</name>
@@ -631,8 +617,8 @@
       </offer>
       <offer id="44314" available="true">
         <url>https://it-link.ua/catalog/item/44314</url>
-        <price>259.92</price>
-        <rrp>315</rrp>
+        <price>243</price>
+        <rrp>299</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00144314.jpg</picture>
         <name>Адаптер підключення HDD 2,5" SATA/SSD до порту USB3.0 +контейнер Maiwo захисний для HDD 2,5", чорний</name>
@@ -659,8 +645,8 @@
       </offer>
       <offer id="43581" available="true">
         <url>https://it-link.ua/catalog/item/43581</url>
-        <price>123.9</price>
-        <rrp>149</rrp>
+        <price>115.92</price>
+        <rrp>139</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00143581.jpg</picture>
         <name>Бездротовий Bluetooth 4.0 USB адаптер STLab міні, радіус дії до 50 м, чорний</name>
@@ -717,8 +703,8 @@
       </offer>
       <offer id="38171" available="true">
         <url>https://it-link.ua/catalog/item/38171</url>
-        <price>155.1</price>
-        <rrp>189</rrp>
+        <price>157.2</price>
+        <rrp>199</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00138171.webp</picture>
         <name>Вентилятор Deepcool для корпусу XFAN 120 120x120x25мм, HB, 1300об/хв, 3-4pin 26дБ чорный</name>
@@ -735,8 +721,8 @@
       </offer>
       <offer id="48609" available="true">
         <url>https://it-link.ua/catalog/item/48609</url>
-        <price>243.66</price>
-        <rrp>299</rrp>
+        <price>246.42</price>
+        <rrp>329</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00148609.jpg</picture>
         <name>Вентилятор Deepcool для корпусу RF120FS 120x120x25мм, HB, 500-1500 об/хв, &gt;27дБ</name>
@@ -772,6 +758,27 @@
         <param name="Лінійка">iPPC</param>
         <param name="Виробник">Noctua</param>
       </offer>
+      <offer id="42311" available="true">
+        <url>https://it-link.ua/catalog/item/42311</url>
+        <price>1154.4</price>
+        <rrp>1449</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00142311.jpg</picture>
+        <name>Вентилятор Noctua NF-F12iPPC-3000 PWM для корпусу 120x120x25мм SSO2 750-3000 об/хв 43,5 дБ</name>
+        <vendorCode>NF-F12iPPC-3000 PWM</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>4716123315414</barcode>
+        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Розміри вентилятора, мм">120x120x25мм</param>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Конектор (роз'єм), pin">4pin PWM</param>
+        <param name="Призначення вентилятора">для корпусу</param>
+        <param name="Кількість у коробці, шт">20шт. в коробці</param>
+        <param name="Колір">чорний</param>
+        <param name="Лінійка">iPPC</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
       <offer id="43511" available="true">
         <url>https://it-link.ua/catalog/item/43511</url>
         <price>1218.25</price>
@@ -793,30 +800,28 @@
         <param name="Колір">чорний</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="47013" available="true">
-        <url>https://it-link.ua/catalog/item/47013</url>
-        <price>1170</price>
-        <rrp>1449</rrp>
+      <offer id="43451" available="true">
+        <url>https://it-link.ua/catalog/item/43451</url>
+        <price>1308</price>
+        <rrp>1609</rrp>
         <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00147013.jpg</picture>
-        <name>Вентилятор Noctua NF-F12PWM CHROMAX BLACK SWAP для корпусу 120x120x25мм SSO2 300-1500об/хв</name>
-        <vendorCode>NF-F12PWM CHROMAX.BLACK.SWAP</vendorCode>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00143451.jpg</picture>
+        <name>Вентилятор Noctua NF-A14iPPC-3000 PWM для корпусу 140x140x25мм SSO2 750-3000 об/хв </name>
+        <vendorCode>NF-A14iPPC-3000 PWM</vendorCode>
         <vendor>Noctua</vendor>
-        <barcode>9010018100402</barcode>
+        <barcode>4716123315452</barcode>
         <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
         <manufacturer_warranty>72</manufacturer_warranty>
-        <param name="Розміри вентилятора, мм">120x120x25мм</param>
+        <param name="Розміри вентилятора, мм">140x140x25мм</param>
         <param name="Тип підшипника">SSO2</param>
-        <param name="Швидкість обертання, об/хв">300 - 1500 об/хв</param>
         <param name="Конектор (роз'єм), pin">4pin PWM</param>
         <param name="Призначення вентилятора">для корпусу</param>
         <param name="Кількість у коробці, шт">20шт. в коробці</param>
         <param name="Колір">чорний</param>
-        <param name="Додатково">длина кабеля 1см+30см NA-EC1, набор антивибрационных прокладок 6 цветов х4шт</param>
-        <param name="Лінійка">CHROMAX</param>
+        <param name="Лінійка">iPPC</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="47014" available="true">
+      <offer id="47014" available="false">
         <url>https://it-link.ua/catalog/item/47014</url>
         <price>678</price>
         <rrp>839</rrp>
@@ -855,23 +860,44 @@
         <param name="Колір">сірий</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="42308" available="false">
-        <url>https://it-link.ua/catalog/item/42308</url>
-        <price>744</price>
-        <rrp>919</rrp>
+      <offer id="42309" available="true">
+        <url>https://it-link.ua/catalog/item/42309</url>
+        <price>588</price>
+        <rrp>729</rrp>
         <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00142308.jpg</picture>
-        <name>Вентилятор Noctua NF-P14s redux-1500 PWM для корпусу 140x140x25мм SSO 300-1500 об/хв </name>
-        <vendorCode>NF-P14s redux-1500 PWM</vendorCode>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00142309.jpg</picture>
+        <name>Вентилятор Noctua NF-S12B redux-1200 PWM для корпусу 120x120x25мм SSO 400-1200 об/хв </name>
+        <vendorCode>NF-S12B redux-1200 PWM</vendorCode>
         <vendor>Noctua</vendor>
-        <barcode>4716123315230</barcode>
+        <barcode>4716123315285</barcode>
         <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
         <manufacturer_warranty>72</manufacturer_warranty>
-        <param name="Розміри вентилятора, мм">140x140x25мм</param>
+        <param name="Розміри вентилятора, мм">120x120x25мм</param>
         <param name="Тип підшипника">SSO Bearing</param>
         <param name="Конектор (роз'єм), pin">4pin PWM</param>
         <param name="Призначення вентилятора">для корпусу</param>
         <param name="Кількість у коробці, шт">20шт. в коробці</param>
+        <param name="Колір">сірий</param>
+        <param name="Лінійка">REDUX</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="46147" available="true">
+        <url>https://it-link.ua/catalog/item/46147</url>
+        <price>666</price>
+        <rrp>839</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00146147.jpg</picture>
+        <name>Вентилятор Noctua NF-P12 redux-1700 PWM для корпусу 120x120x25мм SSO 450-1700 об/хв </name>
+        <vendorCode>NF-P12 redux-1700 PWM</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018100365</barcode>
+        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Розміри вентилятора, мм">120x120x25мм</param>
+        <param name="Тип підшипника">SSO Bearing</param>
+        <param name="Конектор (роз'єм), pin">4pin PWM</param>
+        <param name="Призначення вентилятора">для корпусу</param>
+        <param name="Кількість у коробці, шт">40шт. в коробці</param>
         <param name="Колір">сірий</param>
         <param name="Лінійка">REDUX</param>
         <param name="Виробник">Noctua</param>
@@ -962,7 +988,7 @@
         <param name="Лінійка">REDUX</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="43110" available="true">
+      <offer id="43110" available="false">
         <url>https://it-link.ua/catalog/item/43110</url>
         <price>588</price>
         <rrp>729</rrp>
@@ -1022,7 +1048,7 @@
         <param name="Колір">бежевий/коричневий</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="46148" available="true">
+      <offer id="46148" available="false">
         <url>https://it-link.ua/catalog/item/46148</url>
         <price>1350</price>
         <rrp>1669</rrp>
@@ -1100,6 +1126,25 @@
         <manufacturer_warranty>72</manufacturer_warranty>
         <param name="Розміри вентилятора, мм">40x40x10mm</param>
         <param name="Тип підшипника">SSO2</param>
+        <param name="Призначення вентилятора">для корпусу</param>
+        <param name="Кількість у коробці, шт">36шт.в коробці</param>
+        <param name="Колір">бежевий/коричневий</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="38983" available="true">
+        <url>https://it-link.ua/catalog/item/38983</url>
+        <price>639.36</price>
+        <rrp>799</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00138983.jpg</picture>
+        <name>Вентилятор Noctua NF-A6x25 FLX для корпусу 60x60x25мм SSO2 1600-3000 об/хв 8,2-19,3 дБ </name>
+        <vendorCode>NF-A6x25 FLX</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>4716123314707</barcode>
+        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Конектор (роз'єм), pin">3pin</param>
         <param name="Призначення вентилятора">для корпусу</param>
         <param name="Кількість у коробці, шт">36шт.в коробці</param>
         <param name="Колір">бежевий/коричневий</param>
@@ -1200,8 +1245,8 @@
       </offer>
       <offer id="47139" available="true">
         <url>https://it-link.ua/catalog/item/47139</url>
-        <price>285</price>
-        <rrp>345</rrp>
+        <price>271.02</price>
+        <rrp>329</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00147139.jpg</picture>
         <name>Зовнішня портативна кишеня Maiwo для DVD-RW-приводу ноутбука SATA-to-SATA USB 2.0, пластик</name>
@@ -1219,8 +1264,8 @@
       </offer>
       <offer id="48548" available="true">
         <url>https://it-link.ua/catalog/item/48548</url>
-        <price>125.04</price>
-        <rrp>159</rrp>
+        <price>111</price>
+        <rrp>145</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00148548.jpg</picture>
         <name>Тримач підставка Dynamode складна для смартфона, планшета до 12,9", пластик+метал, біла+срібло</name>
@@ -1324,8 +1369,8 @@
       </offer>
       <offer id="39623" available="true">
         <url>https://it-link.ua/catalog/item/39623</url>
-        <price>63</price>
-        <rrp>95</rrp>
+        <price>58.62</price>
+        <rrp>85</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00139623.jpg</picture>
         <name>Звукова карта Dynamode USB 6(5.1) каналів 3D RTL, темно-сіра</name>
@@ -1338,8 +1383,8 @@
       </offer>
       <offer id="44889" available="true">
         <url>https://it-link.ua/catalog/item/44889</url>
-        <price>108</price>
-        <rrp>149</rrp>
+        <price>94.2</price>
+        <rrp>129</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00144889.jpg</picture>
         <name>Звукова карта Dynamode USB 8 (7.1) каналів 3D алюміній срібляста</name>
@@ -1475,40 +1520,6 @@
         <categoryId>4d06d5e8-d49f-11ea-80c4-000c29e58d51</categoryId>
         <manufacturer_warranty>12</manufacturer_warranty>
         <param name="Виробник">STLab</param>
-      </offer>
-      <offer id="44525" available="true">
-        <url>https://it-link.ua/catalog/item/44525</url>
-        <price>39</price>
-        <rrp>85</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00144525.jpg</picture>
-        <name>Кардрідер STLab міні зовнішній USB2.0 для MicroSD/TF-карт пластик чорний з червоним</name>
-        <vendorCode>U-374</vendorCode>
-        <vendor>STLab</vendor>
-        <barcode />
-        <categoryId>4d06d5e8-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Виробник">STLab</param>
-      </offer>
-      <offer id="47144" available="true">
-        <url>https://it-link.ua/catalog/item/47144</url>
-        <price>1439.04</price>
-        <rrp>1635</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00147144.jpg</picture>
-        <name>Кишеня Maiwo зовніш. для 2*HDD 2.5" SATA/SSD до 9,5 мм через USB3.1 GEN2 Type-C, RAID 0,1,JBOD, алюм</name>
-        <vendorCode>K25272C</vendorCode>
-        <vendor>Maiwo</vendor>
-        <barcode>6900047144016</barcode>
-        <categoryId>4d06d5ce-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Тип">зовнішня</param>
-        <param name="Матеріал корпусу">алюм.</param>
-        <param name="Підтримка гарячої заміни">є</param>
-        <param name="Живлення">живиться від USB</param>
-        <param name="Колір">чорн.</param>
-        <param name="Інтерфейс накопичувача">SATA</param>
-        <param name="Виробник">Maiwo</param>
       </offer>
       <offer id="45768" available="true">
         <url>https://it-link.ua/catalog/item/45768</url>
@@ -1693,8 +1704,8 @@
       </offer>
       <offer id="47140" available="true">
         <url>https://it-link.ua/catalog/item/47140</url>
-        <price>625.02</price>
-        <rrp>695</rrp>
+        <price>605.04</price>
+        <rrp>675</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00147140.jpg</picture>
         <name>Кишеня Maiwo зовнішня для M.2 SSD NVMe (PCIe) через USB3.1 GEN2 Type-C на гвинтах алюм. матова чорна</name>
@@ -1728,8 +1739,8 @@
       </offer>
       <offer id="43809" available="true">
         <url>https://it-link.ua/catalog/item/43809</url>
-        <price>92.76</price>
-        <rrp>119</rrp>
+        <price>89.7</price>
+        <rrp>115</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00143809.jpg</picture>
         <name>Кишеня-адаптер Maiwo для підключ. 2,5" HDD/SSD SATA3 у відсік приводу ноутбука товщ.12,7 мм, алюмін</name>
@@ -1742,8 +1753,8 @@
       </offer>
       <offer id="43810" available="true">
         <url>https://it-link.ua/catalog/item/43810</url>
-        <price>92.76</price>
-        <rrp>119</rrp>
+        <price>89.7</price>
+        <rrp>115</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00143810.jpg</picture>
         <name>Кишеня-адаптер Maiwo для підключ. 2,5" HDD/SSD SATA3 у відсік приводу ноутбука товщ.9,5 мм, алюміній</name>
@@ -1908,24 +1919,10 @@
         <manufacturer_warranty>12</manufacturer_warranty>
         <param name="Виробник">Maiwo</param>
       </offer>
-      <offer id="45776" available="true">
-        <url>https://it-link.ua/catalog/item/45776</url>
-        <price>209.04</price>
-        <rrp>259</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00145776.jpg</picture>
-        <name>Контроллер Maiwo SATA to M.2 (NGFF) B-key SSD 22*42, 22*60, 22*80 mm, with full profile bracket</name>
-        <vendorCode>KT001A</vendorCode>
-        <vendor>Maiwo</vendor>
-        <barcode>6971202457760</barcode>
-        <categoryId>4d06d5c2-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Виробник">Maiwo</param>
-      </offer>
       <offer id="48436" available="false">
         <url>https://it-link.ua/catalog/item/48436</url>
-        <price>1196.1</price>
-        <rrp>1429</rrp>
+        <price>1248.54</price>
+        <rrp>1499</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00148436.jpg</picture>
         <name>Корпус Deepcool MATREXX 30 SI miniITX/microATX без БП, 415x240x465мм, USB3.0*1/USB2.0*1</name>
@@ -1951,8 +1948,8 @@
       </offer>
       <offer id="43177" available="true">
         <url>https://it-link.ua/catalog/item/43177</url>
-        <price>1151.82</price>
-        <rrp>1379</rrp>
+        <price>1181.64</price>
+        <rrp>1419</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00143177.jpg</picture>
         <name>Корпус Deepcool SMARTER Minitower без БЖ mini ITX/microATX черн.,1x5.25",2x3.5,1*2.5"</name>
@@ -1977,8 +1974,8 @@
       </offer>
       <offer id="44331" available="true">
         <url>https://it-link.ua/catalog/item/44331</url>
-        <price>1063.2</price>
-        <rrp>1269</rrp>
+        <price>1159.38</price>
+        <rrp>1399</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00144331.jpg</picture>
         <name>Корпус Deepcool WAVE V2 БЖ Minitower без mini ITX/microATX черн.,1x5.25",3x3.5,3*2.5"</name>
@@ -2000,7 +1997,7 @@
       </offer>
       <offer id="37216" available="true">
         <url>https://it-link.ua/catalog/item/37216</url>
-        <price>310.08</price>
+        <price>312.18</price>
         <rrp>379</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00137216.JPG</picture>
@@ -2013,29 +2010,10 @@
         <param name="Тип підшипника">HB</param>
         <param name="Виробник">Deepcool</param>
       </offer>
-      <offer id="42837" available="true">
-        <url>https://it-link.ua/catalog/item/42837</url>
-        <price>155.04</price>
-        <rrp>189</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00142837.jpg</picture>
-        <name>Охолоджувач для проц. Deepcool LGA1200/1151/1150/1155, 94,5x94,5x45мм</name>
-        <vendorCode>DP-ICAP-11509</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412725626</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">3-pin</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">2200+10%об/хв</param>
-        <param name="Рівень шуму, дБ">26,8дБ</param>
-        <param name="Матеріал радіатора">алюм.</param>
-        <param name="Виробник">Deepcool</param>
-      </offer>
       <offer id="38173" available="true">
         <url>https://it-link.ua/catalog/item/38173</url>
-        <price>582.42</price>
-        <rrp>669</rrp>
+        <price>624.3</price>
+        <rrp>759</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00138173.jpg</picture>
         <name>Охолоджувач для проц. Deepcool GAMMAXX 300 Intel LGA1700/1200/1151/1150/1155/AM5/AM4</name>
@@ -2072,24 +2050,7 @@
         <param name="Кількість у ящику, шт">12шт. в коробці</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="43509" available="true">
-        <url>https://it-link.ua/catalog/item/43509</url>
-        <price>2430</price>
-        <rrp>2889</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00143509.jpg</picture>
-        <name>Охолоджувач для проц. Noctua NH-U9S Intel LGA1851/1700/1200/1156/1155/1151/1150/AMD:AM5/AM4</name>
-        <vendorCode>NH-U9S </vendorCode>
-        <vendor>Noctua</vendor>
-        <barcode>4716123315575</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>72</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Тип підшипника">SSO2</param>
-        <param name="Кількість у ящику, шт">12шт. в коробці</param>
-        <param name="Виробник">Noctua</param>
-      </offer>
-      <offer id="42306" available="false">
+      <offer id="42306" available="true">
         <url>https://it-link.ua/catalog/item/42306</url>
         <price>4617.6</price>
         <rrp>5549</rrp>
@@ -2130,6 +2091,24 @@
         <param name="Матеріал радіатора">мідь+6 теплов.трубки</param>
         <param name="Кількість у ящику, шт">8шт. в коробці</param>
         <param name="Тепловий пакет (TDP), Вт">Intel Socket 95-140 Вт/AMD Socket 100-220 Вт</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="45767" available="true">
+        <url>https://it-link.ua/catalog/item/45767</url>
+        <price>2925</price>
+        <rrp>3479</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00145767.jpg</picture>
+        <name>Охладитель для проц. Noctua NH-L12S Intel LGA1851/LGA1700/LGA1200/LGA1156/LGA1155/LGA1151/LGA1150/</name>
+        <vendorCode>NH-L12S</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018000054</barcode>
+        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Матеріал радіатора">Al/Copper Base</param>
+        <param name="Кількість у ящику, шт">24 шт. в коробці</param>
         <param name="Виробник">Noctua</param>
       </offer>
       <offer id="47818" available="true">
@@ -2178,7 +2157,7 @@
         <param name="Тепловий пакет (TDP), Вт">Intel Socket 95 Вт</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="46904" available="false">
+      <offer id="46904" available="true">
         <url>https://it-link.ua/catalog/item/46904</url>
         <price>4410</price>
         <rrp>5249</rrp>
@@ -2256,7 +2235,7 @@
       <offer id="25526" available="true">
         <url>https://it-link.ua/catalog/item/25526</url>
         <price>405</price>
-        <rrp>489</rrp>
+        <rrp>539</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00125526.jpg</picture>
         <name>Термопаста універсальна Noctua NT-H1 3.5гр шприц теплопровідність: 2.4 Вт/м°C, силіконова</name>
@@ -2270,7 +2249,7 @@
       <offer id="46903" available="true">
         <url>https://it-link.ua/catalog/item/46903</url>
         <price>540</price>
-        <rrp>649</rrp>
+        <rrp>719</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00146903.jpg</picture>
         <name>Термопаста універсальна Noctua NT-H2 3.5гр шприц теплопровідність: 2.81 g/cm3, сірий</name>
@@ -2476,8 +2455,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="49304" available="true">
         <url>https://it-link.ua/catalog/item/49304</url>
-        <price>2249.04</price>
-        <rrp>2499</rrp>
+        <price>2161.02</price>
+        <rrp>2399</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00149304.jpg</picture>
         <name>Док-станція Maiwo клонір. для 2*NVMe M.2 SSD Key M/B+M через USB 3.1 Gen2 Type-C безгвинтова пластик</name>
@@ -2537,32 +2516,6 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
 Сумісний з Windows 10 /8 /8.1 / 7/ Vista/ XP, Linux (але НЕ сумісний з Mac iOS).
 Розмір - 30 х 17 х 6 мм.</param>
       </offer>
-      <offer id="50210" available="true">
-        <url>https://it-link.ua/catalog/item/50210</url>
-        <price>145.02</price>
-        <rrp>189</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00150210.jpg</picture>
-        <name>Чохол Maiwo захисний для зовнішніх HDD 2,5", пресований матеріал EVA, на блискавці, чорний</name>
-        <vendorCode>KT02-S black</vendorCode>
-        <vendor>Maiwo</vendor>
-        <barcode>6910050210011</barcode>
-        <categoryId>4d06d5ce-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Тип">зовнішня</param>
-        <param name="Матеріал корпусу"> прессованный материал EVA</param>
-        <param name="Колір">чорн.</param>
-        <param name="Призначення">для HDD 2,5"</param>
-        <param name="Виробник">Maiwo</param>
-        <param name="Опис">Захисний чохол для зовнішніх HDD Maiwo KT02-S призначений для зберігання або транспортування портативних жорстких дисків HDD 2.5"/SSD, також підійде для смартфонів до 4.7", 4.3" GPS-навігаторів, універсальних мобільних батарей, флешок, навушників, кабелів тощо. Ультратонкий дизайн дає змогу легко помістити чохол у будь-який рюкзак або портфель.
-Чохол KT02-S зроблений із високоякісного ударостійкого пресованого матеріалу EVA, має вигляд зовні полотняної поверхні, але матеріал дуже щільний, він не гнеться й не дряпається. Чохол надійно захистить ваш жорсткий диск від зовнішніх впливів, випадкових ударів і подряпин, а також від пилу та вологи.
-Особливості:
-•	Жорсткий диск надійно кріпиться всередині чохла спеціальною фіксувальною гумкою.
-•	Передбачено додаткову внутрішню кишеню для кабелю, навушників, карт пам'яті, флешок і аксесуарів.
-•	Застібка "блискавка" для зручного доступу до пристрою.
-•	На чохлі збоку вшито ремінець-петлю для носіння його в руці або на зап'ясті.
-</param>
-      </offer>
       <offer id="50211" available="false">
         <url>https://it-link.ua/catalog/item/50211</url>
         <price>195</price>
@@ -2582,8 +2535,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="50220" available="true">
         <url>https://it-link.ua/catalog/item/50220</url>
-        <price>599.04</price>
-        <rrp>695</rrp>
+        <price>609</price>
+        <rrp>705</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00150220.jpg</picture>
         <name>Хаб Maiwo USB 3.0 Type-A / Type-C to 7х USB3.0-порта, кабель 100 см, метал, без БП, серый</name>
@@ -2712,8 +2665,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="50824" available="true">
         <url>https://it-link.ua/catalog/item/50824</url>
-        <price>819</price>
-        <rrp>959</rrp>
+        <price>940.8</price>
+        <rrp>1229</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00150824.webp</picture>
         <name>Набір RGB вентиляторів Deepcool FC120 3in1 для корпусу 3*120x120x25мм, HB, 500~1800 RPM±10%,</name>
@@ -2743,8 +2696,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="50856" available="true">
         <url>https://it-link.ua/catalog/item/50856</url>
-        <price>3423</price>
-        <rrp>3739</rrp>
+        <price>3333</price>
+        <rrp>3649</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00150856.JPG</picture>
         <name>Док-станція Maiwo клонір. для 4*HDD 2,5"/3,5" SATA/SSD через USB3.0 безгвинтіве кріпл. пластик чорна</name>
@@ -2780,8 +2733,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="50923" available="true">
         <url>https://it-link.ua/catalog/item/50923</url>
-        <price>2508</price>
-        <rrp>2929</rrp>
+        <price>2497.08</price>
+        <rrp>2979</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00150923.webp</picture>
         <name>Охолоджувач для проц. Deepcool AK620 Intel LGA2066/2011-v3/2011/1851/1700/1200/1151/1150/1155/AM4/</name>
@@ -2824,7 +2777,7 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
 6)6 мідних, нікелірованих теплових 6ммтрубок
 7)TDP 260W</param>
       </offer>
-      <offer id="51045" available="false">
+      <offer id="51045" available="true">
         <url>https://it-link.ua/catalog/item/51045</url>
         <price>5683.2</price>
         <rrp>6819</rrp>
@@ -2857,7 +2810,7 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
         <manufacturer_warranty>1</manufacturer_warranty>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="51075" available="false">
+      <offer id="51075" available="true">
         <url>https://it-link.ua/catalog/item/51075</url>
         <price>1530</price>
         <rrp>1889</rrp>
@@ -2899,7 +2852,7 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="51170" available="true">
         <url>https://it-link.ua/catalog/item/51170</url>
-        <price>1694.82</price>
+        <price>1648.35</price>
         <rrp>1899</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00151170.jpg</picture>
@@ -2924,7 +2877,7 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="51171" available="true">
         <url>https://it-link.ua/catalog/item/51171</url>
-        <price>1828.62</price>
+        <price>1826.55</price>
         <rrp>2099</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00151171.jpg</picture>
@@ -2949,7 +2902,7 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="51172" available="true">
         <url>https://it-link.ua/catalog/item/51172</url>
-        <price>2140.8</price>
+        <price>2084.94</price>
         <rrp>2399</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00151172.jpg</picture>
@@ -2974,8 +2927,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="51227" available="true">
         <url>https://it-link.ua/catalog/item/51227</url>
-        <price>753</price>
-        <rrp>889</rrp>
+        <price>733.02</price>
+        <rrp>865</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00151227.jpg</picture>
         <name>Карман Maiwo внеш.для M.2 SSD NVMe/SATA combo через USB3.1 GEN2 Type-C безвинтов алюм. матовый серый</name>
@@ -2993,31 +2946,9 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
         <param name="Інтерфейс підключення">USB3.1 GEN2 Type-C</param>
         <param name="Виробник">Maiwo</param>
       </offer>
-      <offer id="51228" available="true">
-        <url>https://it-link.ua/catalog/item/51228</url>
-        <price>1151.82</price>
-        <rrp>1389</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00151228.webp</picture>
-        <name>Набір RGB вентиляторів Deepcool FC120 3in1 білий для корпусу 3*120x120x25мм, HB, </name>
-        <vendorCode>R-FC120-WHAMN3-G-1</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412710578</barcode>
-        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Розміри вентилятора, мм">120x120x25мм</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">500±200 -1500±10%об/хв</param>
-        <param name="Рівень шуму, дБ">17.8~27дБ</param>
-        <param name="Конектор (роз'єм), pin">4pin PWM</param>
-        <param name="Призначення вентилятора">для корпусу</param>
-        <param name="Кількість у коробці, шт">16шт. в коробці</param>
-        <param name="Колір">ARGB 3-pin(+5V-D-G) </param>
-        <param name="Виробник">Deepcool</param>
-      </offer>
       <offer id="51229" available="true">
         <url>https://it-link.ua/catalog/item/51229</url>
-        <price>63.18</price>
+        <price>66.9</price>
         <rrp>79</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/</picture>
@@ -3055,8 +2986,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="52277" available="true">
         <url>https://it-link.ua/catalog/item/52277</url>
-        <price>1434</price>
-        <rrp>1679</rrp>
+        <price>1426.92</price>
+        <rrp>1699</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152277.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AK400 Intel LGA1851/1700/1200/1151/1150/1155/AM5/AM4</name>
@@ -3080,8 +3011,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="52280" available="true">
         <url>https://it-link.ua/catalog/item/52280</url>
-        <price>1688</price>
-        <rrp>2019</rrp>
+        <price>1952.16</price>
+        <rrp>2329</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152280.JPG</picture>
         <name>Охолоджувач для проц. Deepcool AK400 ZERO DARK  PLUS Intel LGA1851/1700/1200/1151/1150/1155/AM5/AM4</name>
@@ -3105,40 +3036,14 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="52288" available="true">
         <url>https://it-link.ua/catalog/item/52288</url>
-        <price>1911</price>
-        <rrp>2259</rrp>
+        <price>1739.04</price>
+        <rrp>2179</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152288.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AG620 IntelLGA2066/2011-v3/2011/1851/1700/1200/115*/AMDAM5/AM4</name>
         <vendorCode>R-AG620-BKNNMN-G-1</vendorCode>
         <vendor>Deepcool</vendor>
         <barcode>6933412727613</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>36</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Розміри, мм">129×136×157мм</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">300~1850 RPM±10%</param>
-        <param name="Рівень шуму, дБ">&lt;29,4 дБ</param>
-        <param name="Роз'єм для процесора">IntelLGA2066/2011-v3/2011/1700/1200/115*/AMDAM5/AM4</param>
-        <param name="Матеріал радіатора">алюм.+6 теплов.трубки</param>
-        <param name="Кількість у ящику, шт">9 шт. в коробці</param>
-        <param name="Лінійка">AG</param>
-        <param name="Тепловий пакет (TDP), Вт">INTEL/AMD 260W</param>
-        <param name="Дополнительно">Dual tower</param>
-        <param name="Виробник">Deepcool</param>
-        <param name="Опис">К</param>
-      </offer>
-      <offer id="52289" available="true">
-        <url>https://it-link.ua/catalog/item/52289</url>
-        <price>2047.5</price>
-        <rrp>2339</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00152289.jpg</picture>
-        <name>Охолоджувач для проц. Deepcool AG620 BK ARGB Intel IntelLGA2066/2011-v3/2011/1851/1700/1200/115*/AMD</name>
-        <vendorCode>R-AG620-BKANMN-G-2</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412727828</barcode>
         <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
         <manufacturer_warranty>36</manufacturer_warranty>
         <param name="Конектор (роз'єм), pin">4-pin PWM</param>
@@ -3236,8 +3141,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52770" available="true">
         <url>https://it-link.ua/catalog/item/52770</url>
-        <price>189.9</price>
-        <rrp>235</rrp>
+        <price>129.9</price>
+        <rrp>169</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152770.jpg</picture>
         <name>Преобразователь Dynamode DC-DC повышающ, вход USB-5V -выход джек на шнуре 9V/12V 5.5*2.1/3,5*1,35 мм</name>
@@ -3263,8 +3168,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52776" available="true">
         <url>https://it-link.ua/catalog/item/52776</url>
-        <price>203.04</price>
-        <rrp>249</rrp>
+        <price>183</price>
+        <rrp>229</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152776.jpg</picture>
         <name>USB тестер Dynamode напряжения (3-20V), силы тока (0-3A) и заряда батареи (0-99999 mAh), черный </name>
@@ -3332,8 +3237,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52857" available="true">
         <url>https://it-link.ua/catalog/item/52857</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152857.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 3.0x1.1 mm – для заряджання ноутів ACER, SAMSUNG</name>
@@ -3357,8 +3262,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52858" available="true">
         <url>https://it-link.ua/catalog/item/52858</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152858.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 3.5x1.35 mm – для зарядж. ноутів ASUS, планшетів</name>
@@ -3407,8 +3312,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52860" available="true">
         <url>https://it-link.ua/catalog/item/52860</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152860.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 4.0x1.7 mm – для заряджання ноутів LENOVO</name>
@@ -3432,8 +3337,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52861" available="true">
         <url>https://it-link.ua/catalog/item/52861</url>
-        <price>209.04</price>
-        <rrp>259</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152861.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 4.5x3.0 mm – для заряджання ноутів DELL</name>
@@ -3472,8 +3377,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52863" available="true">
         <url>https://it-link.ua/catalog/item/52863</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152863.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 5.5x1.7 mm – для зарядж. ноутів ACER, PACKARD BELL</name>
@@ -3497,8 +3402,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52864" available="true">
         <url>https://it-link.ua/catalog/item/52864</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152864.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 5.5x2.5 mm –для зарядж. ноутів ASUS,TOSHIBA,LENOVO</name>
@@ -3522,8 +3427,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52865" available="true">
         <url>https://it-link.ua/catalog/item/52865</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152865.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 7.4x5.0 mm – для заряджання ноутів DELL</name>
@@ -3547,8 +3452,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52866" available="true">
         <url>https://it-link.ua/catalog/item/52866</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152866.JPG</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack 7.4x5.0 mm – для заряджання ноутів HP</name>
@@ -3586,8 +3491,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52867" available="true">
         <url>https://it-link.ua/catalog/item/52867</url>
-        <price>2347.38</price>
-        <rrp>2789</rrp>
+        <price>2363.28</price>
+        <rrp>2849</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152867.JPG</picture>
         <name>СРО Deepcool LE500 Marrs IntelLGA1851/1700/1200/1151/1150/1155/AMDAM5/AM4</name>
@@ -3606,7 +3511,7 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="52968" available="true">
         <url>https://it-link.ua/catalog/item/52968</url>
-        <price>522.66</price>
+        <price>526.2</price>
         <rrp>619</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00152968.jpg</picture>
@@ -3628,34 +3533,10 @@ Plug and play, камера подключается без драйверов.
         <param name="Тепловий пакет (TDP), Вт">Intel/AMD 100W</param>
         <param name="Виробник">Deepcool</param>
       </offer>
-      <offer id="52969" available="true">
-        <url>https://it-link.ua/catalog/item/52969</url>
-        <price>620.1</price>
-        <rrp>729</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00152969.jpg</picture>
-        <name>Охолоджувач для проц. Deepcool AG300 Intel LGA1851/1700/1200/1151/1150/1155/AMD AM5/AM4</name>
-        <vendorCode>R-AG300-BKNNMN-G</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412727897</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Розміри, мм">119x77x133мм</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">500-3050об/хв</param>
-        <param name="Рівень шуму, дБ">&lt;30.5дБ</param>
-        <param name="Роз'єм для процесора">Intel LGA1700/1200/1151/1150/1155/AMDAM5/AM4</param>
-        <param name="Матеріал радіатора">медь+2 теплов.трубки</param>
-        <param name="Кількість у ящику, шт">36 шт. в коробці</param>
-        <param name="Лінійка">AG</param>
-        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 150W</param>
-        <param name="Виробник">Deepcool</param>
-      </offer>
       <offer id="53054" available="true">
         <url>https://it-link.ua/catalog/item/53054</url>
-        <price>85.02</price>
-        <rrp>135</rrp>
+        <price>73.02</price>
+        <rrp>119</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153054.JPG</picture>
         <name>Кабель живлення Dynamode USB 2.0 AM - DC 5.5 х 2.1 мм, USB 5V--&gt;DC 5V, 1 м, чорний</name>
@@ -3682,8 +3563,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="53055" available="true">
         <url>https://it-link.ua/catalog/item/53055</url>
-        <price>85.02</price>
-        <rrp>135</rrp>
+        <price>73.02</price>
+        <rrp>119</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153055.JPG</picture>
         <name>Кабель живлення Dynamode USB 2.0 AM - DC 3.5 х 1.35 мм, USB 5V--&gt;DC 5V, 1 м, чорний</name>
@@ -3711,8 +3592,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="53059" available="true">
         <url>https://it-link.ua/catalog/item/53059</url>
-        <price>69</price>
-        <rrp>115</rrp>
+        <price>59.4</price>
+        <rrp>99</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153059.jpg</picture>
         <name>Кабель живлення Dynamode USB 2.0 AM - DC 5.5 х 2.1 мм, що підвищує напругу с 5V до 12V, 1 м, чорний</name>
@@ -3802,8 +3683,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="53063" available="true">
         <url>https://it-link.ua/catalog/item/53063</url>
-        <price>609.84</price>
-        <rrp>695</rrp>
+        <price>593.04</price>
+        <rrp>679</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153063.jpg</picture>
         <name>Адаптер Maiwo для M.2 NVMe/SATA SSD combo ч-з USB3.2 Gen2 Type-C до 10 Гбіт/с, безгвінт, пласт.чорн.</name>
@@ -3846,20 +3727,6 @@ Plug and play, камера подключается без драйверов.
 - Цвет - черный.
 </param>
       </offer>
-      <offer id="53072" available="true">
-        <url>https://it-link.ua/catalog/item/53072</url>
-        <price>110.04</price>
-        <rrp>149</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00153072.jpg</picture>
-        <name>Вентилятор Cooling Baby 12025WARGB 120x120x25мм HB, білий, 25дБ, 12V, 600-1500 об/хв, PWM</name>
-        <vendorCode>12025WARGB</vendorCode>
-        <vendor>COOLING BABY</vendor>
-        <barcode>6780201379627</barcode>
-        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Виробник">COOLING BABY</param>
-      </offer>
       <offer id="53145" available="true">
         <url>https://it-link.ua/catalog/item/53145</url>
         <price>253.02</price>
@@ -3894,8 +3761,8 @@ Plug and play, камера подключается без драйверов.
       </offer>
       <offer id="53190" available="true">
         <url>https://it-link.ua/catalog/item/53190</url>
-        <price>127.62</price>
-        <rrp>169</rrp>
+        <price>118.02</price>
+        <rrp>159</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153190.JPG</picture>
         <name>Кардрідер Dynamode 3-in-1 OTG Smart TF/MicroSD(HC) &amp; USB 2.0 to Type-C &amp; Micro USB пластик чорний</name>
@@ -3917,30 +3784,6 @@ Plug and play, камера подключается без драйверов.
 3. Портативний і зручний у використанні.
 
 4. Будь-які карти пам'яті в комплект не входять.</param>
-      </offer>
-      <offer id="53218" available="true">
-        <url>https://it-link.ua/catalog/item/53218</url>
-        <price>2170.26</price>
-        <rrp>2599</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00153218.JPG</picture>
-        <name>Охолоджувач для проц. Deepcool AK500 ZERO DARK LGA2066/2011-v3/2011/1851/1700/1200/1150*/AM5/AM4</name>
-        <vendorCode>R-AK500-BKNNMT-G-1</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412727972</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>36</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Розміри, мм">127х117х158мм</param>
-        <param name="Тип підшипника">FDB (гідро-динамічний/fluid-dynamic)</param>
-        <param name="Швидкість обертання, об/хв">500-1850 об/хв</param>
-        <param name="Рівень шуму, дБ">&lt;25.9дБ</param>
-        <param name="Роз'єм для процесора">IntelLGA2066/2011-v3/2011/1700/1200/115*/AMDAM5/AM4</param>
-        <param name="Матеріал радіатора">мідь+5теплов.трубок</param>
-        <param name="Кількість у ящику, шт">9 шт. в коробці</param>
-        <param name="Лінійка">AK</param>
-        <param name="Тепловий пакет (TDP), Вт">INTEL/AMD 240W</param>
-        <param name="Виробник">Deepcool</param>
       </offer>
       <offer id="53323" available="true">
         <url>https://it-link.ua/catalog/item/53323</url>
@@ -3982,56 +3825,10 @@ Plug and play, камера подключается без драйверов.
 
 </param>
       </offer>
-      <offer id="53329" available="true">
-        <url>https://it-link.ua/catalog/item/53329</url>
-        <price>285</price>
-        <rrp>329</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00153329.jpg</picture>
-        <name>Спліттер HDMI Dynаmode розгалужувач активний 1 х 2 - 4Kх2К 1080P, БЖ 5В/2А, метал</name>
-        <vendorCode>HDMI Splitter 1x2</vendorCode>
-        <vendor>Dynamode</vendor>
-        <barcode>6910053329017</barcode>
-        <categoryId>4d06d5ca-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Додатково">БП в комплекте</param>
-        <param name="Виробник">Dynamode</param>
-        <param name="Опис">HDMI сплиттер/разветвитель HDMI Splitter 1x2 Dynamode нужен для того, чтобы подключить одновременно 2 монитора, телевизора или проектора с HDMI-входами к  1 хост-устройству - компьютеру, ноутбуку, ресиверу, мультимедийной приставке, Blu-Ray плееру и т.д. с HDMI-выходом. Изображение будет дублироваться на 2-х экранах одновременно. Устройство работает без потери качества, имеет компактный размер и выполнен из металла. Когда два или более разветвителя соединены каскадом, их можно использовать для создания большего распределения.
-
-Максимальное разрешение 4К X 2K UHD 3D !
-Полностью совместим с HDCP.
-
-Особенности:
-- Одновременное подключение 2-х мониторов HDMI к 1 видеосигналу, отображаются одновременно.
-- Поддержка видео формата DTV / HDTV : 480i / 576i / 480p / 576p / 720i, 720 p, 1080i, 1080 p, 4K.
-- Поддержка HDMI + HDCP 1.0 / 1.1 / 1.2 / 1.2a / 1.4.
-- Частота: до 4K/30Гц, 1080P/60Гц.
--  Поддержка разрешения видео до 3840x2160/ 30 Гц:
-                               Ultra HD 4K (3840 x 2160) / 30 Гц
-                               Full HD 1080 (1920 х 1080) / 60Гц
-- Вход: ПК, ноутбуки, XBox 360, XBox One, PS3, PS4, PS4 Pro, PS5, проигрыватели Blu-ray/DVD, Route Roku, Chromecast и т.д.
-- Выход: телевизоры, Apple TV, мониторы, проекторы и т.д.
-- Поддержка 3D
-- Полная поддержка HDMI1.4.
-- Поддерживает стандартный кабель HDMI AWG26: вход до 15 метров, выход до 15 метров (при разрешении 4K, вход до 8 метров, выход до 8 метров).
-- Устройство имеет компактный размер и светодиодную индикацию.
-- Поддержка защиты цифрового широкополосного контента.
-- В комплекте поставки есть блок питания 5В/2A с длиной кабеля 65 см.
-- Быстрая установка, простота в эксплуатации.
-- Размер сплиттера - 6,5 х 6,1 х 2 см.
-- Цвет - черный, материал - метал.
-
-Комплектация:
-HDMI сплиттер 1 x2, 4К X 2K UHD - 1 шт
-Блок питания EU, 5 Вольт 2A, ЕВРО вилка
-Руководство пользователя.
-
-Размер упаковки - 12 х 10 х 7 см</param>
-      </offer>
       <offer id="53497" available="true">
         <url>https://it-link.ua/catalog/item/53497</url>
-        <price>1993.08</price>
-        <rrp>2359</rrp>
+        <price>2006.58</price>
+        <rrp>2399</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153497.jpg</picture>
         <name>Корпус Deepcool CC360 ARGB чорний Без БП Mini-ITX/Micro-ATX, 2x3.5,2+1*2.5";418×215×431мм(L×W×H)</name>
@@ -4065,8 +3862,8 @@ HDMI сплиттер 1 x2, 4К X 2K UHD - 1 шт
       </offer>
       <offer id="53498" available="true">
         <url>https://it-link.ua/catalog/item/53498</url>
-        <price>1993.08</price>
-        <rrp>2359</rrp>
+        <price>2006.58</price>
+        <rrp>2399</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153498.JPG</picture>
         <name>Корпус Deepcool CC360 WH ARGB білий Без БП Mini-ITX/Micro-ATX,2x3.5,2+1*2.5";418×215×431мм(L×W×H)</name>
@@ -4098,10 +3895,10 @@ HDMI сплиттер 1 x2, 4К X 2K UHD - 1 шт
 7)Встановлене ARGB охолодження: 2*120мм вентилятори спереду + 1*120мм позаду. 
 Підтримується встановлення системи рідинного охолодження до 360мм.</param>
       </offer>
-      <offer id="53499" available="false">
+      <offer id="53499" available="true">
         <url>https://it-link.ua/catalog/item/53499</url>
-        <price>3941.82</price>
-        <rrp>4659</rrp>
+        <price>3968.52</price>
+        <rrp>4739</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153499.JPG</picture>
         <name>Охолоджувач для проц. Deepcool ASSASSIN Intel IntelLGA2066/2011-v3/2011/1851/1700/1200/1151/1150/</name>
@@ -4123,8 +3920,8 @@ HDMI сплиттер 1 x2, 4К X 2K UHD - 1 шт
       </offer>
       <offer id="53516" available="true">
         <url>https://it-link.ua/catalog/item/53516</url>
-        <price>248.04</price>
-        <rrp>299</rrp>
+        <price>233.04</price>
+        <rrp>275</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153516.jpg</picture>
         <name>Хаб Dynamode USB Type-C/Type-A to 1х USB3.0, 2x USB 2.0, кардрідер SD/MicroSD, метал, темно-сірий</name>
@@ -4153,29 +3950,6 @@ USB-хаб Dynamode DM-UH-514 универсально совместим со �
 - Длина кабеля: 10 см
 - Размеры: 100 х 8,5 х 16,5 мм
 - Вес: 32 г</param>
-      </offer>
-      <offer id="53517" available="false">
-        <url>https://it-link.ua/catalog/item/53517</url>
-        <price>390</price>
-        <rrp>445</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00153517.jpg</picture>
-        <name>Адаптер Dynamode USB 3.0 1000/100 Мбит/с разъем RJ-45, чипсет RTL8153, з кабелем 14 см, темно-сірий</name>
-        <vendorCode>DM-AD-GLAN</vendorCode>
-        <vendor>Dynamode</vendor>
-        <barcode>6922632422491</barcode>
-        <categoryId>4d06d5ca-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Інтерфейс вхідний">RJ-45 Gigabit Lan</param>
-        <param name="Інтерфейс вихідний">USB 3.0 Type-A</param>
-        <param name="Додатково">алюминий</param>
-        <param name="Виробник">Dynamode</param>
-        <param name="Опис">Адаптер передает данные со скоростью USB 3.0 - до 5 Гбит/с, он также обратно совместим с более старым протоколом USB 2.0/1.x, в таком случае скорость передачи данных ограничена скоростью протокола USB.
-Размер адаптера -  58 x 23 x 15 мм
-Размер упаковки - 13 х 6,4 х 2,2 см.
-
-
-this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53521" available="true">
         <url>https://it-link.ua/catalog/item/53521</url>
@@ -4290,8 +4064,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53540" available="true">
         <url>https://it-link.ua/catalog/item/53540</url>
-        <price>162</price>
-        <rrp>199</rrp>
+        <price>150</price>
+        <rrp>187</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153540.jpg</picture>
         <name>Кишеня Dynamode зовн.для 2.5" SATA/SSD HDD - USB 3.0, безгвинт. засувне кріплення, пластикова чорна</name>
@@ -4384,8 +4158,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53585" available="true">
         <url>https://it-link.ua/catalog/item/53585</url>
-        <price>199.92</price>
-        <rrp>245</rrp>
+        <price>192.9</price>
+        <rrp>239</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153585.JPG</picture>
         <name>Бездротовий Bluetooth 5.3 USB адаптер STLab міні, радіус дії до 20 м, чорний</name>
@@ -4500,8 +4274,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53666" available="true">
         <url>https://it-link.ua/catalog/item/53666</url>
-        <price>3322.5</price>
-        <rrp>3899</rrp>
+        <price>3825</price>
+        <rrp>4559</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153666.jpg</picture>
         <name>Корпус PcCOOLER CPS C3 T500 ARGB BK чорний ATX/Micro ATX/Mini-ITX без БП (LxWxH)415x295x368мм/</name>
@@ -4530,8 +4304,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53667" available="true">
         <url>https://it-link.ua/catalog/item/53667</url>
-        <price>3402.24</price>
-        <rrp>3989</rrp>
+        <price>3870</price>
+        <rrp>4609</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153667.JPG</picture>
         <name>Корпус PcCOOLER CPS C3 T500 ARGB білий  ATX/Micro ATX/Mini-ITX без БП (LxWxH)415x295x368мм/</name>
@@ -4590,7 +4364,7 @@ this size is 59.4*24*15 mm</param>
       <offer id="53669" available="true">
         <url>https://it-link.ua/catalog/item/53669</url>
         <price>2700</price>
-        <rrp>3249</rrp>
+        <rrp>3219</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153669.JPG</picture>
         <name>Корпус PcCOOLER CPS C3 T500 білий ATX/Micro ATX/Mini-ITX без БП (LxWxH)415x295x368мм/468*378*514мм</name>
@@ -4619,8 +4393,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53671" available="true">
         <url>https://it-link.ua/catalog/item/53671</url>
-        <price>2028</price>
-        <rrp>2439</rrp>
+        <price>2115</price>
+        <rrp>2519</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153671.JPG</picture>
         <name>Корпус PcCOOLER CPS C3D510 WH ARGB білий  E-ATX/ATX/Micro ATX/Mini-ITX без БП (LxWxH)455*220*491мм/</name>
@@ -4649,8 +4423,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53672" available="true">
         <url>https://it-link.ua/catalog/item/53672</url>
-        <price>2610</price>
-        <rrp>3139</rrp>
+        <price>2475</price>
+        <rrp>2949</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153672.jpg</picture>
         <name>Корпус PcCOOLER CPS ME200 MESH чорний EATX/ATX/Micro ATX/Mini-ITX без БП (LxWxH)432x225x495мм/</name>
@@ -4676,39 +4450,10 @@ this size is 59.4*24*15 mm</param>
         <param name="Вага без упаковки">6,95 кг</param>
         <param name="Виробник">PcCOOLER</param>
       </offer>
-      <offer id="53677" available="false">
-        <url>https://it-link.ua/catalog/item/53677</url>
-        <price>1386</price>
-        <rrp>1669</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00153677.jpg</picture>
-        <name>Корпус PcCOOLER CPS MA100 MESH чорний ATX/Micro ATX/Mini-ITX без БП (LxWxH)360x200x446мм/</name>
-        <vendorCode>MA100 MESH BK</vendorCode>
-        <vendor>PcCOOLER</vendor>
-        <barcode>6940526112129</barcode>
-        <categoryId>4d06d5c4-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>24</manufacturer_warranty>
-        <param name="Типорозмір">Middletower</param>
-        <param name="Формфактор">ATX/MicroATX/Mini ITX</param>
-        <param name="Колір корпусу/лицьової панелі/вставок">чорний</param>
-        <param name="Інтерфейсні роз'єми, наявність LCD дисплея, кард-рідера">2*USB2.0/1*USB3.0</param>
-        <param name="Потужність блоку живлення">без БЖ</param>
-        <param name="Кількість відсіків 3,5/5.25&quot;">2*3,5;2*2,5</param>
-        <param name="Габарити (Д*Ш*В)">360*200*440</param>
-        <param name="Лінійка">CPS series</param>
-        <param name="Виробник блоку живлення">Без БЖ</param>
-        <param name="Попередньо встановлені вентилятори">фронт: 3*12см ARGB вентилятора</param>
-        <param name="Місця для вентиляторів">фронт 3*12см, верх 2*12см, тил 1*12см</param>
-        <param name="Максимальна довжина відеокарти">до 310мм</param>
-        <param name="Максимальна висота процесорного кулера">до 160 мм</param>
-        <param name="Товщина металу">0,6 мм</param>
-        <param name="Вага без упаковки">4,4 кг</param>
-        <param name="Виробник">PcCOOLER</param>
-      </offer>
       <offer id="53678" available="true">
         <url>https://it-link.ua/catalog/item/53678</url>
         <price>1494</price>
-        <rrp>1799</rrp>
+        <rrp>1779</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153678.jpg</picture>
         <name>Корпус PcCOOLER CPS MA100 MESH білий ATX/Micro ATX/Mini-ITX без БП (LxWxH)360x200x446мм/</name>
@@ -4736,8 +4481,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53679" available="true">
         <url>https://it-link.ua/catalog/item/53679</url>
-        <price>1537.21</price>
-        <rrp>1799</rrp>
+        <price>1561.5</price>
+        <rrp>1859</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153679.JPG</picture>
         <name>Корпус PcCOOLER CPS C3D310 BK ARGB чорний Micro ATX/Mini-ITX без БП (LxWxH)406x220x410мм/</name>
@@ -4755,7 +4500,7 @@ this size is 59.4*24*15 mm</param>
         <param name="Габарити (Д*Ш*В)">360*200*440</param>
         <param name="Лінійка">CPS series</param>
         <param name="Виробник блоку живлення">Без БЖ</param>
-        <param name="Попередньо встановлені вентилятори">фронт: 3*12см ARGB вентилятора</param>
+        <param name="Попередньо встановлені вентилятори">фронт: 2*12см ARGB</param>
         <param name="Примітка">ARGB controller (HUB)</param>
         <param name="Місця для вентиляторів">фронт 3*12см, верх 2*12см, тил 1*12см</param>
         <param name="Максимальна довжина відеокарти">до 310мм</param>
@@ -4820,8 +4565,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53688" available="true">
         <url>https://it-link.ua/catalog/item/53688</url>
-        <price>1741.68</price>
-        <rrp>2019</rrp>
+        <price>2049.3</price>
+        <rrp>2299</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153688.webp</picture>
         <name>Блок живлення Deepcool PF 650 W 80+ (PF650)(R-PF650D-HA0B-EU)</name>
@@ -4845,8 +4590,8 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53689" available="true">
         <url>https://it-link.ua/catalog/item/53689</url>
-        <price>1401.42</price>
-        <rrp>1649</rrp>
+        <price>1694.46</price>
+        <rrp>2019</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153689.JPG</picture>
         <name>Охолоджувач для проц. Deepcool AG500 BK ARGB V2 Intel LGA1851/1700/1200/1151/1150/1155/AM4/AM5</name>
@@ -4868,7 +4613,7 @@ this size is 59.4*24*15 mm</param>
         <param name="Виробник">Deepcool</param>
         <param name="Опис">К</param>
       </offer>
-      <offer id="53711" available="true">
+      <offer id="53711" available="false">
         <url>https://it-link.ua/catalog/item/53711</url>
         <price>751.44</price>
         <rrp>899</rrp>
@@ -4915,7 +4660,7 @@ this size is 59.4*24*15 mm</param>
       </offer>
       <offer id="53716" available="true">
         <url>https://it-link.ua/catalog/item/53716</url>
-        <price>583.44</price>
+        <price>588</price>
         <rrp>699</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153716.jpg</picture>
@@ -4976,8 +4721,8 @@ USB-хаб DM-UH-312AC универсально совместим как со �
       </offer>
       <offer id="53829" available="true">
         <url>https://it-link.ua/catalog/item/53829</url>
-        <price>179.94</price>
-        <rrp>225</rrp>
+        <price>147</price>
+        <rrp>189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153829.jpeg</picture>
         <name>Адаптер PD 100W USB Type-C Female to DC Male Jack square mouth –для зарядж. ноутів LENOVO, Thinkpad</name>
@@ -5086,8 +4831,8 @@ USB-хаб DM-UH-311AC универсально совместим как со �
       </offer>
       <offer id="53837" available="true">
         <url>https://it-link.ua/catalog/item/53837</url>
-        <price>1054.02</price>
-        <rrp>1189</rrp>
+        <price>1065</price>
+        <rrp>1199</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153837.jpg</picture>
         <name>Хаб USB Dynamode 7 портів USB 3.0 - 4*USB3.0 передача даних +3*2,4А зарядка, з БЖ 3А/12В, метал чорн</name>
@@ -5151,7 +4896,7 @@ with  DC*1 Power Port, with 12V3A power adapter,with USB A cable,Size: 195*44*24
 Cable 1*USB A to B Cable Length: 1M
 1*USB C to A Connector</param>
       </offer>
-      <offer id="53839" available="true">
+      <offer id="53839" available="false">
         <url>https://it-link.ua/catalog/item/53839</url>
         <price>452.04</price>
         <rrp>535</rrp>
@@ -5205,8 +4950,8 @@ Cable 1*USB A to B Cable Length: 1M
       </offer>
       <offer id="53895" available="true">
         <url>https://it-link.ua/catalog/item/53895</url>
-        <price>628.02</price>
-        <rrp>695</rrp>
+        <price>605.04</price>
+        <rrp>675</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00153895.jpg</picture>
         <name>Кишеня Dynamode зовн. для M.2 SSD NVMe/SATA combo ч-з USB3.2 GEN2 Type-C безгвинт. алюм. матова сіра</name>
@@ -5562,29 +5307,6 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
 
 </param>
       </offer>
-      <offer id="54074" available="true">
-        <url>https://it-link.ua/catalog/item/54074</url>
-        <price>729.3</price>
-        <rrp>869</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00154074.jpg</picture>
-        <name>Охолоджувач для процесора PсCOOLER 400 ARGB BK чорний IntelLGA 115X/1200/1700/18XX  AMD AM5/AM4</name>
-        <vendorCode>R400-BKAWYX-US</vendorCode>
-        <vendor>PcCOOLER</vendor>
-        <barcode>6940526113522</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>24</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">800-2200 об/хв</param>
-        <param name="Рівень шуму, дБ">&lt;30дБ</param>
-        <param name="Роз'єм для процесора">Intel LGA1700/1200/115x/18xxAMDAM5/AM4</param>
-        <param name="Матеріал радіатора">алюм.</param>
-        <param name="Кількість у ящику, шт">24 шт. в коробці</param>
-        <param name="Лінійка">CPS</param>
-        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 180W</param>
-        <param name="Виробник">PcCOOLER</param>
-      </offer>
       <offer id="54075" available="true">
         <url>https://it-link.ua/catalog/item/54075</url>
         <price>751.44</price>
@@ -5610,8 +5332,8 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54077" available="true">
         <url>https://it-link.ua/catalog/item/54077</url>
-        <price>570.18</price>
-        <rrp>679</rrp>
+        <price>624</price>
+        <rrp>749</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154077.JPG</picture>
         <name>Охолоджувач для процесора PсCOOLER R300 ARGB BK IntelLGA 18xx/1200/1700/115X AMD AM5/AM4</name>
@@ -5632,7 +5354,7 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54089" available="true">
         <url>https://it-link.ua/catalog/item/54089</url>
-        <price>4053.3</price>
+        <price>4766.85</price>
         <rrp>4699</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154089.webp</picture>
@@ -5655,8 +5377,8 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54090" available="true">
         <url>https://it-link.ua/catalog/item/54090</url>
-        <price>1772.04</price>
-        <rrp>2119</rrp>
+        <price>1828.2</price>
+        <rrp>2189</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154090.JPG</picture>
         <name>Корпус Deepcool CC560 Limited V2 чорний Без БЖ Mini-ITX/Micro-ATX/ATX,2x3.5,2+1*2.5"; </name>
@@ -5689,7 +5411,7 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54091" available="true">
         <url>https://it-link.ua/catalog/item/54091</url>
-        <price>4237.02</price>
+        <price>4232.25</price>
         <rrp>4749</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154091.webp</picture>
@@ -5712,8 +5434,8 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54092" available="true">
         <url>https://it-link.ua/catalog/item/54092</url>
-        <price>2464.32</price>
-        <rrp>2899</rrp>
+        <price>2898.36</price>
+        <rrp>3459</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154092.JPG</picture>
         <name>Корпус Deepcool CC560 ARGB V2 безБЖ Mini-ITX/Micro-ATX/ATX чорний.,2x3.5,2+1*2.5"; </name>
@@ -5746,7 +5468,7 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54093" available="true">
         <url>https://it-link.ua/catalog/item/54093</url>
-        <price>5129.04</price>
+        <price>5123.25</price>
         <rrp>5749</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154093.jpg</picture>
@@ -5772,7 +5494,7 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54094" available="true">
         <url>https://it-link.ua/catalog/item/54094</url>
-        <price>4638.42</price>
+        <price>4633.2</price>
         <rrp>5199</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154094.webp</picture>
@@ -5798,8 +5520,8 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54179" available="true">
         <url>https://it-link.ua/catalog/item/54179</url>
-        <price>2118</price>
-        <rrp>2529</rrp>
+        <price>2541.66</price>
+        <rrp>3029</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154179.jpg</picture>
         <name>Корпус Deepcool CC560 V2 чорний Без БЖ Mini-ITX/Micro-ATX/ATX,2x3.5,2+1*2.5"; 527×279×494мм(L×W×H)</name>
@@ -5830,10 +5552,10 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
 7)Встановлене LED охолодження: 3*120мм вентилятори спереду + 1*120мм позаду. 
 Підтримується встановлення системи рідинного охолодження до 360мм.</param>
       </offer>
-      <offer id="54180" available="false">
+      <offer id="54180" available="true">
         <url>https://it-link.ua/catalog/item/54180</url>
-        <price>2229.54</price>
-        <rrp>2629</rrp>
+        <price>2586.24</price>
+        <rrp>3089</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154180.JPG</picture>
         <name>Корпус Deepcool CC560 WH V2 білий Без БП Mini-ITX/Micro-ATX/ATX,2x3.5,2+1*2.5"; 432×215×483мм(L×W×H)</name>
@@ -5947,8 +5669,8 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54539" available="true">
         <url>https://it-link.ua/catalog/item/54539</url>
-        <price>2759.4</price>
-        <rrp>3199</rrp>
+        <price>3252.15</price>
+        <rrp>3649</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154539.webp</picture>
         <name>Блок живлення Deepcool PL 750W 80+BRONZE ATX3.0 (PL750D)(R-PL750D-FC0B-EU-V2)</name>
@@ -5970,8 +5692,8 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54540" available="true">
         <url>https://it-link.ua/catalog/item/54540</url>
-        <price>3545.7</price>
-        <rrp>3979</rrp>
+        <price>3163.05</price>
+        <rrp>3599</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154540.webp</picture>
         <name>Блок живлення Deepcool PL 800W 80+BRONZE ATX3.0 (PL800D)(R-PL800D-FC0B-EU-V2)</name>
@@ -5995,7 +5717,7 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54542" available="true">
         <url>https://it-link.ua/catalog/item/54542</url>
-        <price>6199.44</price>
+        <price>6192.45</price>
         <rrp>6949</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154542.jpg</picture>
@@ -6021,8 +5743,8 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
       </offer>
       <offer id="54561" available="true">
         <url>https://it-link.ua/catalog/item/54561</url>
-        <price>345.54</price>
-        <rrp>409</rrp>
+        <price>347.88</price>
+        <rrp>429</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154561.JPG</picture>
         <name>Охолоджувач для процесора PсCOOLER R200 IntelLGA 1700/1200/115X/18xx AMD AM5/AM4</name>
@@ -6039,28 +5761,6 @@ Docking station USB3.0 TO 2.5/3.5 INCH SATA + IDE HARD DRIVE Dynamode WITH 2.0 S
         <param name="Матеріал радіатора">алюм.</param>
         <param name="Кількість у ящику, шт">24 шт. в коробці</param>
         <param name="Тепловий пакет (TDP), Вт">Intel/AMD 110W</param>
-        <param name="Виробник">PcCOOLER</param>
-      </offer>
-      <offer id="54562" available="true">
-        <url>https://it-link.ua/catalog/item/54562</url>
-        <price>159.48</price>
-        <rrp>199</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00154562.JPG</picture>
-        <name>Вентилятор PC COOLER FX-120-3 для корпусу 120x120x25мм, HB, ~1200±10%об/хв, &gt;18 dBa, SRGB,</name>
-        <vendorCode>FX1203-BKRN1-GL</vendorCode>
-        <vendor>PcCOOLER</vendor>
-        <barcode>6940526107910</barcode>
-        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>24</manufacturer_warranty>
-        <param name="Розміри вентилятора, мм">120x120x25мм</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">1200±10% об/хв</param>
-        <param name="Рівень шуму, дБ">&lt; 18.1 дБ</param>
-        <param name="Конектор (роз'єм), pin">3pin+4pin(Molex)</param>
-        <param name="Призначення вентилятора">для корпусу</param>
-        <param name="Кількість у коробці, шт">80шт в коробці</param>
-        <param name="Колір">SRGB</param>
         <param name="Виробник">PcCOOLER</param>
       </offer>
       <offer id="54564" available="true">
@@ -6238,34 +5938,10 @@ Compatible Windows, MAC
 Сумісність: Windows7/8/10/11/ Linux/ Android, MAC 10.10.5 і вище.
 Размер упаковки - 15,2 х 10 х 3,2 см</param>
       </offer>
-      <offer id="54656" available="true">
-        <url>https://it-link.ua/catalog/item/54656</url>
-        <price>423</price>
-        <rrp>489</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00154656.jpg</picture>
-        <name>Адаптер Dynamode USB 3.0 Type-C 1000/100 Мбит/с разъем RJ-45, чип RTL8153, кабель 13 см, темно-сірий</name>
-        <vendorCode>DM-AD-GLAN-C</vendorCode>
-        <vendor>Dynamode</vendor>
-        <barcode>6910054656013</barcode>
-        <categoryId>4d06d5ca-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>12</manufacturer_warranty>
-        <param name="Інтерфейс вхідний">RJ-45 Gigabit Lan</param>
-        <param name="Інтерфейс вихідний">USB3.1 Type-C</param>
-        <param name="Додатково">алюминий</param>
-        <param name="Виробник">Dynamode</param>
-        <param name="Опис">Адаптер передает данные со скоростью USB 3.0 - до 5 Гбит/с, он также обратно совместим с более старым протоколом USB 2.0/1.x, в таком случае скорость передачи данных ограничена скоростью протокола USB.
-Размер адаптера -  58 x 23 x 16 мм
-Размер упаковки - 13 х 6,4 х 2,2 см.
-
-
-
-this size is 59.4*24*18 mm</param>
-      </offer>
       <offer id="54657" available="true">
         <url>https://it-link.ua/catalog/item/54657</url>
-        <price>665.04</price>
-        <rrp>739</rrp>
+        <price>655.02</price>
+        <rrp>729</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154657.jpg</picture>
         <name>Кишеня Dynamode зовн. для M.2 SSD NVMe/SATA combo ч-з USB3.2 GEN2 Type-C безгвинт. пластик прозора</name>
@@ -6405,6 +6081,27 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
         <param name="Тепловий пакет (TDP), Вт">Intel/AMD 280W</param>
         <param name="Виробник">Noctua</param>
       </offer>
+      <offer id="54829" available="true">
+        <url>https://it-link.ua/catalog/item/54829</url>
+        <price>1488</price>
+        <rrp>1829</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00154829.jpg</picture>
+        <name>Вентилятор Noctua 24V iPPC для корпусу 140x140x25мм SSO2 500-2000 об/хв 43,5 дБ 4pin PWM чорний</name>
+        <vendorCode>NF-A14iPPC-24V-3000 SP IP67 PWM</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018100600</barcode>
+        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Розміри вентилятора, мм">140x140x25мм</param>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Рівень шуму, дБ">31,5 дБ</param>
+        <param name="Конектор (роз'єм), pin">4pin PWM</param>
+        <param name="Призначення вентилятора">для корпусу</param>
+        <param name="Кількість у коробці, шт">20шт. в коробці</param>
+        <param name="Колір">чорний</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
       <offer id="54839" available="true">
         <url>https://it-link.ua/catalog/item/54839</url>
         <price>136.32</price>
@@ -6445,8 +6142,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="54979" available="true">
         <url>https://it-link.ua/catalog/item/54979</url>
-        <price>4588.02</price>
-        <rrp>5319</rrp>
+        <price>5390.55</price>
+        <rrp>6049</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00154979.jpg</picture>
         <name>Блок живлення Deepcool GAMER STORM PN-M 850W 80+GOLD ATX3.1 WHITE (PN850M-WH)(R-PN850M-FC0W-JGEU)</name>
@@ -6471,8 +6168,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55057" available="true">
         <url>https://it-link.ua/catalog/item/55057</url>
-        <price>220.44</price>
-        <rrp>269</rrp>
+        <price>232.08</price>
+        <rrp>279</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155057.jpg</picture>
         <name>Кишеня Dynamode зовн. для 2.5" SATA/SSD HDD - USB 3.0, безгвинт. засувне кріплення, пластикова чорна</name>
@@ -6527,8 +6224,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55096" available="true">
         <url>https://it-link.ua/catalog/item/55096</url>
-        <price>2379.24</price>
-        <rrp>2799</rrp>
+        <price>2809.2</price>
+        <rrp>3349</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155096.JPG</picture>
         <name>Корпус Deepcool CG580 чорний Без БЖ ITX/Micro-ATX/ATX/MicroATX, 2x3.5,2+1*2.5"; 437×235×501мм, </name>
@@ -6552,8 +6249,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55109" available="true">
         <url>https://it-link.ua/catalog/item/55109</url>
-        <price>2379.24</price>
-        <rrp>2799</rrp>
+        <price>2809.2</price>
+        <rrp>3349</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155109.jpg</picture>
         <name>Корпус Deepcool CG580 білий Без БЖ ITX/Micro-ATX/ATX/MicroATX,2x3.5,2+1*2.5"; 437×235×501мм, </name>
@@ -6576,8 +6273,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55110" available="true">
         <url>https://it-link.ua/catalog/item/55110</url>
-        <price>3100.32</price>
-        <rrp>3669</rrp>
+        <price>3121.32</price>
+        <rrp>3729</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155110.jpg</picture>
         <name>Корпус Deepcool CG530 чорний Без БЖ ITX/Micro-ATX/ATX/MicroATX,2x3.5,2+1*2.5"; 440×285×399мм,</name>
@@ -6603,8 +6300,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55111" available="true">
         <url>https://it-link.ua/catalog/item/55111</url>
-        <price>3233.22</price>
-        <rrp>3819</rrp>
+        <price>3255.12</price>
+        <rrp>3889</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155111.JPG</picture>
         <name>Корпус Deepcool CG530 білий Без БЖ ITX/Micro-ATX/ATX/MicroATX,2x3.5,2+1*2.5"; 440×285×399мм, </name>
@@ -6627,8 +6324,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55112" available="true">
         <url>https://it-link.ua/catalog/item/55112</url>
-        <price>3441.66</price>
-        <rrp>4049</rrp>
+        <price>4057.74</price>
+        <rrp>4839</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155112.JPG</picture>
         <name>Корпус Deepcool CG530 4F без БЖ ITX/Micro-ATX/ATX,чорний.,2x3.5,2+1*2.5"; 440х285х399мм, </name>
@@ -6651,8 +6348,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55113" available="true">
         <url>https://it-link.ua/catalog/item/55113</url>
-        <price>1860.18</price>
-        <rrp>2199</rrp>
+        <price>1872.78</price>
+        <rrp>2239</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155113.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AK400 Digital PRO Intel LGA1851/1700/1200/1151/1150/1155/AM5/AM4</name>
@@ -6675,8 +6372,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55116" available="true">
         <url>https://it-link.ua/catalog/item/55116</url>
-        <price>575.94</price>
-        <rrp>719</rrp>
+        <price>582.42</price>
+        <rrp>759</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155116.JPG</picture>
         <name>Вентилятор Deepcool для корпусу FD14 чорний 140x140x25мм, HB, 400~1650 RPM±10%, ≤25.6 dB(A)</name>
@@ -6699,7 +6396,7 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55118" available="true">
         <url>https://it-link.ua/catalog/item/55118</url>
-        <price>3880.2</price>
+        <price>3875.85</price>
         <rrp>4349</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155118.jpg</picture>
@@ -6722,10 +6419,52 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
         <param name="Количество в упаковке">5шт/уп</param>
         <param name="Виробник">GamerStorm</param>
       </offer>
+      <offer id="55166" available="true">
+        <url>https://it-link.ua/catalog/item/55166</url>
+        <price>639.36</price>
+        <rrp>799</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00155166.jpg</picture>
+        <name>Вентилятор Noctua NF-A6x15 FLX для корпусу 60x60x15мм SSO2 3500 об/хв 3-pin &lt;19,8 dB(A) дБ </name>
+        <vendorCode>NF-A6x15 FLX</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018100150</barcode>
+        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Розміри вентилятора, мм">60x60x25мм</param>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Рівень шуму, дБ">8,2-19,3 дБ</param>
+        <param name="Конектор (роз'єм), pin">4pin PWM</param>
+        <param name="Призначення вентилятора">для корпусу</param>
+        <param name="Кількість у коробці, шт">36шт.в коробці</param>
+        <param name="Колір">бежевий/коричневий</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="55170" available="true">
+        <url>https://it-link.ua/catalog/item/55170</url>
+        <price>666</price>
+        <rrp>829</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00155170.jpg</picture>
+        <name>Вентилятор Noctua NF-A6x15 PWM для корпусу 60x60x15мм SSO2 3050-3500 об/хв 4-pin PWM &lt;19,8 dB(A) дБ </name>
+        <vendorCode>NF-A6x15 PWM</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018100143</barcode>
+        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Розміри вентилятора, мм">60x60x25мм</param>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Рівень шуму, дБ">8,2-19,3 дБ</param>
+        <param name="Конектор (роз'єм), pin">4pin PWM</param>
+        <param name="Призначення вентилятора">для корпусу</param>
+        <param name="Кількість у коробці, шт">36шт.в коробці</param>
+        <param name="Колір">бежевий/коричневий</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
       <offer id="55242" available="true">
         <url>https://it-link.ua/catalog/item/55242</url>
-        <price>3240</price>
-        <rrp>3859</rrp>
+        <price>3036</price>
+        <rrp>2589</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155242.jpg</picture>
         <name>СРО PсCOOLER DA360 PRO ARGB Digital чорний IntelLGA 20XX/1700/1200/115X/1851 AMD AM5/AM4</name>
@@ -6747,8 +6486,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55341" available="true">
         <url>https://it-link.ua/catalog/item/55341</url>
-        <price>3147.42</price>
-        <rrp>3649</rrp>
+        <price>3697.65</price>
+        <rrp>4149</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155341.jpg</picture>
         <name>Блок живлення Deepcool GAMER STORM PN-D 650W 80+GOLD ATX3.1 (PN650D)(R-PN650D-FC0B-JGEU-V2)</name>
@@ -6770,8 +6509,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55365" available="true">
         <url>https://it-link.ua/catalog/item/55365</url>
-        <price>1488</price>
-        <rrp>1789</rrp>
+        <price>1305</price>
+        <rrp>1559</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155365.jpg</picture>
         <name>Корпус PcCOOLER CPS C3D310 чорний Micro ATX/Mini-ITX без БП (LxWxH)406x220x410мм/</name>
@@ -6799,8 +6538,8 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55366" available="false">
         <url>https://it-link.ua/catalog/item/55366</url>
-        <price>3000</price>
-        <rrp>3549</rrp>
+        <price>3032.16</price>
+        <rrp>3649</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155366.JPG</picture>
         <name>Корпус Deepcool MATREXX 55 MESH V4 C без БЖ  ATX/Micro ATX/Mini-ITX 421x215x483мм,</name>
@@ -6826,7 +6565,7 @@ Plesae do format and partition when you use SSD for the case(Right click"My comp
       </offer>
       <offer id="55385" available="true">
         <url>https://it-link.ua/catalog/item/55385</url>
-        <price>2653.74</price>
+        <price>2650.73</price>
         <rrp>3049</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155385.jpg</picture>
@@ -6937,8 +6676,8 @@ Notes: Adjust the angle when using the bracket; to prevent the phone from fallin
       </offer>
       <offer id="55548" available="true">
         <url>https://it-link.ua/catalog/item/55548</url>
-        <price>179.04</price>
-        <rrp>219</rrp>
+        <price>167.22</price>
+        <rrp>209</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155548.jpg</picture>
         <name>Хаб Dynamode USB Type-C/Type-A на 4 порти: 1х USB3.0-C, 1х USB3.0-A, 2x USB 2.0-A, метал,темно-сірий</name>
@@ -7052,8 +6791,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55581" available="true">
         <url>https://it-link.ua/catalog/item/55581</url>
-        <price>651.21</price>
-        <rrp>769</rrp>
+        <price>690</price>
+        <rrp>939</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155581.JPG</picture>
         <name>Охолоджувач для процесора PсCOOLER RT400 ARGB BK чорний IntelLGA 115X/1200/1700/1851 AMD AM5/AM4</name>
@@ -7076,8 +6815,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55586" available="true">
         <url>https://it-link.ua/catalog/item/55586</url>
-        <price>2548.02</price>
-        <rrp>1999</rrp>
+        <price>2898.36</price>
+        <rrp>3459</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155586.JPG</picture>
         <name>Корпус Deepcool CH170 Digital чорний без БЖ Mini-ITX, 3.5"x1/2.5"(на вибір одне з трьох: </name>
@@ -7103,8 +6842,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55588" available="true">
         <url>https://it-link.ua/catalog/item/55588</url>
-        <price>2229.54</price>
-        <rrp>2629</rrp>
+        <price>2617.44</price>
+        <rrp>3119</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155588.JPG</picture>
         <name>Корпус Deepcool CH160 MESH білий Без БЖ Mini-ITX, 1x3.5"(на вибір щось одне:2.5SSD/3.5HDD/12смвент)</name>
@@ -7130,8 +6869,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55589" available="true">
         <url>https://it-link.ua/catalog/item/55589</url>
-        <price>4030.44</price>
-        <rrp>4759</rrp>
+        <price>4057.74</price>
+        <rrp>4839</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155589.JPG</picture>
         <name>Корпус Deepcool CH270 Digital чорний безБЖ Mini-ITX/Micro-ATX/Micro-ATX(RearConnector),1x3.5"/1х2.5"</name>
@@ -7154,10 +6893,10 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
         <param name="Вага без упаковки">5,3кг</param>
         <param name="Виробник">Deepcool</param>
       </offer>
-      <offer id="55774" available="false">
+      <offer id="55774" available="true">
         <url>https://it-link.ua/catalog/item/55774</url>
-        <price>3441.66</price>
-        <rrp>4049</rrp>
+        <price>4124.58</price>
+        <rrp>4919</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155774.JPG</picture>
         <name>Корпус Deepcool CG530 4F білий без БЖ ITX/Micro-ATX/ATX, білиу ,2x3.5,2+1*2.5"; 440х285х399мм, </name>
@@ -7178,31 +6917,10 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
         <param name="Максимальна висота процесорного кулера">до 160 мм</param>
         <param name="Виробник">Deepcool</param>
       </offer>
-      <offer id="55779" available="true">
-        <url>https://it-link.ua/catalog/item/55779</url>
-        <price>2790.3</price>
-        <rrp>3299</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00155779.JPG</picture>
-        <name>СРО Deepcool LE240 V2 Intel LGALGA1851/1700/1200/1151/1150/1155/AM5/AM4</name>
-        <vendorCode>R-LE240-BKAMMC-G-2</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412729211</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>36</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">500~2100 об/хв±10%</param>
-        <param name="Рівень шуму, дБ">&lt;31.6дБ</param>
-        <param name="Матеріал радіатора">алюм.</param>
-        <param name="Кількість у ящику, шт">6шт. в коробці</param>
-        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 280W</param>
-        <param name="Виробник">Deepcool</param>
-      </offer>
       <offer id="55780" available="true">
         <url>https://it-link.ua/catalog/item/55780</url>
-        <price>4141.14</price>
-        <rrp>4899</rrp>
+        <price>4169.22</price>
+        <rrp>4979</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155780.jpg</picture>
         <name>СРО Deepcool LS520 SE чорний Intel LGA1851/1700/1200/1151/1150/1155/AMD AM5/AM4</name>
@@ -7223,8 +6941,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55781" available="true">
         <url>https://it-link.ua/catalog/item/55781</url>
-        <price>5093.4</price>
-        <rrp>6019</rrp>
+        <price>5127.9</price>
+        <rrp>6119</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155781.jpg</picture>
         <name>СРО Deepcool MYSTIQUE 240 ARGB IntelLGA1851/1700/1200/1151/1150/1155/AMD AM5/AM4</name>
@@ -7247,8 +6965,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55786" available="true">
         <url>https://it-link.ua/catalog/item/55786</url>
-        <price>1853.58</price>
-        <rrp>2149</rrp>
+        <price>2182.95</price>
+        <rrp>2449</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155786.jpg</picture>
         <name>Блок живлення Deepcool GAMER STORM PF-X 700W 80+BRONZE (PF700X)(R-PF700X-HD0B-JGEU)</name>
@@ -7272,8 +6990,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55787" available="true">
         <url>https://it-link.ua/catalog/item/55787</url>
-        <price>753.12</price>
-        <rrp>939</rrp>
+        <price>672</price>
+        <rrp>879</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155787.jpg</picture>
         <name>Вентилятор Deepcool FD14 ARGB чорний для корпусу 140x140x25мм, HB, 400~1650 RPM±10%, ≤25.2 dB(A)</name>
@@ -7318,8 +7036,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55808" available="true">
         <url>https://it-link.ua/catalog/item/55808</url>
-        <price>2342.64</price>
-        <rrp>2789</rrp>
+        <price>2274</price>
+        <rrp>2699</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155808.png</picture>
         <name>СРО PсCOOLER DA360 ARGB білий IntelLGA 20XX/1700/1200/115X/1851 AMD AM5/AM4</name>
@@ -7362,8 +7080,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55812" available="true">
         <url>https://it-link.ua/catalog/item/55812</url>
-        <price>243.66</price>
-        <rrp>299</rrp>
+        <price>228</price>
+        <rrp>279</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155812.png</picture>
         <name>Вентилятор PCCOOLER FG120 ARGB BK чорний для корпусу 120x120x25мм, HB, 5V ARGB 3-pin</name>
@@ -7540,8 +7258,8 @@ M.2 SSD SATA III (NGFF) з одним із 4 популярних типороз
       </offer>
       <offer id="55821" available="true">
         <url>https://it-link.ua/catalog/item/55821</url>
-        <price>1852.02</price>
-        <rrp>2099</rrp>
+        <price>1832.04</price>
+        <rrp>2079</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155821.jpg</picture>
         <name>Док-станція Maiwo клонір. для 2*NVMe M.2 SSD ч-з USB3.2 Gen2 Type-C до 10 Гбіт/с, безгвінтова, сіра</name>
@@ -7837,9 +7555,9 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Количество в упаковке">4шт/уп</param>
         <param name="Виробник">PcCOOLER</param>
       </offer>
-      <offer id="55989" available="true">
+      <offer id="55989" available="false">
         <url>https://it-link.ua/catalog/item/55989</url>
-        <price>1694.82</price>
+        <price>1692.9</price>
         <rrp>1899</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155989.png</picture>
@@ -7864,8 +7582,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="55997" available="true">
         <url>https://it-link.ua/catalog/item/55997</url>
-        <price>1016.64</price>
-        <rrp>1210</rrp>
+        <price>1026</price>
+        <rrp>1229</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155997.jpg</picture>
         <name>Охолоджувач для процесора PсCOOLER RC400-53 IntelLGA 1851/115X/1200/1700 AMD AM5/AM4</name>
@@ -7887,8 +7605,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="55998" available="true">
         <url>https://it-link.ua/catalog/item/55998</url>
-        <price>3150</price>
-        <rrp>3719</rrp>
+        <price>3036</price>
+        <rrp>3589</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00155998.jpg</picture>
         <name>СРО PсCOOLER DA360 PRO ARGB Digital білий IntelLGA 20XX/1700/1200/115X/1851 AMD AM5/AM4</name>
@@ -7908,39 +7626,9 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Тепловий пакет (TDP), Вт">Intel/AMD 300W</param>
         <param name="Виробник">PcCOOLER</param>
       </offer>
-      <offer id="56001" available="true">
-        <url>https://it-link.ua/catalog/item/56001</url>
-        <price>2700</price>
-        <rrp>3249</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156001.jpg</picture>
-        <name>Корпус PcCOOLER CPS C3 T700 ARGB WH білий ATX/Micro ATX/Mini-ITX без БП (LxWxH)420x285x400мм/</name>
-        <vendorCode>C3-T700WHD401-GL</vendorCode>
-        <vendor>PcCOOLER</vendor>
-        <barcode>6940526109112</barcode>
-        <categoryId>4d06d5c4-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>24</manufacturer_warranty>
-        <param name="Типорозмір">Middletower</param>
-        <param name="Формфактор">ATX/M-ATX/ITX/BTF</param>
-        <param name="Колір корпусу/лицьової панелі/вставок">білий</param>
-        <param name="Інтерфейсні роз'єми, наявність LCD дисплея, кард-рідера">1*USB3.1, *USB3.1 Type-C,2xHDAudio</param>
-        <param name="Потужність блоку живлення">без БЖ</param>
-        <param name="Кількість відсіків 3,5/5.25&quot;">1*3.5;2*2.5</param>
-        <param name="Габарити (Д*Ш*В)">420*285*400мм</param>
-        <param name="Лінійка">CPS series</param>
-        <param name="Виробник блоку живлення">Без БЖ</param>
-        <param name="Попередньо встановлені вентилятори">4x120мм</param>
-        <param name="Примітка">СРО: верх/низ:240/280/260мм,бік:240мм</param>
-        <param name="Місця для вентиляторів">Верх:3х120мм/2х140мм; Тил:1х120мм; бокова панель:2х120мм; нижня панель:3х120мм/2х140мм</param>
-        <param name="Максимальна довжина відеокарти">до 400мм</param>
-        <param name="Максимальна висота процесорного кулера">до 175мм</param>
-        <param name="Товщина металу">0,7 мм</param>
-        <param name="Вага без упаковки">5.9 кг</param>
-        <param name="Виробник">PcCOOLER</param>
-      </offer>
       <offer id="56003" available="true">
         <url>https://it-link.ua/catalog/item/56003</url>
-        <price>2160</price>
+        <price>2208</price>
         <rrp>2599</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156003.jpg</picture>
@@ -7970,8 +7658,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56008" available="true">
         <url>https://it-link.ua/catalog/item/56008</url>
-        <price>243.66</price>
-        <rrp>299</rrp>
+        <price>228</price>
+        <rrp>279</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156008.jpg</picture>
         <name>Вентилятор реверсний PCCOOLER FG120R ARGB BK чорний для корпусу 120x120x25мм, HB, 5V ARGB 3-pin</name>
@@ -8049,8 +7737,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56034" available="true">
         <url>https://it-link.ua/catalog/item/56034</url>
-        <price>3685.5</price>
-        <rrp>4339</rrp>
+        <price>4236.06</price>
+        <rrp>5059</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156034.jpg</picture>
         <name>Корпус Deepcool CG580 4F V2 чорний без БЖ ITX/Micro-ATX/ATX/MicroATX(rear connector)</name>
@@ -8073,10 +7761,10 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Вага без упаковки">8,75 кг</param>
         <param name="Виробник">Deepcool</param>
       </offer>
-      <offer id="56035" available="false">
+      <offer id="56035" available="true">
         <url>https://it-link.ua/catalog/item/56035</url>
-        <price>3637.32</price>
-        <rrp>4399</rrp>
+        <price>4280.64</price>
+        <rrp>5109</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156035.JPG</picture>
         <name>Корпус Deepcool CG580 4F V2 білий без БЖ ITX/Micro-ATX/ATX/MicroATX(rear connector)</name>
@@ -8101,8 +7789,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56036" available="true">
         <url>https://it-link.ua/catalog/item/56036</url>
-        <price>1206.24</price>
-        <rrp>1419</rrp>
+        <price>1426.92</price>
+        <rrp>1699</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156036.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AK400 Digital SE чорнийIntel LGA1851/1700/1200/1151/1150/1155/AM5/AM4</name>
@@ -8128,8 +7816,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56037" available="true">
         <url>https://it-link.ua/catalog/item/56037</url>
-        <price>1316.82</price>
-        <rrp>1549</rrp>
+        <price>1560.66</price>
+        <rrp>1859</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156037.JPG</picture>
         <name>Охолоджувач для проц. Deepcool AK400 Digital SE білий Intel LGA1851/1700/1200/1151/1150/1155/AM5/AM4</name>
@@ -8154,8 +7842,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56038" available="true">
         <url>https://it-link.ua/catalog/item/56038</url>
-        <price>1683.06</price>
-        <rrp>1989</rrp>
+        <price>1694.46</price>
+        <rrp>2019</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156038.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AK500S Digital SE чорний Intel LGA1851/1700/1200/115*/AM5/AM4</name>
@@ -8197,8 +7885,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56041" available="true">
         <url>https://it-link.ua/catalog/item/56041</url>
-        <price>1683.06</price>
-        <rrp>2039</rrp>
+        <price>1739.04</price>
+        <rrp>2079</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156041.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AK500S Digital SE білий Intel LGA1851/1700/1200/115*/AM5/AM4</name>
@@ -8240,8 +7928,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56042" available="true">
         <url>https://it-link.ua/catalog/item/56042</url>
-        <price>2093.04</price>
-        <rrp>2469</rrp>
+        <price>2452.5</price>
+        <rrp>2929</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156042.JPG</picture>
         <name>Охолоджувач для проц. Deepcool AG620 BK ARGB V2 Intel IntelLGA2066/2011-v3/2011/1851/1700/1200/115*</name>
@@ -8264,59 +7952,10 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Виробник">Deepcool</param>
         <param name="Опис">К</param>
       </offer>
-      <offer id="56043" available="false">
-        <url>https://it-link.ua/catalog/item/56043</url>
-        <price>2184</price>
-        <rrp>2599</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156043.jpg</picture>
-        <name>Охолоджувач для проц.Deepcool AK620 Digital SEчорний Intel LGA2066/2011-v3/2011/1851/1700/1200/1150*</name>
-        <vendorCode>R-AK620-BKADMN-GJD</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412729518</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>36</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Розміри, мм">129*138*160</param>
-        <param name="Тип підшипника">FDB (гідро-динамічний/fluid-dynamic)</param>
-        <param name="Швидкість обертання, об/хв">500-1850 об/хв</param>
-        <param name="Рівень шуму, дБ">&lt;28 дБ</param>
-        <param name="Роз'єм для процесора">Intel LGA2066/2011-v3/2011/1700/1200/1151/1150/1155/AMD AM5/AM4</param>
-        <param name="Матеріал радіатора">алюм.+6 теплов.трубки</param>
-        <param name="Кількість у ящику, шт">8шт. в коробці</param>
-        <param name="Лінійка">AK</param>
-        <param name="Тепловий пакет (TDP), Вт">INTEL/AMD 260W</param>
-        <param name="Виробник">Deepcool</param>
-        <param name="Опис">На цифровому екрані в режимі реального часу відображається температура та завантаження ЦП вашої системи, а також є попередження про високу температуру
-Дисплей керується за допомогою простої програми, для якої потрібно лише відкритий роз'єм USB 2.0
-
-Комплект:
-инструкція;
-4 проволочні скоби для кріпления вентиляторів;
-Г-образна викрутка;
-шприц с термопастою;
-підсилююча металева пластина для сокетів Intel LGA 1200/115х;
-4 металеві гвинтові стойки для сокетів AMD;
-2 крепіжні лапи для сокетів AMD АМ3 и АМ4; AM5
-розгалужувач з одного 4х контактного роз'єму вентилятора на два (довжиною 500+100 мм);
-2 крепіжні лапи для сокетів Intel LGA 2066/2011-V3/2011/1200/1700/115х;
-4 гайки з накатаною голывкой та отвором під крестову викрутку;
-4 гвинтові стойки для сокетів Intel LGA 1200/115х;
-4 гвинтові стойки для сокетів Intel LGA 2066/2011-V3/2011
-
-Опис:
-1)2 PWM вентилятори * 120мм, які можна підняти вверх при необхідності
-2)Без підсвічування
-3)600-1800 об/хв
-4)гумові демпфери
-5)кабель живлення 4-pin PWM, 250мм
-6)6 мідних, нікелірованих теплових 6ммтрубок
-7)TDP 260W</param>
-      </offer>
       <offer id="56045" available="true">
         <url>https://it-link.ua/catalog/item/56045</url>
-        <price>345.84</price>
-        <rrp>399</rrp>
+        <price>403.2</price>
+        <rrp>529</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156045.JPG</picture>
         <name>Вентилятор Deepcool FL12SE для корпусу 120x120x25мм, HB, 400~1900 RPM±10%,</name>
@@ -8337,34 +7976,10 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Лінійка">FL</param>
         <param name="Виробник">Deepcool</param>
       </offer>
-      <offer id="56046" available="true">
-        <url>https://it-link.ua/catalog/item/56046</url>
-        <price>1107.54</price>
-        <rrp>1379</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156046.JPG</picture>
-        <name>Набір вентиляторів Deepcool FL12SE 3IN1 для корпусу 3*120x120x25мм, HB, 400~1900 RPM±10%,</name>
-        <vendorCode>R-FL12SE-BKAPN3-G</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412785316</barcode>
-        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>36</manufacturer_warranty>
-        <param name="Розміри вентилятора, мм">3 x 120*120*25мм</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">400 - 1900 RPM±10%</param>
-        <param name="Рівень шуму, дБ">≤28.8 дБ</param>
-        <param name="Конектор (роз'єм), pin">4pin PWM</param>
-        <param name="Призначення вентилятора">для корпусу</param>
-        <param name="Кількість у коробці, шт">16шт. в коробці</param>
-        <param name="Колір">ARGB 3-pin(+5V-D-G) </param>
-        <param name="Додатково">з 8-pin кабелем, який можна під’єднати до кожного з вентиляторів FD, це значно зменшує кількість про</param>
-        <param name="Лінійка">FL</param>
-        <param name="Виробник">Deepcool</param>
-      </offer>
       <offer id="56091" available="true">
         <url>https://it-link.ua/catalog/item/56091</url>
-        <price>251.04</price>
-        <rrp>329</rrp>
+        <price>223.5</price>
+        <rrp>319</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156091.jpg</picture>
         <name>Адаптер Dynamode USB3.1 Type-C to 1хHDMI, 1хUSB 3.0, 1хUSB Type-C PD 87W, розд.здат. до 4K 3840x2160</name>
@@ -8400,8 +8015,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56092" available="true">
         <url>https://it-link.ua/catalog/item/56092</url>
-        <price>2568.84</price>
-        <rrp>3039</rrp>
+        <price>2586.24</price>
+        <rrp>3089</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156092.jpg</picture>
         <name>Корпус Deepcool CH160 PLUS чорний Без БЖ Mini-ITX/Micro-ATX, 375*195*323.5(L×W×H)</name>
@@ -8465,40 +8080,32 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <manufacturer_warranty>1</manufacturer_warranty>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="56240" available="true">
-        <url>https://it-link.ua/catalog/item/56240</url>
-        <price>2250</price>
-        <rrp>2699</rrp>
+      <offer id="56228" available="true">
+        <url>https://it-link.ua/catalog/item/56228</url>
+        <price>1530</price>
+        <rrp>1889</rrp>
         <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156240.jpg</picture>
-        <name>Корпус PcCOOLER CPS C3 T700 WH білий ATX/Micro ATX/Mini-ITX без БП (LxWxH)420x285x400мм/</name>
-        <vendorCode>C3-T700WHD001-GL</vendorCode>
-        <vendor>PcCOOLER</vendor>
-        <barcode>6940526109136</barcode>
-        <categoryId>4d06d5c4-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>24</manufacturer_warranty>
-        <param name="Типорозмір">Middletower</param>
-        <param name="Формфактор">ATX/M-ATX/ITX/BTF</param>
-        <param name="Колір корпусу/лицьової панелі/вставок">білий</param>
-        <param name="Інтерфейсні роз'єми, наявність LCD дисплея, кард-рідера">1*USB3.1, *USB3.1 Type-C,2xHDAudio</param>
-        <param name="Потужність блоку живлення">без БЖ</param>
-        <param name="Кількість відсіків 3,5/5.25&quot;">1*3.5;2*2.5</param>
-        <param name="Габарити (Д*Ш*В)">420*285*400мм</param>
-        <param name="Лінійка">CPS series</param>
-        <param name="Виробник блоку живлення">Без БЖ</param>
-        <param name="Попередньо встановлені вентилятори">немає</param>
-        <param name="Примітка">СРО: верх/низ:240/280/260мм,бік:240мм</param>
-        <param name="Місця для вентиляторів">Верх:3х120мм/2х140мм; Тил:1х120мм; бокова панель:2х120мм; нижня панель:3х120мм/2х140мм</param>
-        <param name="Максимальна довжина відеокарти">до 400мм</param>
-        <param name="Максимальна висота процесорного кулера">до 175мм</param>
-        <param name="Товщина металу">0,7 мм</param>
-        <param name="Вага без упаковки">5.9 кг</param>
-        <param name="Виробник">PcCOOLER</param>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156228.avif</picture>
+        <name>Вентилятор Noctua NF-A12x25 G2 PWM для корпусу 120x120x25мм SSO2 1500-1800 об/хв</name>
+        <vendorCode>NF-A12x25 G2 PWM</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018100686</barcode>
+        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Розміри вентилятора, мм">120x120x25мм</param>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Рівень шуму, дБ">&lt;22.4 дБ</param>
+        <param name="Конектор (роз'єм), pin">4pin PWM</param>
+        <param name="Призначення вентилятора">для корпусу</param>
+        <param name="Кількість у коробці, шт">20шт. в коробці</param>
+        <param name="Колір">бежевий/коричневий</param>
+        <param name="Додатково">матеріал - Sterrox® liquid-crystal polymer </param>
+        <param name="Виробник">Noctua</param>
       </offer>
       <offer id="56305" available="true">
         <url>https://it-link.ua/catalog/item/56305</url>
-        <price>2878.86</price>
-        <rrp>3399</rrp>
+        <price>2898.36</price>
+        <rrp>3459</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156305.JPG</picture>
         <name>Корпус Deepcool CG380 3F чорний Без БЖ ITX/Micro-ATX/Micro-ATX(Rear Connector); 2x3.5,2+3*2.5"</name>
@@ -8525,8 +8132,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56306" available="true">
         <url>https://it-link.ua/catalog/item/56306</url>
-        <price>3011.76</price>
-        <rrp>3719</rrp>
+        <price>3032.16</price>
+        <rrp>3619</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156306.JPG</picture>
         <name>Корпус Deepcool CG380 3F білий Без БЖ ITX/Micro-ATX/Micro-ATX(Rear Connector); 2x3.5,2+3*2.5"</name>
@@ -8553,8 +8160,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56307" available="true">
         <url>https://it-link.ua/catalog/item/56307</url>
-        <price>2436</price>
-        <rrp>2879</rrp>
+        <price>2452.5</price>
+        <rrp>2929</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156307.JPG</picture>
         <name>Корпус Deepcool CH170 PLUS чорний без БЖ Mini-ITX/Micro-ATX  290x195×424,5мм/476х263х361мм</name>
@@ -8580,8 +8187,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56308" available="true">
         <url>https://it-link.ua/catalog/item/56308</url>
-        <price>2568.84</price>
-        <rrp>3039</rrp>
+        <price>2586.24</price>
+        <rrp>3089</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156308.JPG</picture>
         <name>Корпус Deepcool CH170 PLUS білий без БЖ Mini-ITX/Micro-ATX  </name>
@@ -8607,8 +8214,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56313" available="true">
         <url>https://it-link.ua/catalog/item/56313</url>
-        <price>1948.8</price>
-        <rrp>2299</rrp>
+        <price>1962</price>
+        <rrp>2339</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156313.JPG</picture>
         <name>Охолоджувач для проц. Deepcool AK400 G2 Digital NYX Intel LGA1851/1700/1200/1151/1150/1155/AM5/AM4</name>
@@ -8631,9 +8238,31 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Опис">На цифровому екрані в режимі реального часу відображається температура та завантаження ЦП вашої системи, а також є попередження про високу температуру
 Дисплей керується за допомогою простої програми, для якої потрібно лише відкритий роз'єм USB 2.0</param>
       </offer>
+      <offer id="56406" available="true">
+        <url>https://it-link.ua/catalog/item/56406</url>
+        <price>7725.6</price>
+        <rrp>9269</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156406.JPG</picture>
+        <name>Охолоджувач для проц. Noctua NH-D15 G2 Chromax bk; Intel LGA1954/1851/1700/1200/115**</name>
+        <vendorCode>NH-D15 G2 CHROMAX.BLACK</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018000535</barcode>
+        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
+        <param name="Розміри, мм">165x150x161мм</param>
+        <param name="Тип підшипника">SSO2</param>
+        <param name="Швидкість обертання, об/хв">до 1500 об/хв</param>
+        <param name="Рівень шуму, дБ">&lt;24.8дБ</param>
+        <param name="Матеріал радіатора">мідь+8теплов.трубок</param>
+        <param name="Кількість у ящику, шт">8шт. в коробці</param>
+        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 280W</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
       <offer id="56435" available="true">
         <url>https://it-link.ua/catalog/item/56435</url>
-        <price>4906.02</price>
+        <price>4900.5</price>
         <rrp>5499</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156435.jpg</picture>
@@ -8684,8 +8313,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56500" available="true">
         <url>https://it-link.ua/catalog/item/56500</url>
-        <price>344.76</price>
-        <rrp>409</rrp>
+        <price>330</price>
+        <rrp>399</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156500.jpg</picture>
         <name>Охолоджувач для процесора PсCOOLER S93 V2 Intel LGA 1851/1700/1200/115X AMD AM5/AM4</name>
@@ -8706,8 +8335,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56501" available="true">
         <url>https://it-link.ua/catalog/item/56501</url>
-        <price>2170.7</price>
-        <rrp>2549</rrp>
+        <price>2460</price>
+        <rrp>2929</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156501.jpg</picture>
         <name>СРО PсCOOLER DA360 PRO ARGB чорний IntelLGA 20XX/1700/1200/115X/1851 AMD AM5/AM4</name>
@@ -8729,8 +8358,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56502" available="true">
         <url>https://it-link.ua/catalog/item/56502</url>
-        <price>2303.6</price>
-        <rrp>2699</rrp>
+        <price>2460</price>
+        <rrp>2929</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156502.jpg</picture>
         <name>СРО PсCOOLER DA360 PRO ARGB білий IntelLGA 20XX/1700/1200/115X/1851 AMD AM5/AM4</name>
@@ -8777,30 +8406,6 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Дополнительно">чорний</param>
         <param name="Виробник">PcCOOLER</param>
       </offer>
-      <offer id="56505" available="true">
-        <url>https://it-link.ua/catalog/item/56505</url>
-        <price>1458.6</price>
-        <rrp>1739</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156505.jpg</picture>
-        <name>Охолоджувач для процесора PсCOOLER RT620 PRO чорний IntelLGA 115X/1200/1700/1851 AMD AM5/AM4</name>
-        <vendorCode>RT620 PRO BK</vendorCode>
-        <vendor>PcCOOLER</vendor>
-        <barcode />
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>24</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">500~2200 об/хв±10%</param>
-        <param name="Рівень шуму, дБ">&lt;35дБ</param>
-        <param name="Роз'єм для процесора">Intel LGA1700/1200/115x/18xxAMDAM5/AM4</param>
-        <param name="Матеріал радіатора">алюм.</param>
-        <param name="Кількість у ящику, шт">8шт. в коробці</param>
-        <param name="Лінійка">CPS</param>
-        <param name="Додатково">ЧОРНИЙ</param>
-        <param name="Тепловий пакет (TDP), Вт">INTEL/AMD 265W</param>
-        <param name="Виробник">PcCOOLER</param>
-      </offer>
       <offer id="56507" available="true">
         <url>https://it-link.ua/catalog/item/56507</url>
         <price>3626</price>
@@ -8826,35 +8431,10 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Дополнительно">чорний</param>
         <param name="Виробник">PcCOOLER</param>
       </offer>
-      <offer id="56508" available="false">
-        <url>https://it-link.ua/catalog/item/56508</url>
-        <price>4243.2</price>
-        <rrp>4999</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156508.jpg</picture>
-        <name>СРО PсCOOLER GT360M ARGB Display WH білий IntelLGA 1700/1200/115X/1851 AMD AM5/AM4</name>
-        <vendorCode>GT360M-WHAWXX-GL</vendorCode>
-        <vendor>PcCOOLER</vendor>
-        <barcode>6940526115120</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>36</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">500~2200 об/хв±10%</param>
-        <param name="Рівень шуму, дБ">≤33.8 дБ</param>
-        <param name="Роз'єм для процесора">Intel LGA1700/1200/115x/18xxAMDAM5/AM4</param>
-        <param name="Матеріал радіатора">алюм.</param>
-        <param name="Кількість у ящику, шт">6шт. в коробці</param>
-        <param name="Лінійка">DS</param>
-        <param name="Додатково">моніторінг температури ЦП</param>
-        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 300W</param>
-        <param name="Дополнительно">білий</param>
-        <param name="Виробник">PcCOOLER</param>
-      </offer>
       <offer id="56509" available="true">
         <url>https://it-link.ua/catalog/item/56509</url>
-        <price>1665.68</price>
-        <rrp>1949</rrp>
+        <price>1755</price>
+        <rrp>2089</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156509.jpg</picture>
         <name>Корпус PcCOOLER CPS C3Q500 BK чорний ATX/Micro ATX/Mini-ITX безБП (LxWxH)435x215x495мм</name>
@@ -8882,8 +8462,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56510" available="true">
         <url>https://it-link.ua/catalog/item/56510</url>
-        <price>1740.99</price>
-        <rrp>2049</rrp>
+        <price>1800</price>
+        <rrp>2149</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156510.jpg</picture>
         <name>Корпус PcCOOLER CPS C3Q500 WH білий ATX/Micro ATX/Mini-ITX безБП (LxWxH)385,5x200x440мм</name>
@@ -8911,8 +8491,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56511" available="true">
         <url>https://it-link.ua/catalog/item/56511</url>
-        <price>3100.32</price>
-        <rrp>3669</rrp>
+        <price>3121.32</price>
+        <rrp>3729</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156511.jpg</picture>
         <name>Корпус Deepcool CG330 3F чорний Без БЖ ITX/Micro-ATX/Micro-ATX(Rear connector),1+1x3.5,2+2+2*2.5"; </name>
@@ -8939,8 +8519,8 @@ USB-хаб має акуратний та стильний дизайн, зав�
       </offer>
       <offer id="56512" available="true">
         <url>https://it-link.ua/catalog/item/56512</url>
-        <price>3144.6</price>
-        <rrp>3719</rrp>
+        <price>3165.9</price>
+        <rrp>3779</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156512.jpg</picture>
         <name>Корпус Deepcool CG330 3F WH білий Без БЖ ITX/Micro-ATX/Micro-ATX(Rear connector),1+1x3.5,2+2+2*2.5";</name>
@@ -8964,28 +8544,6 @@ USB-хаб має акуратний та стильний дизайн, зав�
         <param name="Максимальна висота процесорного кулера">до 164 мм</param>
         <param name="Вага без упаковки">5,45 кг</param>
         <param name="Виробник">Deepcool</param>
-      </offer>
-      <offer id="56516" available="true">
-        <url>https://it-link.ua/catalog/item/56516</url>
-        <price>1710</price>
-        <rrp>2109</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156516.jpg</picture>
-        <name>Вентилятор Noctua NF-A14x25r G2 PWM CHROMAX. Black для корпусу 140x140x25мм SSO2 1250-1500 об/хв</name>
-        <vendorCode>NF-A14x25r G2 PWM CHROMAX.BLACK</vendorCode>
-        <vendor>Noctua</vendor>
-        <barcode>9010018100747</barcode>
-        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>72</manufacturer_warranty>
-        <param name="Розміри вентилятора, мм">140x140x25мм</param>
-        <param name="Тип підшипника">SSO2</param>
-        <param name="Рівень шуму, дБ">24.7дБ</param>
-        <param name="Конектор (роз'єм), pin">4pin PWM</param>
-        <param name="Призначення вентилятора">для корпусу</param>
-        <param name="Кількість у коробці, шт">20шт. в коробці</param>
-        <param name="Колір">бежевий/коричневий</param>
-        <param name="Додатково">матеріал - Sterrox® liquid-crystal polymer </param>
-        <param name="Виробник">Noctua</param>
       </offer>
       <offer id="56601" available="true">
         <url>https://it-link.ua/catalog/item/56601</url>
@@ -9219,8 +8777,8 @@ Plug and play, no driver required.
       </offer>
       <offer id="56623" available="true">
         <url>https://it-link.ua/catalog/item/56623</url>
-        <price>3100.32</price>
-        <rrp>3669</rrp>
+        <price>3121.32</price>
+        <rrp>3729</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156623.jpg</picture>
         <name>Корпус Deepcool CH260 WOOD чорний Без БЖ Mini-ITX/Micro-ATX/Micro-ATX(Rear Connector),1x3.5"/1х2.5"</name>
@@ -9302,8 +8860,8 @@ CH260 WOOD — це не просто ще один компактний кор�
       </offer>
       <offer id="56624" available="true">
         <url>https://it-link.ua/catalog/item/56624</url>
-        <price>2037.36</price>
-        <rrp>2409</rrp>
+        <price>2051.16</price>
+        <rrp>2449</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156624.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AG620 G2 ARGB Intel Intel LGA1851/1700/AMD AM5/AM4</name>
@@ -9357,8 +8915,8 @@ AG620 G2 ARGB — це логічний розвиток серії AG: він �
       </offer>
       <offer id="56651" available="true">
         <url>https://it-link.ua/catalog/item/56651</url>
-        <price>2125.92</price>
-        <rrp>2629</rrp>
+        <price>2140.32</price>
+        <rrp>2559</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156651.jpg</picture>
         <name>Охолоджувач для проц. Deepcool AG620 G2 ARGB білий Intel Intel LGA1851/1700/AMD AM5/AM4</name>
@@ -9409,91 +8967,10 @@ AG620 G2 ARGB — це логічний розвиток серії AG: він �
 процесорів Ryzen 5/7/9 та Intel Core i5/i7/i9
 AG620 G2 ARGB — це логічний розвиток серії AG: він отримав кращу ефективність, нові вентилятори та сучасний дизайн, зберігши при цьому доступність. Це один із найкращих варіантів у класі двобаштових кулерів без переходу на рідинне охолодження.</param>
       </offer>
-      <offer id="56653" available="false">
-        <url>https://it-link.ua/catalog/item/56653</url>
-        <price>3033.9</price>
-        <rrp>3589</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156653.jpg</picture>
-        <name>Охолоджувач для проц. Deepcool AK620 G2 Intel LGA1851/1700/1200/1151/1150/1155/AM4/AM5</name>
-        <vendorCode>R-AK620G2-BKNNMN-GJD</vendorCode>
-        <vendor>Deepcool</vendor>
-        <barcode>6933412729693</barcode>
-        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>36</manufacturer_warranty>
-        <param name="Конектор (роз'єм), pin">4-pin PWM</param>
-        <param name="Розміри, мм">127×144×159мм</param>
-        <param name="Тип підшипника">HB</param>
-        <param name="Швидкість обертання, об/хв">0 - 2200±10% об/хв </param>
-        <param name="Рівень шуму, дБ">&lt;29 дБ</param>
-        <param name="Роз'єм для процесора">Intel LGA1851/1700/1200/1151/1150/1155 AMDAM5/AM4</param>
-        <param name="Матеріал радіатора">алюм.+6 теплов.трубки</param>
-        <param name="Кількість у ящику, шт">8шт. в коробці</param>
-        <param name="Лінійка">AK</param>
-        <param name="Тепловий пакет (TDP), Вт">INTEL/AMD 260W</param>
-        <param name="Виробник">Deepcool</param>
-        <param name="Опис">DeepCool AK620 G2 — це друге покоління культового кулера серії AK, яке поєднує високу продуктивність, оновлену конструкцію та преміальний дизайн. Модель створена для сучасних високопродуктивних процесорів і здатна конкурувати навіть із топовими системами охолодження.                                                            Конструкція та технології охолодження
-Кулер побудований на базі класичної, але вдосконаленої двобаштової архітектури:
-6 мідних теплових трубок (Ø6 мм)
-Прецизійно оброблена мідна основа
-Масивний алюмінієвий радіатор із щільним оребренням
-Ключове оновлення — технологія Core Touch Technology 2.0 (CTT 2.0), яка оптимізує розташування теплових трубок і покращує передачу тепла від CPU. Це забезпечує вищу ефективність у порівнянні з AK620 першого покоління
-Завдяки цьому кулер легко справляється з потужними багатоядерними процесорами.
-AK620 G2 оснащений двома 120 мм PWM вентиляторами з оновленою конструкцією:
-Швидкість: до 2000 об/хв
-Повітряний потік: ≈57.76 CFM
-Статичний тиск: ≈2.78 mmAq
-Рівень шуму: ≤28.87 дБ(A)
-Особливості:
-0 RPM режим — вентилятори зупиняються при низькому навантаженні
-Трифазний двигун → стабільна та тиха робота
-Гідродинамічні підшипники → довговічність
-Кулер забезпечує відмінний баланс між продуктивністю і акустичним комфортом.
-Інноваційні функції
-ACT (Anti-Dust Technology)
-Автоматичне очищення — вентилятори можуть короткочасно обертатися у зворотному напрямку для видалення пилу
-Offset mounting
-Зміщене кріплення для платформ AMD та Intel покращує контакт із процесором і підвищує ефективність охолодження
-Оптимізовані габарити
-Кулер став трохи компактнішим при збереженні продуктивності
-Дизайн та зовнішній вигляд
-Оновлений верхній кожух із декоративною текстурою (wood-style)
-Мінімалістичний преміальний стиль
-Відсутність RGB (акцент на продуктивність і строгий дизайн)
-Ідеально підходить для стриманих, професійних збірок.
-Сумісність та встановлення
-Підтримка актуальних платформ:
-Intel: LGA1851 / 1700 / 1200 / 115x
-AMD: AM5 / AM4
-Особливості монтажу:
-Металева система кріплення
-Простий процес встановлення
-Рівномірний притиск до процесора
-Основні характеристики
-Габарити: 127 × 144 × 159 мм
-Вага: ≈1386 г
-Вентилятори: 2 × 120 мм PWM
-Підшипник: гідродинамічний
-Рівень шуму: до 28.87 дБ(A)
-Позиціонування та переваги
-DeepCool AK620 G2 — це:
-✔ Потужність рівня high-end повітряних кулерів
-✔ Значно покращена ефективність у порівнянні з AK620
-✔ Дуже тиха робота
-✔ Надійна конструкція та довговічність
-✔ Преміальний дизайн без зайвого RGB
- Ідеально підходить для:
-Intel Core i5 / i7 / i9
-AMD Ryzen 7 / Ryzen 9
-ігрових ПК та робочих станцій
-систем із високим тепловиділенням
-AK620 G2 — це не просто оновлення, а повноцінна еволюція серії AK. Він став ефективнішим, тихішим і технологічнішим, зберігши сильні сторони попередника.
- Якщо потрібен максимально продуктивний повітряний кулер без переходу на СВО — це один із найкращих варіантів у своєму класі.</param>
-      </offer>
-      <offer id="56654" available="true">
+      <offer id="56654" available="false">
         <url>https://it-link.ua/catalog/item/56654</url>
-        <price>398.7</price>
-        <rrp>499</rrp>
+        <price>448.02</price>
+        <rrp>589</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156654.jpg</picture>
         <name>Вентилятор Deepcool FD12 V2 чорний для корпусу 120x120x25мм, HB, 500~2500±10% об/хв,</name>
@@ -9513,10 +8990,10 @@ AK620 G2 — це не просто оновлення, а повноцінна 
         <param name="Лінійка">FD</param>
         <param name="Виробник">Deepcool</param>
       </offer>
-      <offer id="56655" available="true">
+      <offer id="56655" available="false">
         <url>https://it-link.ua/catalog/item/56655</url>
-        <price>420.9</price>
-        <rrp>519</rrp>
+        <price>448.02</price>
+        <rrp>589</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156655.jpg</picture>
         <name>Вентилятор Deepcool FD12 V2 білий для корпусу 120x120x25мм, HB, 500~2500±10% об/хв,</name>
@@ -9538,8 +9015,8 @@ AK620 G2 — це не просто оновлення, а повноцінна 
       </offer>
       <offer id="56663" available="true">
         <url>https://it-link.ua/catalog/item/56663</url>
-        <price>928.2</price>
-        <rrp>1109</rrp>
+        <price>846</price>
+        <rrp>999</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156663.jpg</picture>
         <name>Охолоджувач для процесора PсCOOLER RT500 BK чорний IntelLGA 115X/1200/1700/1851 AMD AM5/AM4</name>
@@ -9562,7 +9039,7 @@ AK620 G2 — це не просто оновлення, а повноцінна 
       </offer>
       <offer id="56664" available="true">
         <url>https://it-link.ua/catalog/item/56664</url>
-        <price>1668</price>
+        <price>1650</price>
         <rrp>1979</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156664.jpg</picture>
@@ -9586,8 +9063,8 @@ AK620 G2 — це не просто оновлення, а повноцінна 
       </offer>
       <offer id="56665" available="true">
         <url>https://it-link.ua/catalog/item/56665</url>
-        <price>2028</price>
-        <rrp>2499</rrp>
+        <price>1830</price>
+        <rrp>2199</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156665.jpg</picture>
         <name>Охолоджувач для процесора PсCOOLER RT720 TC ARGB BK чорний IntelLGA 115X/1200/1700/1851 AMD AM5/AM4</name>
@@ -9611,8 +9088,8 @@ AK620 G2 — це не просто оновлення, а повноцінна 
       </offer>
       <offer id="56666" available="true">
         <url>https://it-link.ua/catalog/item/56666</url>
-        <price>1488</price>
-        <rrp>1789</rrp>
+        <price>1395</price>
+        <rrp>1659</rrp>
         <currencyId>UAH</currencyId>
         <picture>https://cdn.it-link.ua/assets/files/images/prods/00156666.jpg</picture>
         <name>Корпус PcCOOLER CPS C3D310 білий Micro ATX/Mini-ITX без БП (LxWxH)406x220x410мм/</name>
@@ -9867,29 +9344,6 @@ USB-хаб DM-UH-701AC універсально сумісний як з усі�
         <param name="Вага без упаковки">13,75 кг</param>
         <param name="Виробник">Noctua</param>
       </offer>
-      <offer id="56774" available="true">
-        <url>https://it-link.ua/catalog/item/56774</url>
-        <price>990</price>
-        <rrp>1229</rrp>
-        <currencyId>UAH</currencyId>
-        <picture>https://cdn.it-link.ua/assets/files/images/prods/00156774.jpg</picture>
-        <name>Вентилятор Noctua NF-F12 5V PWM для корпусу 120x120x25мм SSO2 Bearing 0-1500об/хв &gt;22.4дБ </name>
-        <vendorCode>NF-F12 5V PWM</vendorCode>
-        <vendor>Noctua</vendor>
-        <barcode>9010018100273</barcode>
-        <categoryId>4d06d5b2-d49f-11ea-80c4-000c29e58d51</categoryId>
-        <manufacturer_warranty>72</manufacturer_warranty>
-        <param name="Розміри вентилятора, мм">120x120x25мм</param>
-        <param name="Тип підшипника">SSO2</param>
-        <param name="Швидкість обертання, об/хв">0-1500 об/хв</param>
-        <param name="Рівень шуму, дБ">&lt;22.4 дБ</param>
-        <param name="Конектор (роз'єм), pin">4pin PWM</param>
-        <param name="Призначення вентилятора">для корпусу</param>
-        <param name="Кількість у коробці, шт">36шт.в коробці</param>
-        <param name="Колір">бежевий/коричневий</param>
-        <param name="Додатково">5V, обертається проти годинникової стрілки</param>
-        <param name="Виробник">Noctua</param>
-      </offer>
       <offer id="56798" available="true">
         <url>https://it-link.ua/catalog/item/56798</url>
         <price>1350</price>
@@ -9939,6 +9393,91 @@ USB-хаб DM-UH-701AC універсально сумісний як з усі�
         <barcode />
         <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
         <manufacturer_warranty>1</manufacturer_warranty>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="57033" available="true">
+        <url>https://it-link.ua/catalog/item/57033</url>
+        <price>900</price>
+        <rrp>1209</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00157033.avif</picture>
+        <name>Вентилятор Noctua NL-ACF1 80мм допоміжний для рідинних охолоджувачів NOCTUA серії NL-С1</name>
+        <vendorCode>NL-ACF1</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018201758</barcode>
+        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Конектор (роз'єм), pin">PWM</param>
+        <param name="Швидкість обертання, об/хв">0 - 2200±10% об/хв </param>
+        <param name="Рівень шуму, дБ">&lt;17.8дБ</param>
+        <param name="Кількість у ящику, шт">40 шт. в коробці</param>
+        <param name="Лінійка">NL</param>
+        <param name="Додатково">додаткове охолодження для VRMs, RAM, M.2 SSDs</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="57035" available="true">
+        <url>https://it-link.ua/catalog/item/57035</url>
+        <price>11160</price>
+        <rrp>13999</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00157035.avif</picture>
+        <name>СРО NOCTUA NL-LC1-24 Intel: LGA1700/LGA1851/LGA1954; AMD: AM5/AM4</name>
+        <vendorCode>NL-LC1-24</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018000542</barcode>
+        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Конектор (роз'єм), pin">PWM</param>
+        <param name="Швидкість обертання, об/хв">до 1800 об/хв</param>
+        <param name="Матеріал радіатора">алюм.+мідь</param>
+        <param name="Кількість у ящику, шт">6шт в коробці</param>
+        <param name="Лінійка">NL</param>
+        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 250W</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="57036" available="false">
+        <url>https://it-link.ua/catalog/item/57036</url>
+        <price>12960</price>
+        <rrp>16299</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00157036.avif</picture>
+        <name>СРО NOCTUA NL-LC1-36 Intel: LGA1700/LGA1851/LGA1954; AMD: AM5/AM4</name>
+        <vendorCode>NL-LC1-36</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018000559</barcode>
+        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Конектор (роз'єм), pin">PWM</param>
+        <param name="Розміри, мм">472x224.5x145мм </param>
+        <param name="Швидкість обертання, об/хв">до 1800 об/хв</param>
+        <param name="Рівень шуму, дБ">&lt;22.4 дБ</param>
+        <param name="Роз'єм для процесора">Intel: LGA1700,LGA1851,LGA1954/AMD AM5,AM4</param>
+        <param name="Матеріал радіатора">алюм.+мідь</param>
+        <param name="Кількість у ящику, шт">4шт в коробці</param>
+        <param name="Лінійка">NL</param>
+        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 250W</param>
+        <param name="Виробник">Noctua</param>
+      </offer>
+      <offer id="57037" available="true">
+        <url>https://it-link.ua/catalog/item/57037</url>
+        <price>14400</price>
+        <rrp>17999</rrp>
+        <currencyId>UAH</currencyId>
+        <picture>https://cdn.it-link.ua/assets/files/images/prods/00157037.jpg</picture>
+        <name>СРО NOCTUA NL-LC1-42 Intel: LGA1700/LGA1851/LGA1954; AMD: AM5/AM4</name>
+        <vendorCode>NL-LC1-42</vendorCode>
+        <vendor>Noctua</vendor>
+        <barcode>9010018000566</barcode>
+        <categoryId>4d06d5ac-d49f-11ea-80c4-000c29e58d51</categoryId>
+        <manufacturer_warranty>72</manufacturer_warranty>
+        <param name="Конектор (роз'єм), pin">PWM</param>
+        <param name="Розміри, мм">546x230.8x165мм</param>
+        <param name="Швидкість обертання, об/хв">до 1500 об/хв</param>
+        <param name="Рівень шуму, дБ">&lt;22.4 дБ</param>
+        <param name="Матеріал радіатора">алюм.+мідь</param>
+        <param name="Кількість у ящику, шт">4шт в коробці</param>
+        <param name="Лінійка">NL</param>
+        <param name="Тепловий пакет (TDP), Вт">Intel/AMD 250W</param>
         <param name="Виробник">Noctua</param>
       </offer>
     </offers>
