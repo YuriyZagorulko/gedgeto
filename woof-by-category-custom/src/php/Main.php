@@ -101,6 +101,7 @@ class Main {
 	 */
 	protected function init_hooks() {
 		// Admin hooks: always registered so the settings page is always accessible.
+		add_action( 'admin_init', [ $this, 'register_settings' ] );
 		add_action( 'admin_init', [ $this, 'check_requirements' ] );
 		$settings_page = new SettingsPage( $this );
 
@@ -720,6 +721,65 @@ class Main {
 	public function render_settings_page() {
 		$settings_page = new SettingsPage( $this );
 		$settings_page->render();
+	}
+
+	/**
+	 * Register plugin settings with WordPress.
+	 */
+	public function register_settings(): void {
+		register_setting( 'wbc_pro_group', self::OPTION_NAME );
+
+		// Merge submitted categories with existing data to preserve all pages.
+		add_filter(
+			'pre_update_option_' . self::OPTION_NAME,
+			[ $this, 'merge_category_settings' ],
+			10,
+			2
+		);
+	}
+
+	/**
+	 * Merge submitted settings with existing to preserve all categories across pagination.
+	 *
+	 * @param mixed $new_value The new, unserialized option value.
+	 * @param mixed $old_value The old option value.
+	 *
+	 * @return array Merged settings.
+	 */
+	public function merge_category_settings( $new_value, $old_value ) {
+		if ( ! is_array( $new_value ) ) {
+			return $new_value;
+		}
+
+		// Ensure old_value is an array.
+		$old_value = is_array( $old_value ) ? $old_value : [];
+
+		// Index old settings by category slug for fast lookup.
+		$old_indexed = [];
+		foreach ( $old_value as $group ) {
+			if ( isset( $group['category'] ) ) {
+				$old_indexed[ $group['category'] ] = $group;
+			}
+		}
+
+		// Update with submitted values, keeping existing values for non-submitted categories.
+		foreach ( $new_value as $group ) {
+			if ( isset( $group['category'] ) ) {
+				$category = $group['category'];
+
+				// If the submitted group has empty filters, remove it from stored data
+				// unless it's a special key (Shop Page or Default).
+				if ( '' === $category || ( ! isset( $group['filters'] ) && ! in_array( $category, [ '/', '*' ], true ) ) ) {
+					// Skip empty category entries (except Shop Page and Default).
+					continue;
+				}
+
+				$old_indexed[ $category ] = $group;
+			}
+		}
+
+		// Return re-indexed array.
+		return array_values( $old_indexed );
 	}
 
 	/**
