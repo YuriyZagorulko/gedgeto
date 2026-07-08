@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - LiteSpeed Cache - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-12-19 23:39:25+0000\n"
+"PO-Revision-Date: 2026-03-07 22:26:50+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,26 @@ msgstr ""
 "X-Generator: GlotPress/4.0.3\n"
 "Language: uk_UA\n"
 "Project-Id-Version: Plugins - LiteSpeed Cache - Stable (latest release)\n"
+
+#: tpl/toolbox/log_viewer.tpl.php:68
+msgid "Download"
+msgstr "Завантажити"
+
+#: tpl/toolbox/log_viewer.tpl.php:67
+msgid "Click to download"
+msgstr "Натисніть для завантаження"
+
+#: src/media.cls.php:297
+msgid "Batch rescale completed."
+msgstr "Групове змінення масштабу завершено."
+
+#: src/debug2.cls.php:670
+msgid "Log file not found."
+msgstr "Файл журналу не знайдено."
+
+#: src/debug2.cls.php:665
+msgid "Invalid log type."
+msgstr "Недійсний тип журналу."
 
 #: tpl/general/settings_inc.guest.tpl.php:66
 #: tpl/general/settings_inc.guest.tpl.php:70
@@ -73,11 +93,11 @@ msgstr "Виберіть, які розміри зображень оптимі�
 msgid "No sizes found."
 msgstr "Розміри не знайдено."
 
-#: src/lang.cls.php:229
+#: src/lang.cls.php:228
 msgid "Optimize Image Sizes"
 msgstr "Оптимізація розмірів зображень"
 
-#: src/admin-display.cls.php:252 src/lang.cls.php:287
+#: src/admin-display.cls.php:252 src/lang.cls.php:286
 msgid "OptimaX"
 msgstr "OptimaX"
 
@@ -93,7 +113,7 @@ msgstr "Прибрати прапорець «Вимкнути всі функц
 msgid "Disable All Features for 24 Hours"
 msgstr "Вимкнути всі функції на 24 години"
 
-#: tpl/toolbox/beta_test.tpl.php:43
+#: tpl/toolbox/beta_test.tpl.php:46
 msgid "LiteSpeed Cache is disabled. This functionality will not work."
 msgstr "Кеш LiteSpeed Cache вимкнено. Цей функціонал не буде працювати."
 
@@ -109,11 +129,11 @@ msgstr "Поріг розміру масштабовання"
 msgid "Automatically replace large images with scaled versions."
 msgstr "Автоматична заміна великих зображень на масштабовані версії."
 
-#: src/lang.cls.php:222
+#: src/lang.cls.php:221
 msgid "Auto Rescale Original Images"
 msgstr "Автоматичне масштабування оригінальних зображень"
 
-#: src/lang.cls.php:162
+#: src/lang.cls.php:161
 msgid "UCSS Inline Excluded Files"
 msgstr "Вбудовані виключені файли UCSS"
 
@@ -375,11 +395,11 @@ msgstr "Синтаксис: алфавітно-цифровий та \"_\". Бе
 msgid "Submit a ticket"
 msgstr "Відправити запит"
 
-#: src/lang.cls.php:265
+#: src/lang.cls.php:264
 msgid "Clear Cloudflare cache"
 msgstr "Очистити кеш Cloudflare"
 
-#: src/cloud.cls.php:246 src/cloud.cls.php:331
+#: src/cloud-auth.trait.php:56 src/cloud-auth.trait.php:141
 msgid "QUIC.cloud's access to your WP REST API seems to be blocked."
 msgstr "Схоже, доступ QUIC.cloud до вашого WP REST API заблоковано."
 
@@ -429,7 +449,7 @@ msgstr "Налаштування Cloudflare"
 msgid "Failed to detect IP"
 msgstr "Не вдалося визначити IP-адресу"
 
-#: src/lang.cls.php:189
+#: src/lang.cls.php:188
 msgid "CCSS Selector Allowlist"
 msgstr "Білий список селектора CCSS"
 
@@ -734,43 +754,43 @@ msgstr "Надішліть у твіттер, щоб отримати бонус
 msgid "Spread the love and earn %s credits to use in our QUIC.cloud online services."
 msgstr "Поширюйте любов і заробляйте %s кредитів, які можна використовувати в наших онлайн-сервісах QUIC.cloud."
 
-#: src/media.cls.php:526
+#: src/media.cls.php:641
 msgid "No backup of unoptimized AVIF file exists."
 msgstr "Резервної копії неоптимізованого файлу AVIF немає."
 
-#: src/media.cls.php:510
+#: src/media.cls.php:625
 msgid "AVIF saved %s"
 msgstr "AVIF збережено %s"
 
-#: src/media.cls.php:502
+#: src/media.cls.php:616
 msgid "AVIF file reduced by %1$s (%2$s)"
 msgstr "Файл AVIF зменшено на %1$s (%2$s)"
 
-#: src/media.cls.php:492
+#: src/media.cls.php:606
 msgid "Currently using original (unoptimized) version of AVIF file."
 msgstr "Наразі використовується оригінальна (неоптимізована) версія файлу AVIF."
 
-#: src/media.cls.php:485
+#: src/media.cls.php:599
 msgid "Currently using optimized version of AVIF file."
 msgstr "Наразі використовується оптимізована версія файлу AVIF."
 
-#: src/lang.cls.php:232
+#: src/lang.cls.php:231
 msgid "WebP/AVIF For Extra srcset"
 msgstr "WebP/AVIF для додаткового набору srcset"
 
-#: src/lang.cls.php:227
+#: src/lang.cls.php:226
 msgid "Next-Gen Image Format"
 msgstr "Формат зображень наступного покоління"
 
-#: src/img-optm.cls.php:2031
+#: src/img-optm-manage.trait.php:833
 msgid "Enabled AVIF file successfully."
 msgstr "Файл AVIF успішно ввімкнено."
 
-#: src/img-optm.cls.php:2026
+#: src/img-optm-manage.trait.php:828
 msgid "Disabled AVIF file successfully."
 msgstr "Файл AVIF успішно вимкнено."
 
-#: src/img-optm.cls.php:1378
+#: src/img-optm-manage.trait.php:118
 msgid "Reset image optimization counter successfully."
 msgstr "Лічильник оптимізації зображень успішно скинуто."
 
@@ -782,64 +802,66 @@ msgstr "Ім'я файлу порожнє!"
 msgid "You will need to finish %s setup to use the online services."
 msgstr "Щоб користуватися онлайн-сервісами, вам потрібно завершити налаштування %s."
 
-#: src/cloud.cls.php:2276
+#: src/cloud.cls.php:299
 msgid "Sync QUIC.cloud status successfully."
 msgstr "Синхронізація стану QUIC.cloud пройшла успішно."
 
-#: src/cloud.cls.php:2220
+#: src/cloud-misc.trait.php:401
 msgid "Linked to QUIC.cloud preview environment, for testing purpose only."
 msgstr "Пов'язано з середовищем попереднього перегляду QUIC.cloud, лише з метою тестування."
 
-#: src/cloud.cls.php:1919
+#: src/cloud-auth-callback.trait.php:297
 msgid "Click here to proceed."
 msgstr "Натисніть тут, щоб продовжити."
 
-#: src/cloud.cls.php:1918
+#: src/cloud-auth-callback.trait.php:296
 msgid "Site not recognized. QUIC.cloud deactivated automatically. Please reactivate your QUIC.cloud account."
 msgstr "Сайт не розпізнано. QUIC.cloud деактивовано автоматично. Будь ласка, активуйте свій обліковий запис QUIC.cloud."
 
-#: src/cloud.cls.php:846
+#: src/cloud-auth.trait.php:346
 msgid "Reset %s activation successfully."
 msgstr "Активацію %s скинуто успішно."
 
-#: src/cloud.cls.php:725 src/cloud.cls.php:775 src/cloud.cls.php:818
+#: src/cloud-auth-callback.trait.php:226 src/cloud-auth-callback.trait.php:262
+#: src/cloud-misc.trait.php:57
 msgid "Congratulations, %s successfully set this domain up for the online services with CDN service."
 msgstr "Вітаємо, %s успішно налаштував цей домен для онлайн-сервісів за допомогою сервісу CDN."
 
-#: src/cloud.cls.php:720
+#: src/cloud-auth-callback.trait.php:221
 msgid "Congratulations, %s successfully set this domain up for the online services."
 msgstr "Вітаємо, %s успішно налаштував цей домен для онлайн-сервісів."
 
-#: src/cloud.cls.php:718
+#: src/cloud-auth-callback.trait.php:219
 msgid "Congratulations, %s successfully set this domain up for the anonymous online services."
 msgstr "Вітаємо, %s успішно налаштував цей домен для анонімних онлайн-сервісів."
 
-#: src/cloud.cls.php:690
+#: src/cloud-auth-callback.trait.php:191
 msgid "%s activation data expired."
 msgstr "Закінчився термін дії даних активації %s."
 
-#: src/cloud.cls.php:683
+#: src/cloud-auth-callback.trait.php:184
 msgid "Failed to parse %s activation status."
 msgstr "Не вдалося визначити статус активації %s."
 
-#: src/cloud.cls.php:676
+#: src/cloud-auth-callback.trait.php:177
 msgid "Failed to validate %s activation data."
 msgstr "Не вдалося підтвердити дані активації %s."
 
-#: src/cloud.cls.php:386
+#: src/cloud-auth.trait.php:196
 msgid "Cert or key file does not exist."
 msgstr "Сертифікату або файлу ключа не існує."
 
-#: src/cloud.cls.php:368 src/cloud.cls.php:414 src/cloud.cls.php:441
-#: src/cloud.cls.php:460 src/cloud.cls.php:481 src/cloud.cls.php:499
+#: src/cloud-auth.trait.php:178 src/cloud-auth.trait.php:224
+#: src/cloud-auth.trait.php:251 src/cloud-auth.trait.php:270
+#: src/cloud-auth.trait.php:291 src/cloud-auth.trait.php:309
 msgid "You need to activate QC first."
 msgstr "Спочатку потрібно активувати QC."
 
-#: src/cloud.cls.php:319 src/cloud.cls.php:376
+#: src/cloud-auth.trait.php:129 src/cloud-auth.trait.php:186
 msgid "You need to set the %1$s first. Please use the command %2$s to set."
 msgstr "Спочатку потрібно налаштувати %1$s. Будь ласка, використовуйте команду %2$s для налаштування."
 
-#: src/cloud.cls.php:256 src/cloud.cls.php:341
+#: src/cloud-auth.trait.php:66 src/cloud-auth.trait.php:151
 msgid "Failed to get echo data from WPAPI"
 msgstr "Не вдалося отримати ехо-дані від WPAPI"
 
@@ -871,7 +893,7 @@ msgstr "Під час мінімізації HTML не відкидайте ко
 msgid "Specify an AJAX action in POST/GET and the number of seconds to cache that request, separated by a space."
 msgstr "Вкажіть AJAX-дію в POST/GET і кількість секунд для кешування цього запиту, розділених пробілом."
 
-#: src/lang.cls.php:169
+#: src/lang.cls.php:168
 msgid "HTML Keep Comments"
 msgstr "Зберігайте коментарі HTML"
 
@@ -907,7 +929,7 @@ msgstr "Востаннє отримано"
 msgid "You can list the 3rd party vary cookies here."
 msgstr "Ви можете вказати сторонні файли cookie тут."
 
-#: src/lang.cls.php:245
+#: src/lang.cls.php:244
 msgid "Vary Cookies"
 msgstr "Різні файли cookie"
 
@@ -927,7 +949,7 @@ msgstr "Згенеруйте окрему копію кешу варіацій �
 msgid "Vary for Mini Cart"
 msgstr "Варіація для міні-кошика"
 
-#: src/lang.cls.php:179
+#: src/lang.cls.php:178
 msgid "DNS Preconnect"
 msgstr "Попереднє підключення DNS"
 
@@ -943,15 +965,15 @@ msgstr "Перелічені файли JS або вбудований код JS
 msgid "URL Search"
 msgstr "Пошук URL"
 
-#: src/lang.cls.php:181
+#: src/lang.cls.php:180
 msgid "JS Delayed Includes"
 msgstr "Відкладений JS включає"
 
-#: src/cloud.cls.php:1693
+#: src/cloud-request.trait.php:417
 msgid "Your domain_key has been temporarily blocklisted to prevent abuse. You may contact support at QUIC.cloud to learn more."
 msgstr "Щоб запобігти зловживанням, ваш доменний ключ тимчасово заблоковано. Ви можете зв’язатися зі службою підтримки на QUIC.cloud, щоб дізнатися більше."
 
-#: src/cloud.cls.php:1688
+#: src/cloud-request.trait.php:412
 msgid "Cloud server refused the current request due to unpulled images. Please pull the images first."
 msgstr "Хмарний сервер відхилив поточний запит через неотримані зображення. Спочатку отримайте зображення."
 
@@ -959,11 +981,11 @@ msgstr "Хмарний сервер відхилив поточний запит
 msgid "Current server load"
 msgstr "Поточне навантаження на сервер"
 
-#: src/object-cache.cls.php:714
+#: src/object-cache.cls.php:708
 msgid "Redis encountered a fatal error: %1$s (code: %2$d)"
 msgstr "Redis виявив фатальну помилку: %1$s (код: %2$d)"
 
-#: src/img-optm.cls.php:890
+#: src/img-optm-pull.trait.php:203
 msgid "Started async image optimization request"
 msgstr "Розпочато запит на оптимізацію асинхронного зображення"
 
@@ -975,7 +997,7 @@ msgstr "Розпочато асинхронне сканування"
 msgid "Saving option failed. IPv4 only for %s."
 msgstr "Помилка збереження опції. IPv4 лише для %s."
 
-#: src/cloud.cls.php:1700
+#: src/cloud-request.trait.php:424
 msgid "Cloud server refused the current request due to rate limiting. Please try again later."
 msgstr "Хмарний сервер відхилив поточний запит через обмеження швидкості. Будь ласка, спробуйте пізніше."
 
@@ -1021,7 +1043,7 @@ msgstr "Ключ кешу має бути цілим числом або неп�
 msgid "Cache key must not be an empty string."
 msgstr "Ключ кешу не повинен бути порожнім рядком."
 
-#: src/lang.cls.php:190
+#: src/lang.cls.php:189
 msgid "JS Deferred / Delayed Excludes"
 msgstr "Відкладений JS / Затримання Виключено"
 
@@ -1029,7 +1051,7 @@ msgstr "Відкладений JS / Затримання Виключено"
 msgid "The queue is processed asynchronously. It may take time."
 msgstr "Черга обробляється асинхронно. Може знадобитися час."
 
-#: src/cloud.cls.php:1362
+#: src/cloud-request.trait.php:110
 msgid "In order to use QC services, need a real domain name, cannot use an IP."
 msgstr "Для того, щоб користуватися послугами контролю якості, потрібне справжнє доменне ім’я, не можна використовувати IP-адресу."
 
@@ -1047,7 +1069,7 @@ msgstr "Резервну копію створено %1$s перед засто�
 
 #: tpl/presets/standard.tpl.php:178
 msgid "Applied the %1$s preset %2$s"
-msgstr "Застосовано %1$s попередні налаштування %2$s"
+msgstr "Застосовано %1$s запропоновані %2$s"
 
 #: tpl/presets/standard.tpl.php:175
 msgid "Restored backup settings %1$s"
@@ -1067,31 +1089,31 @@ msgstr "невідомо"
 
 #: tpl/presets/standard.tpl.php:133
 msgid "Apply Preset"
-msgstr "Застосувати попередні налаштування"
+msgstr "Застосувати запропоновані налаштування"
 
 #: tpl/presets/standard.tpl.php:131
 msgid "This will back up your current settings and replace them with the %1$s preset settings. Do you want to continue?"
-msgstr "Це створить резервну копію ваших поточних налаштувань і замінить їх попередньо встановленими налаштуваннями %1$s. Ви хочете продовжити?"
+msgstr "Це створить резервну копію ваших поточних налаштувань і замінить їх запропонованими налаштуваннями %1$s. Ви хочете продовжити?"
 
 #: tpl/presets/standard.tpl.php:121
 msgid "Who should use this preset?"
-msgstr "Кому слід використовувати ці попередні налаштування?"
+msgstr "Кому слід використовувати ці запропоновані налаштування?"
 
 #: tpl/presets/standard.tpl.php:96
 msgid "Use an official LiteSpeed-designed Preset to configure your site in one click. Try no-risk caching essentials, extreme optimization, or something in between."
-msgstr "Використовуйте офіційні попередні налаштування, розроблені LiteSpeed, щоб налаштувати свій сайт в один клік. Спробуйте безпечне кешування, екстремальну оптимізацію чи щось середнє."
+msgstr "Використовуйте офіційні запропоновані налаштування, розроблені LiteSpeed, щоб налаштувати свій сайт в один клік. Спробуйте безпечне кешування, екстремальну оптимізацію чи щось середнє."
 
 #: tpl/presets/standard.tpl.php:92
 msgid "LiteSpeed Cache Standard Presets"
-msgstr "Стандартні попередні налаштування LiteSpeed Cache"
+msgstr "Стандартні запропоновані налаштування LiteSpeed Cache"
 
 #: tpl/presets/standard.tpl.php:85
 msgid "A QUIC.cloud connection is required to use this preset. Enables the maximum level of optimizations for improved page speed scores."
-msgstr "Для використання цього попереднього налаштування потрібне з'єднання з QUIC.cloud. Вмикає максимальний рівень оптимізації для покращення показників швидкості сторінки."
+msgstr "Для використання цього запропонованого налаштування потрібне з'єднання з QUIC.cloud. Вмикає максимальний рівень оптимізації для покращення показників швидкості сторінки."
 
 #: tpl/presets/standard.tpl.php:84
 msgid "This preset almost certainly will require testing and exclusions for some CSS, JS and Lazy Loaded images. Pay special attention to logos, or HTML-based slider images."
-msgstr "Ці попередні налаштування майже напевно вимагатимуть тестування та виключень для деяких CSS, JS та Lazy Loaded зображень. Зверніть особливу увагу на логотипи або слайдер зображення на основі HTML."
+msgstr "Ці запропоновані налаштування майже напевно вимагатимуть тестування та виключень для деяких CSS, JS та Lazy Loaded зображень. Зверніть особливу увагу на логотипи або слайдер зображення на основі HTML."
 
 #: tpl/presets/standard.tpl.php:81
 msgid "Inline CSS added to Combine"
@@ -1123,7 +1145,7 @@ msgstr "Экстрім"
 
 #: tpl/presets/standard.tpl.php:69
 msgid "This preset might work out of the box for some websites, but be sure to test! Some CSS or JS exclusions may be necessary in Page Optimization > Tuning."
-msgstr "Ці попередні налаштування можуть працювати на деяких веб-сайтах, але обов’язково перевірте! Деякі виключення CSS або JS можуть знадобитися у розділі оптимізація сторінки > налаштування."
+msgstr "Ці запропоновані налаштування можуть працювати на деяких веб-сайтах, але обов’язково перевірте! Деякі виключення CSS або JS можуть знадобитися у розділі оптимізація сторінки > налаштування."
 
 #: tpl/presets/standard.tpl.php:66
 msgid "Lazy Load for Iframes"
@@ -1151,11 +1173,11 @@ msgstr "Агресивний"
 
 #: tpl/presets/standard.tpl.php:56 tpl/presets/standard.tpl.php:70
 msgid "A QUIC.cloud connection is required to use this preset. Includes many optimizations known to improve page speed scores."
-msgstr "Для використання цього попереднього налаштування потрібне з'єднання з QUIC.cloud. Включає багато оптимізацій, які, як відомо, покращують показники швидкості сторінки."
+msgstr "Для використання цього запропонованого налаштування потрібне з'єднання з QUIC.cloud. Включає багато оптимізацій, які, як відомо, покращують показники швидкості сторінки."
 
 #: tpl/presets/standard.tpl.php:55
 msgid "This preset is good for most websites, and is unlikely to cause conflicts. Any CSS or JS conflicts may be resolved with Page Optimization > Tuning tools."
-msgstr "Це попереднє налаштування підходить для більшості веб-сайтів і навряд чи спричинить конфлікти. Будь-які конфлікти CSS або JS можна вирішити за допомогою інструментів оптимізації сторінки > налаштування."
+msgstr "Це запропоноване налаштування підходить для більшості веб-сайтів і навряд чи спричинить конфлікти. Будь-які конфлікти CSS або JS можна вирішити за допомогою інструментів оптимізації сторінки > налаштування."
 
 #: tpl/presets/standard.tpl.php:50
 msgid "Remove Query Strings from Static Files"
@@ -1187,11 +1209,11 @@ msgstr "Розширений (Рекомендовано)"
 
 #: tpl/presets/standard.tpl.php:37
 msgid "A QUIC.cloud connection is required to use this preset. Includes optimizations known to improve site score in page speed measurement tools."
-msgstr "Для використання цього попереднього налаштування потрібне з'єднання з QUIC.cloud. Включає оптимізації, які, як відомо, покращують показники сайту в інструментах вимірювання швидкості сторінки."
+msgstr "Для використання цього запропонованого налаштування потрібне з'єднання з QUIC.cloud. Включає оптимізації, які, як відомо, покращують показники сайту в інструментах вимірювання швидкості сторінки."
 
 #: tpl/presets/standard.tpl.php:36
 msgid "This low-risk preset introduces basic optimizations for speed and user experience. Appropriate for enthusiastic beginners."
-msgstr "Ці попередні налаштування із низьким рівнем ризику вводять базові оптимізації для швидкості та взаємодії з користувачем. Підходить для початківців-ентузіастів."
+msgstr "Ці запропоновані налаштування із низьким рівнем ризику вводять базові оптимізації для швидкості та взаємодії з користувачем. Підходить для початківців-ентузіастів."
 
 #: tpl/presets/standard.tpl.php:33
 msgid "Mobile Cache"
@@ -1203,7 +1225,7 @@ msgstr "Все в Основні, Plus"
 
 #: tpl/presets/standard.tpl.php:25
 msgid "A QUIC.cloud connection is not required to use this preset. Only basic caching features are enabled."
-msgstr "Підключення до QUIC.cloud не потрібне для використання цього попереднього налаштування. Увімкнені лише базові функції кешування."
+msgstr "Підключення до QUIC.cloud не потрібне для використання цього запропонованого налаштування. Увімкнені лише базові функції кешування."
 
 #: tpl/presets/standard.tpl.php:24
 msgid "This no-risk preset is appropriate for all websites. Good for new users, simple websites, or cache-oriented development."
@@ -1223,23 +1245,23 @@ msgstr "Основи"
 
 #: tpl/presets/entry.tpl.php:23
 msgid "LiteSpeed Cache Configuration Presets"
-msgstr "Попередні налаштування LiteSpeed Cache"
+msgstr "Запропоновані налаштування LiteSpeed Cache"
 
 #: tpl/presets/entry.tpl.php:16
 msgid "Standard Presets"
-msgstr "Стандартні попередні налаштування"
+msgstr "Стандартні налаштування"
 
 #: tpl/page_optm/settings_tuning_css.tpl.php:52
 msgid "Listed CSS files will be excluded from UCSS and saved to inline."
 msgstr "Перелічені файли CSS буде виключено з UCSS і збережено у вбудованому файлі."
 
-#: src/lang.cls.php:161
+#: src/lang.cls.php:160
 msgid "UCSS Selector Allowlist"
 msgstr "Білий список UCSS Selector"
 
 #: src/admin-display.cls.php:253
 msgid "Presets"
-msgstr "Попередні налаштування"
+msgstr "Запропоновані налаштування"
 
 #: tpl/dash/dashboard.tpl.php:311
 msgid "Partner Benefits Provided by"
@@ -1335,15 +1357,15 @@ msgstr "Вимкнути Lazyload для зображень"
 msgid "Disable Cache"
 msgstr "Вимкнути кеш"
 
-#: src/lang.cls.php:282
+#: src/lang.cls.php:281
 msgid "Debug String Excludes"
 msgstr "Рядок налагодження виключає"
 
-#: src/lang.cls.php:221
+#: src/lang.cls.php:220
 msgid "Viewport Images Cron"
 msgstr "Viewport Images Cron"
 
-#: src/lang.cls.php:220 src/metabox.cls.php:42 src/metabox.cls.php:43
+#: src/lang.cls.php:219 src/metabox.cls.php:42 src/metabox.cls.php:43
 #: tpl/page_optm/settings_vpi.tpl.php:23
 msgid "Viewport Images"
 msgstr "Viewport Images"
@@ -1445,19 +1467,19 @@ msgstr "Будь ласка, прочитайте всі попередженн�
 msgid "This will delete all generated unique CSS files"
 msgstr "Це видалить всі згенеровані файли унікального CSS"
 
-#: tpl/toolbox/beta_test.tpl.php:85
+#: tpl/toolbox/beta_test.tpl.php:88
 msgid "In order to avoid an upgrade error, you must be using %1$s or later before you can upgrade to %2$s versions."
 msgstr "Щоб уникнути помилки оновлення, ви повинні використовувати %1$s або новішу, перш ніж ви зможете оновити до %2$s версії."
 
-#: tpl/toolbox/beta_test.tpl.php:78
+#: tpl/toolbox/beta_test.tpl.php:81
 msgid "Use latest GitHub Dev/Master commit"
 msgstr "Використовувати останній GitHub Dev/Master комміт"
 
-#: tpl/toolbox/beta_test.tpl.php:78
+#: tpl/toolbox/beta_test.tpl.php:81
 msgid "Press the %s button to use the most recent GitHub commit. Master is for release candidate & Dev is for experimental testing."
 msgstr "Натисніть кнопку %s, щоб використати останню версію з GitHub. Master призначений для релізу, а Dev — для експериментального тестування."
 
-#: tpl/toolbox/beta_test.tpl.php:73
+#: tpl/toolbox/beta_test.tpl.php:76
 msgid "Downgrade not recommended. May cause fatal error due to refactored code."
 msgstr "Знижувати версію не рекомендується. Це може призвести до фатальної помилки через рефакторинг коду."
 
@@ -1663,31 +1685,31 @@ msgstr "За замовчуванням сторінки «Мій обліков
 msgid "Cleaned all Unique CSS files."
 msgstr "Очищені всі унікальні файли CSS."
 
-#: src/lang.cls.php:219
+#: src/lang.cls.php:218
 msgid "Add Missing Sizes"
 msgstr "Додайте відсутні розміри"
 
-#: src/lang.cls.php:195
+#: src/lang.cls.php:194
 msgid "Optimize for Guests Only"
 msgstr "Оптимізація лише для гостей"
 
-#: src/lang.cls.php:191
+#: src/lang.cls.php:190
 msgid "Guest Mode JS Excludes"
 msgstr "Виключає JS у гостьовому режимі"
 
-#: src/lang.cls.php:171
+#: src/lang.cls.php:170
 msgid "CCSS Per URL"
 msgstr "CCSS на URL-адресу"
 
-#: src/lang.cls.php:168
+#: src/lang.cls.php:167
 msgid "HTML Lazy Load Selectors"
 msgstr "Селектори Lazy Load HTML"
 
-#: src/lang.cls.php:163
+#: src/lang.cls.php:162
 msgid "UCSS URI Excludes"
 msgstr "Виключає UCSS URI-адреси"
 
-#: src/lang.cls.php:160
+#: src/lang.cls.php:159
 msgid "UCSS Inline"
 msgstr "Вбудований UCSS"
 
@@ -1725,15 +1747,15 @@ msgstr "%1$s %2$s файлів залишилося в черзі"
 msgid "Crawler disabled list is cleared! All crawlers are set to active! "
 msgstr "Список вимкнених сканерів очищено! Усі сканери діючи! "
 
-#: src/cloud.cls.php:1708
+#: src/cloud-request.trait.php:432
 msgid "Redetected node"
 msgstr "Вузол виявлено повторно"
 
-#: src/cloud.cls.php:1182
+#: src/cloud-node.trait.php:128
 msgid "No available Cloud Node after checked server load."
 msgstr "Немає доступного Cloud Node після перевірки завантаження сервера."
 
-#: src/lang.cls.php:176
+#: src/lang.cls.php:175
 msgid "Localization Files"
 msgstr "Файли локалізації"
 
@@ -1745,11 +1767,11 @@ msgstr "Очищено!"
 msgid "Resources listed here will be copied and replaced with local URLs."
 msgstr "Ресурси, перелічені тут, будуть скопійовані та замінені локальними URL-адресами."
 
-#: tpl/toolbox/beta_test.tpl.php:61
+#: tpl/toolbox/beta_test.tpl.php:64
 msgid "Use latest GitHub Master commit"
 msgstr "Використовуйте останню версію GitHub Master"
 
-#: tpl/toolbox/beta_test.tpl.php:57
+#: tpl/toolbox/beta_test.tpl.php:60
 msgid "Use latest GitHub Dev commit"
 msgstr "Використовуйте останню версію GitHub Dev"
 
@@ -1757,7 +1779,7 @@ msgstr "Використовуйте останню версію GitHub Dev"
 msgid "No valid sitemap parsed for crawler."
 msgstr "Немає дійсного sitemap для сканера."
 
-#: src/lang.cls.php:158
+#: src/lang.cls.php:157
 msgid "CSS Combine External and Inline"
 msgstr "Об'єднання зовнішнього та вбудованого CSS"
 
@@ -1791,7 +1813,7 @@ msgstr "Об’єднання всіх локальних файлів JS в о�
 msgid "Listed JS files or inline JS code will not be deferred or delayed."
 msgstr "Перераховані файли JS або вбудований код JS не будуть відкладені чи затримані."
 
-#: src/lang.cls.php:166
+#: src/lang.cls.php:165
 msgid "JS Combine External and Inline"
 msgstr "Об'єднати зовнішні та вбудовані JS"
 
@@ -1828,7 +1850,7 @@ msgstr "Перераховані файли CSS або вбудований ко
 msgid "This value is overwritten by the Network setting."
 msgstr "Це значення замінюється параметром мережі."
 
-#: src/lang.cls.php:209
+#: src/lang.cls.php:208
 msgid "LQIP Excludes"
 msgstr "Виключенні LQIP"
 
@@ -1848,7 +1870,7 @@ msgstr "Ця опція видалить усі %s теги із HTML."
 msgid "Are you sure you want to clear all cloud nodes?"
 msgstr "Ви впевнені, що хочете очистити всі хмарні вузли?"
 
-#: src/lang.cls.php:193 tpl/presets/standard.tpl.php:52
+#: src/lang.cls.php:192 tpl/presets/standard.tpl.php:52
 msgid "Remove Noscript Tags"
 msgstr "Видалення тегів Noscript"
 
@@ -1861,7 +1883,7 @@ msgstr "Сайт не зареєстрований на QUIC.cloud."
 msgid "Click here to set."
 msgstr "Натисніть тут, щоб встановити."
 
-#: src/lang.cls.php:175
+#: src/lang.cls.php:174
 msgid "Localize Resources"
 msgstr "Локалізувати ресурси"
 
@@ -1897,7 +1919,7 @@ msgstr "Налаштування локалізації"
 msgid "Use QUIC.cloud online service to generate unique CSS."
 msgstr "Використовуйте онлайн-сервіс QUIC.cloud для створення унікального CSS."
 
-#: src/lang.cls.php:159
+#: src/lang.cls.php:158
 msgid "Generate UCSS"
 msgstr "Згенерувати UCSS"
 
@@ -1930,7 +1952,7 @@ msgstr "Для URL-адрес з символами може виникнути 
 msgid "By design, this option may serve stale content. Do not enable this option, if that is not OK with you."
 msgstr "За задумом ця опція може показувати застарілий вміст. Не вмикайте цю опцію, якщо вам це не подобається."
 
-#: src/lang.cls.php:146
+#: src/lang.cls.php:145
 msgid "Serve Stale"
 msgstr "Показувати застарілий вміст"
 
@@ -1938,11 +1960,11 @@ msgstr "Показувати застарілий вміст"
 msgid "This value is overwritten by the primary site setting."
 msgstr "Це значення замінюється первинним налаштуванням сайту."
 
-#: src/img-optm.cls.php:1166
+#: src/img-optm-pull.trait.php:493
 msgid "One or more pulled images does not match with the notified image md5"
 msgstr "Одне або декілька отриманих зображень не збігаються із повідомленими зображенням md5"
 
-#: src/img-optm.cls.php:1087
+#: src/img-optm-pull.trait.php:408
 msgid "Some optimized image file(s) has expired and was cleared."
 msgstr "Термін дії деяких оптимізованих файлів зображень минув і їх було очищено."
 
@@ -1950,11 +1972,11 @@ msgstr "Термін дії деяких оптимізованих файлів
 msgid "You have too many requested images, please try again in a few minutes."
 msgstr "У вас забагато запитаних зображень, будь ласка, спробуйте ще раз за кілька хвилин."
 
-#: src/img-optm.cls.php:1102
+#: src/img-optm-pull.trait.php:425
 msgid "Pulled WebP image md5 does not match the notified WebP image md5."
 msgstr "Отримане зображення WebP md5 не відповідає повідомленому зображенню WebP md5."
 
-#: src/img-optm.cls.php:1131
+#: src/img-optm-pull.trait.php:456
 msgid "Pulled AVIF image md5 does not match the notified AVIF image md5."
 msgstr "Отриманий md5 зображення AVIF не збігається з md5 зображення AVIF, до якого було надіслано сповіщення."
 
@@ -1970,7 +1992,7 @@ msgstr "Поки що триває черга, яка ще не отримана
 msgid "Specify how long, in seconds, Gravatar files are cached."
 msgstr "Вкажіть, скільки часу в секундах кешуються файли Gravatar."
 
-#: src/img-optm.cls.php:618
+#: src/img-optm-send.trait.php:564
 msgid "Cleared %1$s invalid images."
 msgstr "Видалено %1$s невірні зображення."
 
@@ -1998,19 +2020,19 @@ msgstr "Вкажіть максимальний розмір файлу журн
 msgid "To prevent filling up the disk, this setting should be OFF when everything is working."
 msgstr "Щоб запобігти заповненню диска, це налаштування має бути ВИМКНЕНО, коли все працює."
 
-#: tpl/toolbox/beta_test.tpl.php:81
+#: tpl/toolbox/beta_test.tpl.php:84
 msgid "Press the %s button to stop beta testing and go back to the current release from the WordPress Plugin Directory."
 msgstr "Натисніть кнопку %s, щоб припинити бета-тестування та повернутися до поточної версії з каталогу плагінів WordPress."
 
-#: tpl/toolbox/beta_test.tpl.php:65 tpl/toolbox/beta_test.tpl.php:81
+#: tpl/toolbox/beta_test.tpl.php:68 tpl/toolbox/beta_test.tpl.php:84
 msgid "Use latest WordPress release version"
 msgstr "Використовуйте останню версію релізу WordPress"
 
-#: tpl/toolbox/beta_test.tpl.php:65
+#: tpl/toolbox/beta_test.tpl.php:68
 msgid "OR"
 msgstr "Або"
 
-#: tpl/toolbox/beta_test.tpl.php:48
+#: tpl/toolbox/beta_test.tpl.php:51
 msgid "Use this section to switch plugin versions. To beta test a GitHub commit, enter the commit URL in the field below."
 msgstr "Використовуйте цей розділ, для перемикання версії плагіна. Щоб протестувати бета версію GitHub, введіть URL-адресу версії в поле нижче."
 
@@ -2289,7 +2311,7 @@ msgstr "Якщо увімкнено, застаріла копія кешова�
 
 #: tpl/page_optm/settings_css.tpl.php:341
 msgid "Swap"
-msgstr "Обмін"
+msgstr "Заміна"
 
 #: tpl/page_optm/settings_css.tpl.php:340
 msgid "Set this to append %1$s to all %2$s rules before caching CSS to specify how fonts should be displayed while being downloaded."
@@ -2754,67 +2776,67 @@ msgstr "LQIP Кеш"
 msgid "Options saved."
 msgstr "Параметри збережені."
 
-#: src/img-optm.cls.php:1749
+#: src/img-optm-manage.trait.php:520
 msgid "Removed backups successfully."
 msgstr "Резервні копії успішно видалені."
 
-#: src/img-optm.cls.php:1657
+#: src/img-optm-manage.trait.php:419
 msgid "Calculated backups successfully."
 msgstr "Резервні копії розраховані успішно."
 
-#: src/img-optm.cls.php:1591
+#: src/img-optm-manage.trait.php:348
 msgid "Rescanned %d images successfully."
 msgstr "Повторне сканування %d зображень виконано успішно."
 
-#: src/img-optm.cls.php:1527 src/img-optm.cls.php:1591
+#: src/img-optm-manage.trait.php:283 src/img-optm-manage.trait.php:348
 msgid "Rescanned successfully."
 msgstr "Повторне сканування виконано успішно."
 
-#: src/img-optm.cls.php:1462
+#: src/img-optm-manage.trait.php:208
 msgid "Destroy all optimization data successfully."
 msgstr "Всі дані оптимізації успішно знищено."
 
-#: src/img-optm.cls.php:1361
+#: src/img-optm-manage.trait.php:101
 msgid "Cleaned up unfinished data successfully."
 msgstr "Незавершені дані успішно очищено."
 
-#: src/img-optm.cls.php:976
+#: src/img-optm-pull.trait.php:295
 msgid "Pull Cron is running"
 msgstr "Cron отримання запущено"
 
-#: src/img-optm.cls.php:700
+#: src/img-optm-send.trait.php:651
 msgid "No valid image found by Cloud server in the current request."
 msgstr "У поточному запиті хмарного сервера не знайдено жодного дійсного зображення."
 
-#: src/img-optm.cls.php:675
+#: src/img-optm-send.trait.php:626
 msgid "No valid image found in the current request."
 msgstr "У поточному запиті не знайдено жодного дійсного зображення."
 
-#: src/img-optm.cls.php:350
+#: src/img-optm-send.trait.php:279
 msgid "Pushed %1$s to Cloud server, accepted %2$s."
 msgstr "Передано %1$s на хмарний сервер, прийнято %2$s."
 
-#: src/lang.cls.php:285
+#: src/lang.cls.php:284
 msgid "Revisions Max Age"
 msgstr "Максимальний вік редакцій"
 
-#: src/lang.cls.php:284
+#: src/lang.cls.php:283
 msgid "Revisions Max Number"
 msgstr "Максимальний номер редакцій"
 
-#: src/lang.cls.php:281
+#: src/lang.cls.php:280
 msgid "Debug URI Excludes"
 msgstr "Виключає URI-адресу налагодження"
 
-#: src/lang.cls.php:280
+#: src/lang.cls.php:279
 msgid "Debug URI Includes"
 msgstr "Включає URI-адресу налагодження"
 
-#: src/lang.cls.php:260
+#: src/lang.cls.php:259
 msgid "HTML Attribute To Replace"
 msgstr "HTML-атрибут для заміни"
 
-#: src/lang.cls.php:254
+#: src/lang.cls.php:253
 msgid "Use CDN Mapping"
 msgstr "Використовуйте CDN Mapping"
 
@@ -2822,27 +2844,27 @@ msgstr "Використовуйте CDN Mapping"
 msgid "QUIC.cloud CDN:"
 msgstr "QUIC.cloud CDN:"
 
-#: src/lang.cls.php:252
+#: src/lang.cls.php:251
 msgid "Editor Heartbeat TTL"
 msgstr "Редактор Heartbeat TTL"
 
-#: src/lang.cls.php:251
+#: src/lang.cls.php:250
 msgid "Editor Heartbeat"
 msgstr "Редактор Heartbeat"
 
-#: src/lang.cls.php:250
+#: src/lang.cls.php:249
 msgid "Backend Heartbeat TTL"
 msgstr "Heartbeat TTL сервера"
 
-#: src/lang.cls.php:249
+#: src/lang.cls.php:248
 msgid "Backend Heartbeat Control"
 msgstr "Серверний контроль Heartbeat"
 
-#: src/lang.cls.php:248
+#: src/lang.cls.php:247
 msgid "Frontend Heartbeat TTL"
 msgstr "Зовнішній інтерфейс Heartbeat TTL"
 
-#: src/lang.cls.php:247
+#: src/lang.cls.php:246
 msgid "Frontend Heartbeat Control"
 msgstr "Зовнішній інтерфейс керування Heartbeat"
 
@@ -2854,84 +2876,84 @@ msgstr "Серверний шлях .htaccess"
 msgid "Frontend .htaccess Path"
 msgstr "Зовнішній інтерфейс шляху .htaccess"
 
-#: src/lang.cls.php:237
+#: src/lang.cls.php:236
 msgid "ESI Nonces"
 msgstr "Ідентифікатор ESI"
 
-#: src/lang.cls.php:233
+#: src/lang.cls.php:232
 msgid "WordPress Image Quality Control"
 msgstr "Контроль якості зображень WordPress"
 
-#: src/lang.cls.php:224
+#: src/lang.cls.php:223
 msgid "Auto Request Cron"
 msgstr "Автоматичний запит Cron"
 
-#: src/lang.cls.php:217
+#: src/lang.cls.php:216
 msgid "Generate LQIP In Background"
 msgstr "Генеруйте LQIP у фоновому режимі"
 
-#: src/lang.cls.php:216
+#: src/lang.cls.php:215
 msgid "LQIP Minimum Dimensions"
 msgstr "Мінімальні розміри LQIP"
 
-#: src/lang.cls.php:215
+#: src/lang.cls.php:214
 msgid "LQIP Quality"
 msgstr "Якість LQIP"
 
-#: src/lang.cls.php:214
+#: src/lang.cls.php:213
 msgid "LQIP Cloud Generator"
 msgstr "Генератор LQIP у хмарі"
 
-#: src/lang.cls.php:213
+#: src/lang.cls.php:212
 msgid "Responsive Placeholder SVG"
 msgstr "Адаптивний SVG-заповнювач"
 
-#: src/lang.cls.php:212
+#: src/lang.cls.php:211
 msgid "Responsive Placeholder Color"
 msgstr "Колір адаптивного заповнювача"
 
-#: src/lang.cls.php:210
+#: src/lang.cls.php:209
 msgid "Basic Image Placeholder"
 msgstr "Заповнювач основного зображення"
 
-#: src/lang.cls.php:208
+#: src/lang.cls.php:207
 msgid "Lazy Load URI Excludes"
 msgstr "Виключає URI-адреси Lazy Load"
 
-#: src/lang.cls.php:207
+#: src/lang.cls.php:206
 msgid "Lazy Load Iframe Parent Class Name Excludes"
 msgstr "Виключає назву батьківського класу iframe із Lazy Load"
 
-#: src/lang.cls.php:206
+#: src/lang.cls.php:205
 msgid "Lazy Load Iframe Class Name Excludes"
 msgstr "Виключає Ім’я класу iframe із Lazy Load"
 
-#: src/lang.cls.php:205
+#: src/lang.cls.php:204
 msgid "Lazy Load Image Parent Class Name Excludes"
 msgstr "Виключає назву батьківського класу зображення із Lazy Load"
 
-#: src/lang.cls.php:200
+#: src/lang.cls.php:199
 msgid "Gravatar Cache TTL"
 msgstr "Gravatar Кеш TTL"
 
-#: src/lang.cls.php:199
+#: src/lang.cls.php:198
 msgid "Gravatar Cache Cron"
 msgstr "Gravatar Кеш Cron"
 
-#: src/gui.cls.php:812 src/gui.cls.php:1032 src/lang.cls.php:198
+#: src/gui.cls.php:812 src/gui.cls.php:1032 src/lang.cls.php:197
 #: tpl/presets/standard.tpl.php:49 tpl/toolbox/purge.tpl.php:118
 msgid "Gravatar Cache"
 msgstr "Gravatar кеш"
 
-#: src/lang.cls.php:178
+#: src/lang.cls.php:177
 msgid "DNS Prefetch Control"
 msgstr "Керування попередньої вибірки DNS"
 
-#: src/lang.cls.php:173 tpl/presets/standard.tpl.php:46
+#: src/lang.cls.php:172 tpl/presets/standard.tpl.php:46
 msgid "Font Display Optimization"
 msgstr "Оптимізація відображення шрифтів"
 
-#: src/lang.cls.php:150
+#: src/lang.cls.php:149
 msgid "Force Public Cache URIs"
 msgstr "Примусове використання URI-адрес загальнодоступного кешу"
 
@@ -2951,7 +2973,8 @@ msgstr "За замовчуванням REST TTL"
 msgid "Enable Cache"
 msgstr "Увімкнути кеш"
 
-#: src/cloud.cls.php:320 src/cloud.cls.php:377 src/lang.cls.php:106
+#: src/cloud-auth.trait.php:130 src/cloud-auth.trait.php:187
+#: src/lang.cls.php:106
 msgid "Server IP"
 msgstr "IP сервера"
 
@@ -2959,32 +2982,33 @@ msgstr "IP сервера"
 msgid "Images not requested"
 msgstr "Зображення не запитані"
 
-#: src/cloud.cls.php:2283
+#: src/cloud.cls.php:306
 msgid "Sync credit allowance with Cloud Server successfully."
 msgstr "Кредитна сума синхронизована з Cloud Server успішно."
 
-#: src/cloud.cls.php:1859
+#: src/cloud-request.trait.php:583
 msgid "Failed to communicate with QUIC.cloud server"
 msgstr "Не вдалося встановити зв’язок із сервером QUIC.cloud"
 
-#: src/cloud.cls.php:1783
+#: src/cloud-request.trait.php:507
 msgid "Good news from QUIC.cloud server"
 msgstr "Гарні новини від сервера QUIC.cloud"
 
-#: src/cloud.cls.php:1767 src/cloud.cls.php:1775
+#: src/cloud-request.trait.php:491 src/cloud-request.trait.php:499
 msgid "Message from QUIC.cloud server"
 msgstr "Повідомлення від сервера QUIC.cloud"
 
-#: src/cloud.cls.php:1411
+#: src/cloud-request.trait.php:159
 msgid "Please try after %1$s for service %2$s."
 msgstr "Будь ласка, спробуйте після %1$s для служби %2$s."
 
-#: src/cloud.cls.php:1250
+#: src/cloud-node.trait.php:196
 msgid "No available Cloud Node."
 msgstr "Немає доступного хмарного вузла."
 
-#: src/cloud.cls.php:1131 src/cloud.cls.php:1144 src/cloud.cls.php:1182
-#: src/cloud.cls.php:1250 src/cloud.cls.php:1408
+#: src/cloud-node.trait.php:77 src/cloud-node.trait.php:90
+#: src/cloud-node.trait.php:128 src/cloud-node.trait.php:196
+#: src/cloud-request.trait.php:156
 msgid "Cloud Error"
 msgstr "Помилка хмари"
 
@@ -2993,84 +3017,84 @@ msgstr "Помилка хмари"
 msgid "The database has been upgrading in the background since %s. This message will disappear once upgrade is complete."
 msgstr "База даних оновлюється у фоновому режимі з %s. Це повідомлення зникне після завершення оновлення."
 
-#: src/media.cls.php:541
+#: src/media.cls.php:656
 msgid "Restore from backup"
 msgstr "Відновити з резервної копії"
 
-#: src/media.cls.php:526
+#: src/media.cls.php:641
 msgid "No backup of unoptimized WebP file exists."
 msgstr "Резервної копії неоптимізованого файлу WebP немає."
 
-#: src/media.cls.php:502
+#: src/media.cls.php:616
 msgid "WebP file reduced by %1$s (%2$s)"
 msgstr "Файл WebP зменшено на %1$s (%2$s)"
 
-#: src/media.cls.php:493
+#: src/media.cls.php:607
 msgid "Currently using original (unoptimized) version of WebP file."
 msgstr "На даний момент використовується оригінальна (неоптимізована) версія файлу WebP."
 
-#: src/media.cls.php:486
+#: src/media.cls.php:600
 msgid "Currently using optimized version of WebP file."
 msgstr "На даний момент використовується оптимізована версія файлу WebP."
 
-#: src/media.cls.php:464
+#: src/media.cls.php:578
 msgid "Orig"
 msgstr "Оригінал"
 
-#: src/media.cls.php:461
+#: src/media.cls.php:575
 msgid "(no savings)"
 msgstr "(без економії)"
 
-#: src/media.cls.php:460
+#: src/media.cls.php:574
 msgid "Orig %s"
 msgstr "Оригінал %s"
 
-#: src/media.cls.php:458
+#: src/media.cls.php:572
 msgid "Congratulation! Your file was already optimized"
 msgstr "Вітаємо! Ваш файл вже оптимізовано"
 
-#: src/media.cls.php:453
+#: src/media.cls.php:567
 msgid "No backup of original file exists."
 msgstr "Відсутня резервна копія оригінального файлу."
 
-#: src/media.cls.php:453 src/media.cls.php:525
+#: src/media.cls.php:567 src/media.cls.php:640
 msgid "Using optimized version of file. "
 msgstr "Використання оптимізованої версії файлу. "
 
-#: src/media.cls.php:438
+#: src/media.cls.php:552
 msgid "Orig saved %s"
 msgstr "Оригінал збережено %s"
 
-#: src/media.cls.php:429
+#: src/media.cls.php:542
 msgid "Original file reduced by %1$s (%2$s)"
 msgstr "Оригінальний файл зменшено на %1$s (%2$s)"
 
-#: src/media.cls.php:421 src/media.cls.php:494
+#: src/media.cls.php:534 src/media.cls.php:608
 msgid "Click to switch to optimized version."
 msgstr "Натиснути, щоб перейти до оптимізованої версії."
 
-#: src/media.cls.php:421
+#: src/media.cls.php:534
 msgid "Currently using original (unoptimized) version of file."
 msgstr "На даний момент використовується оригінальна (неоптимізована) версія файлу."
 
-#: src/media.cls.php:420 src/media.cls.php:490
+#: src/media.cls.php:533 src/media.cls.php:604
 msgid "(non-optm)"
 msgstr "(без оптимізації)"
 
-#: src/media.cls.php:417 src/media.cls.php:487
+#: src/media.cls.php:530 src/media.cls.php:601
 msgid "Click to switch to original (unoptimized) version."
 msgstr "Натиснути, щоб перейти до оригінальної (неоптимізованої) версії."
 
-#: src/media.cls.php:417
+#: src/media.cls.php:530
 msgid "Currently using optimized version of file."
 msgstr "На даний момент використовується оптимізована версія файлу."
 
-#: src/media.cls.php:416 src/media.cls.php:454 src/media.cls.php:483
-#: src/media.cls.php:527
+#: src/media.cls.php:529 src/media.cls.php:568 src/media.cls.php:597
+#: src/media.cls.php:642
 msgid "(optm)"
 msgstr "(оптимізовано)"
 
-#: src/placeholder.cls.php:233
+#: src/placeholder.cls.php:234
 msgid "LQIP image preview for size %s"
 msgstr "Попередній перегляд зображення LQIP для розміру %s"
 
@@ -3086,7 +3110,7 @@ msgstr "Раніше знаходився у списку блокування"
 msgid "Manually added to blocklist"
 msgstr "Додано вручну до списку блокування"
 
-#: src/htaccess.cls.php:325
+#: src/htaccess.cls.php:425
 msgid "Mobile Agent Rules"
 msgstr "Правила Mobile Agent"
 
@@ -3288,11 +3312,11 @@ msgstr "Час завантаження сторінки"
 msgid "To use the caching functions you must have a LiteSpeed web server or be using QUIC.cloud CDN."
 msgstr "Щоб використовувати функції кешування, ви повинні мати веб-сервер LiteSpeed або використовувати QUIC.cloud CDN."
 
-#: src/lang.cls.php:230
+#: src/lang.cls.php:229
 msgid "Preserve EXIF/XMP data"
 msgstr "Зберігайте дані EXIF/XMP"
 
-#: tpl/toolbox/beta_test.tpl.php:36
+#: tpl/toolbox/beta_test.tpl.php:39
 msgid "Try GitHub Version"
 msgstr "Спробуйте GitHub версію"
 
@@ -3308,7 +3332,7 @@ msgstr "Можна використовувати як повні, так і ч�
 msgid "Images containing these class names will not be lazy loaded."
 msgstr "Зображення, що містять ці назви класів, не будуть lazy loaded."
 
-#: src/lang.cls.php:204
+#: src/lang.cls.php:203
 msgid "Lazy Load Image Class Name Excludes"
 msgstr "Виключає Ім’я класу Зображення із Lazy Load"
 
@@ -3329,7 +3353,7 @@ msgid "Turn On Auto Upgrade"
 msgstr "Увімкнути автоматичне оновлення"
 
 #: tpl/banner/new_version.php:77 tpl/banner/new_version_dev.tpl.php:41
-#: tpl/toolbox/beta_test.tpl.php:88
+#: tpl/toolbox/beta_test.tpl.php:91
 msgid "Upgrade"
 msgstr "Оновити"
 
@@ -3353,11 +3377,11 @@ msgstr "Звичайно, я хотів би переглянути!"
 msgid "Thank You for Using the LiteSpeed Cache Plugin!"
 msgstr "Дякуємо за використання плагіна LiteSpeed Cache!"
 
-#: src/activation.cls.php:570
+#: src/activation.cls.php:569
 msgid "Upgraded successfully."
 msgstr "Оновлено успішно."
 
-#: src/activation.cls.php:561 src/activation.cls.php:566
+#: src/activation.cls.php:560 src/activation.cls.php:565
 msgid "Failed to upgrade."
 msgstr "Не вдалося оновити."
 
@@ -3401,7 +3425,7 @@ msgstr "Значення файлів cookie"
 msgid "Cookie Name"
 msgstr "Назва cookie"
 
-#: src/lang.cls.php:271
+#: src/lang.cls.php:270
 msgid "Cookie Simulation"
 msgstr "Симуляція файлів cookie"
 
@@ -3437,7 +3461,7 @@ msgstr "Скинути всі налаштування"
 msgid "Separate critical CSS files will be generated for paths containing these strings."
 msgstr "Для шляхів, що містять ці рядки, будуть створені окремі файли critical CSS."
 
-#: src/lang.cls.php:188
+#: src/lang.cls.php:187
 msgid "Separate CCSS Cache URIs"
 msgstr "Окремі URI-адреси кешу CCSS"
 
@@ -3449,7 +3473,7 @@ msgstr "Наприклад, якщо кожна сторінка сайту ма
 msgid "List post types where each item of that type should have its own CCSS generated."
 msgstr "Перелік типів записів, у яких для кожного елемента цього типу має бути створений власний CCSS."
 
-#: src/lang.cls.php:187
+#: src/lang.cls.php:186
 msgid "Separate CCSS Cache Post Types"
 msgstr "Розділити кеш CCSS за типом записів"
 
@@ -3473,7 +3497,7 @@ msgstr "Це створить заповнювач із такими ж розм
 msgid "Responsive image placeholders can help to reduce layout reshuffle when images are loaded."
 msgstr "Адаптивні заповнювачі зображень можуть допомогти зменшити перемішування макету під час завантаження зображень."
 
-#: src/lang.cls.php:211
+#: src/lang.cls.php:210
 msgid "Responsive Placeholder"
 msgstr "Адаптивний заповнювач"
 
@@ -3489,7 +3513,7 @@ msgstr "Будь ласка, увімкніть LiteSpeed Cache в налашт�
 msgid "Please enable the LSCache Module at the server level, or ask your hosting provider."
 msgstr "Будь ласка, увімкніть модуль LSCache на рівні сервера або зверніться до свого хостинг-провайдера."
 
-#: src/cloud.cls.php:1633 src/cloud.cls.php:1656
+#: src/cloud-request.trait.php:357 src/cloud-request.trait.php:380
 msgid "Failed to request via WordPress"
 msgstr "Не вдалося надіслати запит через WordPress"
 
@@ -3498,7 +3522,7 @@ msgstr "Не вдалося надіслати запит через WordPress"
 msgid "High-performance page caching and site optimization from LiteSpeed"
 msgstr "Високопродуктивне кешування сторінок та оптимізація сайту від LiteSpeed"
 
-#: src/img-optm.cls.php:2103
+#: src/img-optm-manage.trait.php:913
 msgid "Reset the optimized data successfully."
 msgstr "Скидання оптимізованих даних виконано успішно."
 
@@ -3526,11 +3550,11 @@ msgstr "Встановити %s"
 msgid "LSCache caching functions on this page are currently unavailable!"
 msgstr "Функції кешування LSCache на цій сторінці в даний момент недоступні!"
 
-#: src/cloud.cls.php:1792
+#: src/cloud-request.trait.php:516
 msgid "%1$s plugin version %2$s required for this action."
 msgstr "Для цієї дії необхідний плагін %1$s версії %2$s."
 
-#: src/cloud.cls.php:1716
+#: src/cloud-request.trait.php:440
 msgid "We are working hard to improve your online service experience. The service will be unavailable while we work. We apologize for any inconvenience."
 msgstr "Ми наполегливо працюємо, щоб покращити ваш онлайн-сервіс. Поки ми працюємо, послуга буде недоступна. Просимо вибачення за незручності."
 
@@ -3538,7 +3562,7 @@ msgstr "Ми наполегливо працюємо, щоб покращити 
 msgid "Automatically remove the original image backups after fetching optimized images."
 msgstr "Автоматично видаляти оригінальні резервні копії зображень після отримання оптимізованих зображень."
 
-#: src/lang.cls.php:226
+#: src/lang.cls.php:225
 msgid "Remove Original Backups"
 msgstr "Видалити оригінальні резервні копій"
 
@@ -3550,7 +3574,7 @@ msgstr "Автоматичний запит на оптимізацію за д�
 msgid "A backup of each image is saved before it is optimized."
 msgstr "Резервна копія кожного зображення зберігається перед його оптимізацією."
 
-#: src/img-optm.cls.php:1896
+#: src/img-optm-manage.trait.php:682
 msgid "Switched images successfully."
 msgstr "Зображення переключено успішно."
 
@@ -3562,7 +3586,7 @@ msgstr "Це може покращити якість, але може приз�
 msgid "Optimize images using lossless compression."
 msgstr "Оптимізуйте зображення за допомогою стиснення без втрат."
 
-#: src/lang.cls.php:228
+#: src/lang.cls.php:227
 msgid "Optimize Losslessly"
 msgstr "Оптимізуйте без втрат"
 
@@ -3574,7 +3598,7 @@ msgstr "Запит версії оригінальних зображень WebP
 msgid "Optimize images and save backups of the originals in the same folder."
 msgstr "Оптимізуйте зображення та зберігайте резервні копії оригіналів у тій самій папці."
 
-#: src/lang.cls.php:225
+#: src/lang.cls.php:224
 msgid "Optimize Original Images"
 msgstr "Оптимізація оригінальних зображень"
 
@@ -3590,7 +3614,7 @@ msgstr "Очищені всі Critical CSS файли."
 msgid "This will inline the asynchronous CSS library to avoid render blocking."
 msgstr "Це вбудує асинхронну бібліотеку CSS, щоб уникнути блокування візуалізації."
 
-#: src/lang.cls.php:172
+#: src/lang.cls.php:171
 msgid "Inline CSS Async Lib"
 msgstr "Вбудована асинхронна бібліотека CSS"
 
@@ -3714,7 +3738,7 @@ msgstr "Будуть замінені лише перераховані тут �
 msgid "Specify which element attributes will be replaced with WebP/AVIF."
 msgstr "Вкажіть, які атрибути елемента будуть замінені на WebP/AVIF."
 
-#: src/lang.cls.php:231
+#: src/lang.cls.php:230
 msgid "WebP/AVIF Attribute To Replace"
 msgstr "Атрибут WebP/AVIF для заміни"
 
@@ -3722,7 +3746,7 @@ msgstr "Атрибут WebP/AVIF для заміни"
 msgid "Only files within these directories will be pointed to the CDN."
 msgstr "Лише файли в цих директоріях будуть спрямовані до CDN."
 
-#: src/lang.cls.php:262
+#: src/lang.cls.php:261
 msgid "Included Directories"
 msgstr "Включені директорії"
 
@@ -3730,7 +3754,7 @@ msgstr "Включені директорії"
 msgid "A Purge All will be executed when WordPress runs these hooks."
 msgstr "Коли WordPress запустить ці хуки, буде виконано - Очистити Все."
 
-#: src/lang.cls.php:239
+#: src/lang.cls.php:238
 msgid "Purge All Hooks"
 msgstr "Очистити Всі Хуки"
 
@@ -3750,7 +3774,7 @@ msgstr "Примусове кешування"
 msgid "Paths containing these strings will be cached regardless of no-cacheable settings."
 msgstr "Шляхи, що містять ці рядки, будуть кешуватися незалежно від налаштувань кешування."
 
-#: src/lang.cls.php:149
+#: src/lang.cls.php:148
 msgid "Force Cache URIs"
 msgstr "Примусове кешування URI-адрес"
 
@@ -3763,7 +3787,7 @@ msgstr "Виключені налаштування"
 msgid "This will disable LSCache and all optimization features for debug purpose."
 msgstr "Це призведе до вимкнення LSCache та всіх функцій оптимізації для налагодження."
 
-#: src/lang.cls.php:274
+#: src/lang.cls.php:273
 msgid "Disable All Features"
 msgstr "Вимкнути всі функції"
 
@@ -3852,7 +3876,7 @@ msgstr "Гість"
 msgid "To crawl the site as a logged-in user, enter the user ids to be simulated."
 msgstr "Щоб сканувати сайт як користувач, який увійшов у систему, введіть ID користувачів, які будуть симулюватись."
 
-#: src/lang.cls.php:270
+#: src/lang.cls.php:269
 msgid "Role Simulation"
 msgstr "Симуляція ролі"
 
@@ -3894,15 +3918,6 @@ msgstr "Час повного виконання всіх сканерів"
 #: tpl/crawler/summary.tpl.php:77
 msgid "Current sitemap crawl started at"
 msgstr "Поточне сканування sitemap розпочато з"
-
-#. translators: %1$s: Object Cache Admin title, %2$s: OFF status
-#: tpl/cache/settings_inc.object.tpl.php:278
-msgid "Save transients in database when %1$s is %2$s."
-msgstr "Зберігати перехідні процеси в базі даних, коли %1$s дорівнює %2$s."
-
-#: src/lang.cls.php:143
-msgid "Store Transients"
-msgstr "Зберігати перехідні процеси"
 
 #. translators: %1$s: Cache Mobile label, %2$s: ON status, %3$s: List of Mobile
 #. User Agents label
@@ -3972,7 +3987,7 @@ msgstr "Це генеруватиме додаткові запити до се�
 msgid "When a visitor hovers over a page link, preload that page. This will speed up the visit to that link."
 msgstr "Коли відвідувач наводить курсор на посилання сторінки, сторінка попередньо завантажується. Це пришвидшить перехід за цим посиланням."
 
-#: src/lang.cls.php:241
+#: src/lang.cls.php:240
 msgid "Instant Click"
 msgstr "Миттєве натискання"
 
@@ -4139,11 +4154,11 @@ msgstr "Недоступно"
 msgid "Purge all the object caches"
 msgstr "Очистити всі кеші object"
 
-#: src/cdn/cloudflare.cls.php:275 src/cdn/cloudflare.cls.php:297
+#: src/cdn/cloudflare.cls.php:285 src/cdn/cloudflare.cls.php:307
 msgid "Failed to communicate with Cloudflare"
 msgstr "Не вдалося зв’язатися з Cloudflare"
 
-#: src/cdn/cloudflare.cls.php:288
+#: src/cdn/cloudflare.cls.php:298
 msgid "Communicated with Cloudflare successfully."
 msgstr "Cloudflare успішно під’єднано."
 
@@ -4175,7 +4190,7 @@ msgstr "Ви можете просто ввести частину домену.
 msgid "Domain"
 msgstr "Домен"
 
-#: src/lang.cls.php:264
+#: src/lang.cls.php:263
 msgid "Cloudflare API"
 msgstr "Cloudflare API"
 
@@ -4245,7 +4260,7 @@ msgstr "Наприклад"
 msgid "Prefetching DNS can reduce latency for visitors."
 msgstr "Попереднє завантаження DNS може зменшити затримку для відвідувачів."
 
-#: src/lang.cls.php:177
+#: src/lang.cls.php:176
 msgid "DNS Prefetch"
 msgstr "Попередня вибірка DNS"
 
@@ -4275,7 +4290,7 @@ msgstr "Видалити рядок запиту"
 msgid "Enable this option if you are using both HTTP and HTTPS in the same domain and are noticing cache irregularities."
 msgstr "Увімкніть цей параметр, якщо ви використовуєте HTTP і HTTPS в одному домені і помічаєте порушення кешу."
 
-#: src/lang.cls.php:240
+#: src/lang.cls.php:239
 msgid "Improve HTTP/HTTPS Compatibility"
 msgstr "Покращення сумісності HTTP/HTTPS"
 
@@ -4299,7 +4314,7 @@ msgstr "Це призведе до збільшення розміру опти�
 msgid "Preserve EXIF data (copyright, GPS, comments, keywords, etc) when optimizing."
 msgstr "Зберегти дані EXIF (авторські права, GPS, коментарі, ключові слова тощо) під час оптимізації."
 
-#: tpl/toolbox/log_viewer.tpl.php:46 tpl/toolbox/log_viewer.tpl.php:75
+#: tpl/toolbox/log_viewer.tpl.php:46 tpl/toolbox/log_viewer.tpl.php:78
 msgid "Clear Logs"
 msgstr "Очистити журнали"
 
@@ -4307,7 +4322,7 @@ msgstr "Очистити журнали"
 msgid " %s ago"
 msgstr " %s тому"
 
-#: src/media.cls.php:510
+#: src/media.cls.php:625
 msgid "WebP saved %s"
 msgstr "WebP збережено %s"
 
@@ -4355,11 +4370,11 @@ msgstr "Надішліть цей звіт до LiteSpeed. Вкажіть цей
 msgid "Send to LiteSpeed"
 msgstr "Надіслати до LiteSpeed"
 
-#: src/media.cls.php:361
+#: src/media.cls.php:474
 msgid "LiteSpeed Optimization"
 msgstr "LiteSpeed оптимізація"
 
-#: src/lang.cls.php:184
+#: src/lang.cls.php:183
 msgid "Load Google Fonts Asynchronously"
 msgstr "Асинхронне завантаження шрифтів Google"
 
@@ -4392,19 +4407,19 @@ msgstr "Зображення оптимізовано та отримано"
 msgid "Images requested"
 msgstr "Запитувані зображення"
 
-#: src/img-optm.cls.php:1993 src/img-optm.cls.php:2053
+#: src/img-optm-manage.trait.php:793 src/img-optm-manage.trait.php:854
 msgid "Switched to optimized file successfully."
 msgstr "Перемикання на оптимізований файл успішно."
 
-#: src/img-optm.cls.php:2047
+#: src/img-optm-manage.trait.php:848
 msgid "Restored original file successfully."
 msgstr "Оригінальний файл успішно відновлено."
 
-#: src/img-optm.cls.php:2017
+#: src/img-optm-manage.trait.php:820
 msgid "Enabled WebP file successfully."
 msgstr "Файл WebP успішно ввімкнено."
 
-#: src/img-optm.cls.php:2012
+#: src/img-optm-manage.trait.php:815
 msgid "Disabled WebP file successfully."
 msgstr "Файл WebP успішно вимкнено."
 
@@ -4424,7 +4439,7 @@ msgstr "Настроювання"
 msgid "Selected roles will be excluded from all optimizations."
 msgstr "Вибрані ролі будуть виключені з усіх оптимізацій."
 
-#: src/lang.cls.php:196
+#: src/lang.cls.php:195
 msgid "Role Excludes"
 msgstr "Виключені ролі"
 
@@ -4512,7 +4527,7 @@ msgstr "Фільтр %s підтримується."
 msgid "Listed images will not be lazy loaded."
 msgstr "Перераховані зображення не будуть lazy loaded."
 
-#: src/lang.cls.php:203
+#: src/lang.cls.php:202
 msgid "Lazy Load Image Excludes"
 msgstr "Виключені зображення з Lazy Load"
 
@@ -4524,7 +4539,7 @@ msgstr "Без оптимізації"
 msgid "Prevent any optimization of listed pages."
 msgstr "Запобігати будь-якій оптимізації сторінок із списку."
 
-#: src/lang.cls.php:194
+#: src/lang.cls.php:193
 msgid "URI Excludes"
 msgstr "Виключені URl-адреси"
 
@@ -4540,7 +4555,7 @@ msgstr "Можна використовувати як повні URL-адрес
 msgid "Load iframes only when they enter the viewport."
 msgstr "Завантажуйте iframes лише тоді, коли вони входять в область перегляду."
 
-#: src/lang.cls.php:218
+#: src/lang.cls.php:217
 msgid "Lazy Load Iframes"
 msgstr "Lazy Load Iframes"
 
@@ -4553,7 +4568,7 @@ msgstr "Це може покращити час завантаження сто�
 msgid "Load images only when they enter the viewport."
 msgstr "Завантажуйте зображення лише тоді, коли вони входять в область перегляду."
 
-#: src/lang.cls.php:202
+#: src/lang.cls.php:201
 msgid "Lazy Load Images"
 msgstr "Відкладене завантаження зображень"
 
@@ -4592,7 +4607,7 @@ msgstr "Я вже залишив відгук"
 msgid "Welcome to LiteSpeed"
 msgstr "Ласкаво просимо до LiteSpeed"
 
-#: src/lang.cls.php:192 tpl/presets/standard.tpl.php:51
+#: src/lang.cls.php:191 tpl/presets/standard.tpl.php:51
 msgid "Remove WordPress Emoji"
 msgstr "Видалити WordPress емоджі"
 
@@ -4616,7 +4631,7 @@ msgstr "Позначити цю сторінку як "
 msgid "Purge this page"
 msgstr "Очистити цю сторінку"
 
-#: src/lang.cls.php:174
+#: src/lang.cls.php:173
 msgid "Load JS Deferred"
 msgstr "Завантажувати JS відкладено"
 
@@ -4624,11 +4639,11 @@ msgstr "Завантажувати JS відкладено"
 msgid "Specify critical CSS rules for above-the-fold content when enabling %s."
 msgstr "Визначте правила critical CSS для вмісту у верхній частині сторінки, коли активуєте %s."
 
-#: src/lang.cls.php:186
+#: src/lang.cls.php:185
 msgid "Critical CSS Rules"
 msgstr "Правила Critical CSS"
 
-#: src/lang.cls.php:170 tpl/page_optm/settings_tuning_css.tpl.php:167
+#: src/lang.cls.php:169 tpl/page_optm/settings_tuning_css.tpl.php:167
 msgid "Load CSS Asynchronously"
 msgstr "Завантажувати CSS асинхронно"
 
@@ -4636,7 +4651,7 @@ msgstr "Завантажувати CSS асинхронно"
 msgid "Prevent Google Fonts from loading on all pages."
 msgstr "Заборонити завантаження шрифтів Google на всіх сторінках."
 
-#: src/lang.cls.php:185
+#: src/lang.cls.php:184
 msgid "Remove Google Fonts"
 msgstr "Видалити шрифти Google"
 
@@ -4649,7 +4664,7 @@ msgstr "Це може покращити ваш показник швидкос�
 msgid "Remove query strings from internal static resources."
 msgstr "Видалити рядки запиту з внутрішніх статичних ресурсів."
 
-#: src/lang.cls.php:183
+#: src/lang.cls.php:182
 msgid "Remove Query Strings"
 msgstr "Видалити Рядки Запиту"
 
@@ -4679,7 +4694,7 @@ msgstr "Кеш браузера"
 msgid "tags"
 msgstr "теги"
 
-#: src/lang.cls.php:154
+#: src/lang.cls.php:153
 msgid "Do Not Cache Tags"
 msgstr "Не кешувати теги"
 
@@ -4700,7 +4715,7 @@ msgstr "категорії"
 msgid "To prevent %s from being cached, enter them here."
 msgstr "Щоб запобігти кешуванню %s, введіть його тут."
 
-#: src/lang.cls.php:153
+#: src/lang.cls.php:152
 msgid "Do Not Cache Categories"
 msgstr "Не кешувати категорії"
 
@@ -4708,7 +4723,7 @@ msgstr "Не кешувати категорії"
 msgid "Query strings containing these parameters will not be cached."
 msgstr "Рядки запиту, що містять ці параметри, не буде кешовано."
 
-#: src/lang.cls.php:152
+#: src/lang.cls.php:151
 msgid "Do Not Cache Query Strings"
 msgstr "Не кешувати рядки запитів"
 
@@ -4716,7 +4731,7 @@ msgstr "Не кешувати рядки запитів"
 msgid "Paths containing these strings will not be cached."
 msgstr "Шляхи, що містять ці рядки, не будуть кешуватися."
 
-#: src/lang.cls.php:151
+#: src/lang.cls.php:150
 msgid "Do Not Cache URIs"
 msgstr "Не кешувати URI-адреси"
 
@@ -4736,11 +4751,11 @@ msgstr "Приватні кешовані URI-адреси"
 msgid "Paths containing these strings will not be served from the CDN."
 msgstr "Шляхи, що містять ці рядки, не будуть обслуговуватися з CDN."
 
-#: src/lang.cls.php:263
+#: src/lang.cls.php:262
 msgid "Exclude Path"
 msgstr "Виключити шлях"
 
-#: src/lang.cls.php:259 tpl/cdn/other.tpl.php:113
+#: src/lang.cls.php:258 tpl/cdn/other.tpl.php:113
 msgid "Include File Types"
 msgstr "Включити типи файлів"
 
@@ -4748,7 +4763,7 @@ msgstr "Включити типи файлів"
 msgid "Serve all JavaScript files through the CDN. This will affect all enqueued WP JavaScript files."
 msgstr "Обслуговувати всі файли JavaScript через CDN. Це вплине на всі поставлені в чергу файли WP JavaScript."
 
-#: src/lang.cls.php:258
+#: src/lang.cls.php:257
 msgid "Include JS"
 msgstr "Включити JS"
 
@@ -4756,7 +4771,7 @@ msgstr "Включити JS"
 msgid "Serve all CSS files through the CDN. This will affect all enqueued WP CSS files."
 msgstr "Обслуговувати всі файли CSS через CDN. Це вплине на всі поставлені в чергу файли WP CSS."
 
-#: src/lang.cls.php:257
+#: src/lang.cls.php:256
 msgid "Include CSS"
 msgstr "Включити CSS"
 
@@ -4764,7 +4779,7 @@ msgstr "Включити CSS"
 msgid "Serve all image files through the CDN. This will affect all attachments, HTML %1$s tags, and CSS %2$s attributes."
 msgstr "Обслуговувати всі файли зображень через CDN. Це вплине на всі вкладення, HTML %1$s теги та CSS %2$s атрибути."
 
-#: src/lang.cls.php:256
+#: src/lang.cls.php:255
 msgid "Include Images"
 msgstr "Включити зображення"
 
@@ -4772,7 +4787,7 @@ msgstr "Включити зображення"
 msgid "CDN URL to be used. For example, %s"
 msgstr "URL-адреса CDN, яка буде використана. Наприклад, %s"
 
-#: src/lang.cls.php:255
+#: src/lang.cls.php:254
 msgid "CDN URL"
 msgstr "URL-адреса CDN"
 
@@ -4780,7 +4795,7 @@ msgstr "URL-адреса CDN"
 msgid "Site URL to be served through the CDN. Beginning with %1$s. For example, %2$s."
 msgstr "URL-адреса сайту для обслуговування через CDN. Починаючи з %1$s. Наприклад, %2$s."
 
-#: src/lang.cls.php:261
+#: src/lang.cls.php:260
 msgid "Original URLs"
 msgstr "Оригінальні URL-адреси"
 
@@ -4794,8 +4809,7 @@ msgstr "CDN"
 
 #: src/admin-display.cls.php:487 src/admin-display.cls.php:1168
 #: src/admin-display.cls.php:1197 src/admin-display.cls.php:1284
-#: tpl/cache/settings-cache.tpl.php:28
-#: tpl/cache/settings_inc.object.tpl.php:280 tpl/cdn/other.tpl.php:53
+#: tpl/cache/settings-cache.tpl.php:28 tpl/cdn/other.tpl.php:53
 #: tpl/dash/dashboard.tpl.php:69 tpl/dash/dashboard.tpl.php:462
 #: tpl/dash/dashboard.tpl.php:584 tpl/dash/dashboard.tpl.php:613
 #: tpl/img_optm/settings.media_webp.tpl.php:22
@@ -4825,31 +4839,31 @@ msgstr "Повідомлено веб-сервер LiteSpeed про очищен
 msgid "Minify HTML content."
 msgstr "Мінімізувати вміст HTML."
 
-#: src/lang.cls.php:167
+#: src/lang.cls.php:166
 msgid "HTML Minify"
 msgstr "Мінімізувати HTML"
 
-#: src/lang.cls.php:182
+#: src/lang.cls.php:181
 msgid "JS Excludes"
 msgstr "Виключити JS"
 
-#: src/lang.cls.php:165
+#: src/lang.cls.php:164
 msgid "JS Combine"
 msgstr "Об'єднати JS"
 
-#: src/lang.cls.php:164
+#: src/lang.cls.php:163
 msgid "JS Minify"
 msgstr "Мінімізувати JS"
 
-#: src/lang.cls.php:180
+#: src/lang.cls.php:179
 msgid "CSS Excludes"
 msgstr "Виключити CSS"
 
-#: src/lang.cls.php:157
+#: src/lang.cls.php:156
 msgid "CSS Combine"
 msgstr "Об'єднати CSS"
 
-#: src/lang.cls.php:156
+#: src/lang.cls.php:155
 msgid "CSS Minify"
 msgstr "Мінімізувати CSS"
 
@@ -4993,7 +5007,7 @@ msgstr "TTL для приватного кешу за замовчуванням
 msgid "If your site contains public content that certain user roles can see but other roles cannot, you can specify a Vary Group for those user roles. For example, specifying an administrator vary group allows there to be a separate publicly-cached page tailored to administrators (with “edit” links, etc), while all other user roles see the default public page."
 msgstr "Якщо ваш сайт містить загальнодоступний вміст, який можуть бачити лише певні ролі користувачів, ви можете вказати групу для ролей користувачів. Наприклад, група - адміністратор дозволяє створити окрему, загальнодоступну кешовану сторінку, спеціально для адміністраторів (з посиланнями «редагувати» тощо), тоді як усі інші ролі користувачів бачать загальнодоступну сторінку за замовчуванням."
 
-#: src/lang.cls.php:238 tpl/page_optm/settings_css.tpl.php:140
+#: src/lang.cls.php:237 tpl/page_optm/settings_css.tpl.php:140
 #: tpl/page_optm/settings_css.tpl.php:277 tpl/page_optm/settings_vpi.tpl.php:88
 msgid "Vary Group"
 msgstr "Група"
@@ -5002,7 +5016,7 @@ msgstr "Група"
 msgid "Cache the built-in Comment Form ESI block."
 msgstr "Кешувати вбудований блок ESI форми коментарів."
 
-#: src/lang.cls.php:236
+#: src/lang.cls.php:235
 msgid "Cache Comment Form"
 msgstr "Кешувати Форму коментарів"
 
@@ -5010,7 +5024,7 @@ msgstr "Кешувати Форму коментарів"
 msgid "Cache the built-in Admin Bar ESI block."
 msgstr "Кешувати вбудований блок ESI панелі адміністрування."
 
-#: src/lang.cls.php:235
+#: src/lang.cls.php:234
 msgid "Cache Admin Bar"
 msgstr "Кешувати панель адміністрування"
 
@@ -5122,7 +5136,7 @@ msgstr "Вкажіть час очищення \"%s\" списку."
 msgid "Both %1$s and %2$s are acceptable."
 msgstr "Приймаються як %1$s, так і %2$s."
 
-#: src/lang.cls.php:148 tpl/cache/settings-purge.tpl.php:106
+#: src/lang.cls.php:147 tpl/cache/settings-purge.tpl.php:106
 msgid "Scheduled Purge Time"
 msgstr "Запланований час очищення"
 
@@ -5130,7 +5144,7 @@ msgstr "Запланований час очищення"
 msgid "The URLs here (one per line) will be purged automatically at the time set in the option \"%s\"."
 msgstr "URL-адреси (по одній на рядок) будуть автоматично очищені у час встановлений у параметрі \"%s\"."
 
-#: src/lang.cls.php:147 tpl/cache/settings-purge.tpl.php:131
+#: src/lang.cls.php:146 tpl/cache/settings-purge.tpl.php:131
 msgid "Scheduled Purge URLs"
 msgstr "Запланована очистка URL-адрес"
 
@@ -5146,11 +5160,12 @@ msgstr "Heartbeat"
 msgid "MB"
 msgstr "Мб"
 
-#: src/lang.cls.php:278
+#: src/lang.cls.php:277
 msgid "Log File Size Limit"
 msgstr "Обмеження розміру файлу журналу"
 
-#: src/htaccess.cls.php:784
+#. translators: 1: file path, 2: code block
+#: src/htaccess.cls.php:923
 msgid "<p>Please add/replace the following codes into the beginning of %1$s:</p> %2$s"
 msgstr "<p>Будь ласка, додайте/замініть наступні коди на початку %1$s:</p> %2$s"
 
@@ -5162,7 +5177,7 @@ msgstr "%s файл недоступний для запису."
 msgid "%s file not readable."
 msgstr "%s файл не читається."
 
-#: src/lang.cls.php:279
+#: src/lang.cls.php:278
 msgid "Collapse Query Strings"
 msgstr "Скоротіть рядки запиту"
 
@@ -5182,7 +5197,7 @@ msgstr "Рекомендоване значення: 28800 секунд (8 го�
 msgid "Widget Cache TTL"
 msgstr "TTL кешу віджетів"
 
-#: src/lang.cls.php:234 tpl/esi_widget_edit.php:43
+#: src/lang.cls.php:233 tpl/esi_widget_edit.php:43
 msgid "Enable ESI"
 msgstr "Увімкнути ESI"
 
@@ -5191,7 +5206,7 @@ msgstr "Увімкнути ESI"
 msgid "See %sIntroduction for Enabling the Crawler%s for detailed information."
 msgstr "Докладнішу інформацію дивіться у розділі %sВведення по ввімкненню сканера%s."
 
-#: src/lang.cls.php:272
+#: src/lang.cls.php:271
 msgid "Custom Sitemap"
 msgstr "Власний Sitemap"
 
@@ -5244,7 +5259,7 @@ msgstr "Будь ласка, відвідайте сторінку %sІнфор�
 msgid "Allows listed IPs (one per line) to perform certain actions from their browsers."
 msgstr "Дозволяє зазначеним IP-адресам (по одному на рядок) виконувати певні дії зі своїх браузерів."
 
-#: src/lang.cls.php:269
+#: src/lang.cls.php:268
 msgid "Server Load Limit"
 msgstr "Ліміт завантаження сервера"
 
@@ -5252,7 +5267,7 @@ msgstr "Ліміт завантаження сервера"
 msgid "Specify how long in seconds before the crawler should initiate crawling the entire sitemap again."
 msgstr "Вкажіть, через який час, у секундах, сканер повинен знову розпочати сканування всього sitemap."
 
-#: src/lang.cls.php:268
+#: src/lang.cls.php:267
 msgid "Crawl Interval"
 msgstr "Інтервал сканування"
 
@@ -5343,7 +5358,7 @@ msgstr "Сканер LiteSpeed Cache"
 msgid "If there are any questions, the team is always happy to answer any questions on the %ssupport forum%s."
 msgstr "Якщо у вас виникнуть запитання, наша команда завжди рада відповісти на будь-які запитання на %sфорумі підтримки%s."
 
-#: src/admin-display.cls.php:260 src/lang.cls.php:267
+#: src/admin-display.cls.php:260 src/lang.cls.php:266
 msgid "Crawler"
 msgstr "Сканер"
 
@@ -5548,7 +5563,7 @@ msgstr "Це повідомлення вказує на те, що плагін 
 msgid "LiteSpeed Cache plugin is installed!"
 msgstr "Плагін LiteSpeed Cache встановлено!"
 
-#: src/lang.cls.php:275 tpl/toolbox/log_viewer.tpl.php:18
+#: src/lang.cls.php:274 tpl/toolbox/log_viewer.tpl.php:18
 msgid "Debug Log"
 msgstr "Журнал налагодження"
 
@@ -5592,7 +5607,7 @@ msgstr "Переконавшись, що кеш працює повною мір
 msgid "When enabled, the cache will automatically purge when any plugin, theme or the WordPress core is upgraded."
 msgstr "Якщо ввімкнено, кеш автоматично очищатиметься, після оновлення будь-якого плагіна, теми або ядра WordPress."
 
-#: src/lang.cls.php:145
+#: src/lang.cls.php:144
 msgid "Purge All On Upgrade"
 msgstr "Очистити все після оновлення"
 
@@ -5694,7 +5709,7 @@ msgstr "Цей параметр корисний для тих, у кого є �
 msgid "The default login cookie is %s."
 msgstr "Cookie для входу за замовчуванням – %s."
 
-#: src/lang.cls.php:244
+#: src/lang.cls.php:243
 msgid "Login Cookie"
 msgstr "Cookie для входу"
 
@@ -5783,11 +5798,11 @@ msgstr "LiteSpeed Cache View .htaccess"
 msgid "Failed to back up %s file, aborted changes."
 msgstr "Не вдалося створити резервну копію файлу %s, зміни скасовано."
 
-#: src/lang.cls.php:242
+#: src/lang.cls.php:241
 msgid "Do Not Cache Cookies"
 msgstr "Не кешувати cookies"
 
-#: src/lang.cls.php:243
+#: src/lang.cls.php:242
 msgid "Do Not Cache User Agents"
 msgstr "Не кешувати User Agents"
 
@@ -5801,7 +5816,7 @@ msgstr "Увімкнути кеш мережі"
 
 #: thirdparty/woocommerce.content.tpl.php:24
 #: tpl/cache/settings-advanced.tpl.php:21
-#: tpl/cache/settings_inc.browser.tpl.php:23 tpl/toolbox/beta_test.tpl.php:42
+#: tpl/cache/settings_inc.browser.tpl.php:23 tpl/toolbox/beta_test.tpl.php:45
 #: tpl/toolbox/heartbeat.tpl.php:24 tpl/toolbox/report.tpl.php:46
 msgid "NOTICE:"
 msgstr "ПРИМІТКА:"
@@ -5843,7 +5858,7 @@ msgid "Purge Front Page"
 msgstr "Очистити головну сторінку"
 
 #: tpl/page_optm/settings_localization.tpl.php:146
-#: tpl/toolbox/beta_test.tpl.php:51
+#: tpl/toolbox/beta_test.tpl.php:54
 msgid "Example"
 msgstr "Приклад"
 
@@ -5892,7 +5907,7 @@ msgstr "Вимкнено"
 msgid "Enabled"
 msgstr "Увімкнений"
 
-#: src/lang.cls.php:155
+#: src/lang.cls.php:154
 msgid "Do Not Cache Roles"
 msgstr "Не кешувати ролі"
 
@@ -5913,7 +5928,7 @@ msgstr "LiteSpeed Technologies"
 msgid "LiteSpeed Cache"
 msgstr "LiteSpeed Cache"
 
-#: src/lang.cls.php:277
+#: src/lang.cls.php:276
 msgid "Debug Level"
 msgstr "Рівень налагодження"
 
@@ -5977,7 +5992,7 @@ msgstr "TTL загальнодоступного кешу за замовчув�
 msgid "seconds"
 msgstr "секунди"
 
-#: src/lang.cls.php:276
+#: src/lang.cls.php:275
 msgid "Admin IPs"
 msgstr "IP-адреси адміністратора"
 
