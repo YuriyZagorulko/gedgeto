@@ -115,28 +115,24 @@ class Main {
 		add_filter( 'admin_footer_text', [ $this, 'admin_footer_text' ] );
 		add_filter( 'update_footer', [ $this, 'update_footer' ], PHP_INT_MAX );
 
-		// Frontend / WOOF-dependent hooks: only registered when WOOF is active.
-		$woof_active = class_exists( 'WOOF' );
+		// WOOF integration hook - fires during shortcode rendering.
+		add_filter( 'woof_modify_settings_before_action', [ $this, 'wbc_modify_settings_before_action' ], 10, 2 );
 
-		if ( $woof_active ) {
-			add_filter( 'option_woof_settings', [ $this, 'wbc_option_woof_settings' ] );
+		// Filter shortcode args to modify $args['taxonomies'] based on allowed filters.
+		// This is needed because HUSKY builds $args['taxonomies'] BEFORE our settings filter runs.
+		add_filter( 'woof_filter_shortcode_args', [ $this, 'wbc_filter_shortcode_args' ], 10, 1 );
 
-			if ( class_exists( 'SitePress' ) || class_exists( 'Polylang' ) ) {
-				$this->add_option_filters();
-			}
+		add_filter(
+			'woof_print_content_before_search_form',
+			[ $this, 'woof_print_content_before_search_form_filter' ],
+			- PHP_INT_MAX
+		);
 
-			add_filter(
-				'woof_print_content_before_search_form',
-				[ $this, 'woof_print_content_before_search_form_filter' ],
-				- PHP_INT_MAX
-			);
-
-			add_filter(
-				'woof_sort_terms_before_out',
-				[ $this, 'woof_sort_terms_before_out_filter' ],
-				- PHP_INT_MAX
-			);
-		}
+		add_filter(
+			'woof_sort_terms_before_out',
+			[ $this, 'woof_sort_terms_before_out_filter' ],
+			- PHP_INT_MAX
+		);
 	}
 
 	/**
@@ -384,6 +380,83 @@ class Main {
 	}
 
 	/**
+	 * Check if $filter_cat is a parent of $current_cat.
+	 *
+	 * @param string $filter_cat Category to check.
+	 * @param string $current_cat Current category.
+	 *
+	 * @return int Distance to parent in levels or -1 if parent is not found.
+	 */
+	protected function has_parent( $filter_cat, $current_cat ): int {
+		if ( null === $current_cat ) {
+			return -1;
+		}
+
+		if ( ( '/' === $filter_cat ) && ( '/' === $current_cat ) ) {
+			return 0;
+		}
+
+		$current_cat_object = $this->get_term_by_slug( $current_cat );
+
+		if ( ! $current_cat_object ) {
+			return -1;
+		}
+
+		if ( $filter_cat === $current_cat_object->slug ) {
+			return 0;
+		}
+
+		$parent_id          = $current_cat_object->parent;
+		$distance_to_parent = 0;
+
+		while ( 0 !== $parent_id ) {
+			++$distance_to_parent;
+
+			$current_cat_object = get_term( $parent_id );
+
+			if ( ! $current_cat_object || is_wp_error( $current_cat_object ) ) {
+				return -1;
+			}
+
+			if ( $filter_cat === $current_cat_object->slug ) {
+				return $distance_to_parent;
+			}
+
+			$parent_id = $current_cat_object->parent;
+		}
+
+		return -1;
+	}
+
+	/**
+	 * Filter WOOF settings before rendering to unset WOOF filters not related to the current category.
+	 *
+	 * @param array $settings WOOF settings array.
+	 * @param array $atts     Shortcode attributes.
+	 *
+	 * @return array Modified WOOF settings.
+	 */
+	public function wbc_modify_settings_before_action( array $settings, array $atts ): array {
+		if ( ! isset( $settings['tax'] ) ) {
+			return $settings;
+		}
+
+		$allowed_filters = $this->get_allowed_filters();
+
+		if ( null === $allowed_filters ) {
+			return $settings;
+		}
+
+		foreach ( $settings['tax'] as $filter => $filter_value ) {
+			if ( ! in_array( $filter, $allowed_filters, true ) ) {
+				unset( $settings['tax'][ $filter ] );
+			}
+		}
+
+		return $settings;
+	}
+
+	/**
 	 * Get default filters.
 	 *
 	 * @return array
@@ -421,6 +494,14 @@ class Main {
 			return $product_cat;
 		}
 
+		// Check query vars for taxonomy/term (WOOF SEO URLs populate these).
+		$taxonomy = $wp_query->query_vars['taxonomy'] ?? null;
+		$term     = $wp_query->query_vars['term'] ?? null;
+
+		if ( 'product_cat' === $taxonomy && $term ) {
+			return $term;
+		}
+
 		if ( isset( $wp_query->query_vars['product_cat'] ) ) {
 			return $wp_query->query_vars['product_cat'];
 		}
@@ -446,13 +527,17 @@ class Main {
 	 * @return string
 	 */
 	private function get_current_taxonomy_slug(): string {
-		$queried_object = get_queried_object();
+		$obj = get_queried_object();
 
-		if ( null === $queried_object || ! isset( $queried_object->taxonomy ) ) {
+		if ( null === $obj ) {
 			return '';
 		}
 
-		$current_taxonomy = get_taxonomy( $queried_object->taxonomy );
+		if ( ! isset( $obj->taxonomy ) ) {
+			return '';
+		}
+
+		$current_taxonomy = get_taxonomy( $obj->taxonomy );
 
 		if ( false === $current_taxonomy ) {
 			return '';
@@ -461,7 +546,7 @@ class Main {
 		$object_types = $current_taxonomy->object_type;
 
 		if ( ! empty( $object_types ) && in_array( 'product', $object_types, true ) ) {
-			return $queried_object->slug;
+			return $obj->slug;
 		}
 
 		return '';
@@ -932,11 +1017,7 @@ class Main {
 	public function get_woof_filters(): array {
 		$filters = [];
 
-		remove_filter( 'option_woof_settings', [ $this, 'wbc_option_woof_settings' ] );
-
 		$woof_settings = get_option( 'woof_settings' );
-
-		add_filter( 'option_woof_settings', [ $this, 'wbc_option_woof_settings' ] );
 
 		if ( isset( $woof_settings['tax'] ) ) {
 			foreach ( $woof_settings['tax'] as $tax => $value ) {
@@ -1021,5 +1102,37 @@ class Main {
 			__( 'Version %s', 'woof-by-category-pro' ),
 			WBC_PRO_VERSION
 		);
+	}
+
+	/**
+	 * Filter shortcode args to modify $args['taxonomies'] based on allowed filters.
+	 * This is needed because HUSKY builds $args['taxonomies'] BEFORE our settings filter runs.
+	 *
+	 * @param array $args Shortcode args including 'taxonomies' and 'taxonomies_keys'.
+	 *
+	 * @return array Modified args.
+	 */
+	public function wbc_filter_shortcode_args( array $args ): array {
+		$allowed_filters = $this->get_allowed_filters();
+
+		if ( null === $allowed_filters ) {
+			return $args;
+		}
+
+		// Filter taxonomies array - these are the actual term data passed to the view.
+		if ( isset( $args['taxonomies'] ) && is_array( $args['taxonomies'] ) ) {
+			foreach ( $args['taxonomies'] as $tax_key => $tax_data ) {
+				if ( ! in_array( $tax_key, $allowed_filters, true ) ) {
+					unset( $args['taxonomies'][ $tax_key ] );
+				}
+			}
+		}
+
+		// Filter taxonomies_keys - this controls what the view loops through.
+		if ( isset( $args['taxonomies_keys'] ) && is_array( $args['taxonomies_keys'] ) ) {
+			$args['taxonomies_keys'] = array_intersect( $args['taxonomies_keys'], $allowed_filters );
+		}
+
+		return $args;
 	}
 }

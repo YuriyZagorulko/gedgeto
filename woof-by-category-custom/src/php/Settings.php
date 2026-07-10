@@ -176,7 +176,7 @@ class SettingsPage {
 
 		echo '<br class="clear">';
 		echo '<div class="tablenav">';
-		echo '<div class="tablenav-pages">';
+		echo '<div class="tablenav-pages pagination-links">';
 
 		$pagination = paginate_links(
 			[
