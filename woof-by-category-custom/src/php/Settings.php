@@ -174,26 +174,81 @@ class SettingsPage {
 			admin_url( 'options-general.php' )
 		);
 
+		$total_pages = (int) ceil( $total / $per_page );
+
 		echo '<br class="clear">';
 		echo '<div class="tablenav">';
-		echo '<div class="tablenav-pages pagination-links">';
+		echo '<div class="tablenav-pages">';
+		echo '<span class="displaying-num">' . esc_html( sprintf( _n( '%s item', '%s items', $total, 'woof-by-category-pro' ), number_format_i18n( $total ) ) ) . '</span>';
+		echo '<span class="pagination-links">';
 
-		$pagination = paginate_links(
-			[
-				'base'      => add_query_arg( 'paged', '%#%', $base_url ),
-				'format'    => '',
-				'prev_text' => __( '&laquo;', 'woof-by-category-pro' ),
-				'next_text' => __( '&raquo;', 'woof-by-category-pro' ),
-				'total'     => ceil( $total / $per_page ),
-				'current'   => $current_page,
-				'type'      => 'list',
-			]
-		);
-
-		if ( $pagination ) {
-			echo $pagination; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+		// First page button.
+		if ( $current_page > 1 ) {
+			printf(
+				'<span class="tablenav-pages-navspan"><a class="first-page button" href="%s"><span class="screen-reader-text">%s</span><span aria-hidden="true">%s</span></a></span>',
+				esc_url( add_query_arg( 'paged', 1, $base_url ) ),
+				esc_html__( 'First page', 'woof-by-category-pro' ),
+				'&laquo;'
+			);
+		} else {
+			printf(
+				'<span class="tablenav-pages-navspan"><span class="first-page button disabled" aria-hidden="true">%s</span></span>',
+				'&laquo;'
+			);
 		}
 
+		// Previous page button.
+		if ( $current_page > 1 ) {
+			printf(
+				'<span class="tablenav-pages-navspan"><a class="prev-page button" href="%s"><span class="screen-reader-text">%s</span><span aria-hidden="true">%s</span></a></span>',
+				esc_url( add_query_arg( 'paged', $current_page - 1, $base_url ) ),
+				esc_html__( 'Previous page', 'woof-by-category-pro' ),
+				'&lsaquo;'
+			);
+		} else {
+			printf(
+				'<span class="tablenav-pages-navspan"><span class="prev-page button disabled" aria-hidden="true">%s</span></span>',
+				'&lsaquo;'
+			);
+		}
+
+		// Current page indicator.
+		echo '<span class="paging-input">';
+		echo '<span class="current-page">' . esc_html( number_format_i18n( $current_page ) ) . '</span>';
+		echo '<span class="tablenav-paging-text"> ' . esc_html__( 'of', 'woof-by-category-pro' ) . ' <span class="total-pages">' . esc_html( number_format_i18n( $total_pages ) ) . '</span></span>';
+		echo '</span>';
+
+		// Next page button.
+		if ( $current_page < $total_pages ) {
+			printf(
+				'<span class="tablenav-pages-navspan"><a class="next-page button" href="%s"><span class="screen-reader-text">%s</span><span aria-hidden="true">%s</span></a></span>',
+				esc_url( add_query_arg( 'paged', $current_page + 1, $base_url ) ),
+				esc_html__( 'Next page', 'woof-by-category-pro' ),
+				'&rsaquo;'
+			);
+		} else {
+			printf(
+				'<span class="tablenav-pages-navspan"><span class="next-page button disabled" aria-hidden="true">%s</span></span>',
+				'&rsaquo;'
+			);
+		}
+
+		// Last page button.
+		if ( $current_page < $total_pages ) {
+			printf(
+				'<span class="tablenav-pages-navspan"><a class="last-page button" href="%s"><span class="screen-reader-text">%s</span><span aria-hidden="true">%s</span></a></span>',
+				esc_url( add_query_arg( 'paged', $total_pages, $base_url ) ),
+				esc_html__( 'Last page', 'woof-by-category-pro' ),
+				'&raquo;'
+			);
+		} else {
+			printf(
+				'<span class="tablenav-pages-navspan"><span class="last-page button disabled" aria-hidden="true">%s</span></span>',
+				'&raquo;'
+			);
+		}
+
+		echo '</span>';
 		echo '</div>';
 		echo '</div>';
 	}
@@ -524,6 +579,48 @@ JS;
 }
 .wbc-settings-table .tomselected {
 	max-width: 100%;
+}
+
+/* Ensure native WordPress admin pagination alignment outside WP_List_Table context. */
+#wbc-options .tablenav-pages {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+#wbc-options .tablenav-pages .displaying-num {
+	margin-right: 4px;
+	line-height: 28px;
+}
+#wbc-options .tablenav-pages .pagination-links {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+#wbc-options .tablenav-pages .tablenav-pages-navspan {
+	display: inline-flex;
+	align-items: center;
+	line-height: 1;
+}
+#wbc-options .tablenav-pages .paging-input {
+	display: inline-flex;
+	align-items: center;
+	line-height: 28px;
+	margin: 0 4px;
+}
+#wbc-options .tablenav-pages .button {
+	line-height: 28px;
+	height: 28px;
+	padding: 0 8px;
+	min-width: 28px;
+	text-align: center;
+}
+#wbc-options .tablenav-pages .button.disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+#wbc-options .paging-input .current-page {
+	min-height: auto;
 }
 CSS;
 	}
