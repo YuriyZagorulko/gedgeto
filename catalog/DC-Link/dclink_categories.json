@@ -3264,6 +3264,12 @@
     "name": "Розвиваючі килимки"
   },
   {
+    "categoryID": 876,
+    "parentID": 858,
+    "realcat": 0,
+    "name": "Біговели"
+  },
+  {
     "categoryID": 885,
     "parentID": 858,
     "realcat": 0,
@@ -4653,7 +4659,7 @@
     "categoryID": 511,
     "parentID": 1362,
     "realcat": 0,
-    "name": "Електроножиці"
+    "name": "Електроножиці по металу"
   },
   {
     "categoryID": 512,
@@ -5598,6 +5604,12 @@
     "name": "Квадрокоптери та аксесуари"
   },
   {
+    "categoryID": 1603,
+    "parentID": 1462,
+    "realcat": 0,
+    "name": "Носима робототехніка"
+  },
+  {
     "categoryID": 109,
     "parentID": 1462,
     "realcat": 0,
@@ -6022,5 +6034,11 @@
     "parentID": 1587,
     "realcat": 0,
     "name": "Чай"
+  },
+  {
+    "categoryID": 1604,
+    "parentID": 1603,
+    "realcat": 0,
+    "name": "Екзоскелети"
   }
 ]
