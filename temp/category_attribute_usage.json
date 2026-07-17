@@ -1,0 +1,682 @@
+{
+    "15": [
+        "pa_sumisna-model",
+        "pa_sumisnii-brend",
+        "pa_тип-конектора-1",
+        "pa_тип-конектора-2"
+    ],
+    "29": [
+        "pa_audio-roz-iemi",
+        "pa_chastota-onovlennia",
+        "pa_chastota-protsesora",
+        "pa_diagonal-ekranu",
+        "pa_emnist-akumuliatora",
+        "pa_format-sim-karti",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_kombinovanii-slot",
+        "pa_material-korpusu",
+        "pa_navigatsiina-sistema",
+        "pa_ob-iem-pam-iati",
+        "pa_operativna-pam-iat",
+        "pa_operatsiina-sistema",
+        "pa_potuzhnist-zariadzhannia",
+        "pa_protsesor",
+        "pa_rozdilna-zdatnist",
+        "pa_sd-slot",
+        "pa_shvidka-zariadka",
+        "pa_spalakh-osnovnoi-kameri",
+        "pa_standart-zv-iazku"
+    ],
+    "74": [
+        "pa_form-faktor",
+        "pa_interfeisi",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_korpus",
+        "pa_material-korpusu",
+        "pa_ob-iem-pam-iati",
+        "pa_shvidkist-zapisu",
+        "pa_shvidkist-zchituvannia"
+    ],
+    "88": [
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_tip-pidshipnika"
+    ],
+    "92": [
+        "pa_kilkist-portiv",
+        "pa_tip-pristroiu"
+    ],
+    "94": [
+        "pa_bagatokanalnii-zvuk",
+        "pa_chipset",
+        "pa_form-faktor",
+        "pa_interfeis-m-2",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_merezhevii-adapter-lan",
+        "pa_soket",
+        "pa_tip-operativnoi-pam-iati"
+    ],
+    "98": [
+        "pa_kilkist",
+        "pa_material-radiatora",
+        "pa_tip-pidshipnika"
+    ],
+    "99": [
+        "pa_grafichnii-protsesor",
+        "pa_kilkist",
+        "pa_soket",
+        "pa_tip-pam-iati"
+    ],
+    "125": [
+        "pa_3d-api",
+        "pa_chastota-iadra-mgts",
+        "pa_chastota-ozp",
+        "pa_dodatkove-zhivlennia",
+        "pa_form-faktor",
+        "pa_grafichnii-protsesor",
+        "pa_kilkist-zaimanikh-slotiv",
+        "pa_kolir",
+        "pa_max-monitors",
+        "pa_ob-iem-pam-iati",
+        "pa_psu-recommended",
+        "pa_shina-pam-iati",
+        "pa_tip-pam-iati"
+    ],
+    "131": [
+        "pa_chastota-onovlennia",
+        "pa_chastota-protsesora",
+        "pa_diagonal-ekranu",
+        "pa_emnist-akumuliatora",
+        "pa_grafichnii-protsesor",
+        "pa_kardrider",
+        "pa_kolir",
+        "pa_material-korpusu",
+        "pa_ob-iem-pam-iati",
+        "pa_obsiag-ssd",
+        "pa_operativna-pam-iat",
+        "pa_operatsiina-sistema",
+        "pa_optichnii-privid",
+        "pa_pokrittia-ekranu",
+        "pa_protsesor",
+        "pa_rozdilna-zdatnist",
+        "pa_sensornii-ekran",
+        "pa_tip-operativnoi-pam-iati",
+        "pa_tip-videokarti",
+        "pa_veb-kamera",
+        "pa_vga-d-sub",
+        "pa_vidbitok-paltsia",
+        "pa_virobnik-videokarti"
+    ],
+    "154": [
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_povitrianii-potik",
+        "pa_riven-shumu"
+    ],
+    "167": [
+        "pa_тип-конектора-1",
+        "pa_тип-конектора-2"
+    ],
+    "170": [
+        "pa_dodatkovi-klavishi",
+        "pa_form-faktor",
+        "pa_kolir",
+        "pa_pidsvichuvannia-klavish",
+        "pa_radius-dii",
+        "pa_rozkladka",
+        "pa_tip-keikapiv",
+        "pa_tip-klavish",
+        "pa_tip-peremikachiv",
+        "pa_tsifrovii-blok"
+    ],
+    "218": [
+        "pa_kilkist",
+        "pa_kolir"
+    ],
+    "219": [
+        "pa_kilkist",
+        "pa_kolir"
+    ],
+    "242": [
+        "pa_kolir"
+    ],
+    "244": [
+        "pa_kolir"
+    ],
+    "245": [
+        "pa_kolir"
+    ],
+    "252": [
+        "pa_kilkist",
+        "pa_kolir"
+    ],
+    "253": [
+        "pa_form-faktor",
+        "pa_kilkist",
+        "pa_kolir"
+    ],
+    "254": [
+        "pa_form-faktor",
+        "pa_kolir"
+    ],
+    "255": [
+        "pa_interfeisi",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_shvidkist-portiv-lan",
+        "pa_shvidkist-portiv-sfp-sfp"
+    ],
+    "256": [
+        "pa_carchg-mount",
+        "pa_kabel",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_maksimalna-potuzhnist",
+        "pa_material-korpusu",
+        "pa_tekhnologii-zariadzhannia"
+    ],
+    "257": [
+        "pa_form-faktor",
+        "pa_kolir",
+        "pa_sumisna-model",
+        "pa_sumisnii-brend"
+    ],
+    "261": [
+        "pa_emnist-akumuliatora",
+        "pa_kolir"
+    ],
+    "262": [
+        "pa_sumisna-model",
+        "pa_sumisnii-brend"
+    ],
+    "266": [
+        "pa_chipset",
+        "pa_kolir"
+    ],
+    "267": [
+        "pa_kolir",
+        "pa_oriientatsiia",
+        "pa_radius-dii",
+        "pa_rozdilna-zdatnist-sensora",
+        "pa_tekhnologiia-sensora",
+        "pa_tip-batarei",
+        "pa_tip-mishi",
+        "pa_tip-sensora",
+        "pa_tip-zhivlennia"
+    ],
+    "269": [
+        "pa_diametr-ventiliatora",
+        "pa_kilkist",
+        "pa_pidsvichuvannia",
+        "pa_povitrianii-potik",
+        "pa_rgb-header",
+        "pa_riven-shumu",
+        "pa_tekhnologii-pidsvichuvannia",
+        "pa_tip-pidshipnika",
+        "pa_tisk"
+    ],
+    "270": [
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_material-korpusu"
+    ],
+    "271": [
+        "pa_ob-iem-masa"
+    ],
+    "272": [
+        "pa_kolir"
+    ],
+    "273": [
+        "pa_kolir",
+        "pa_ob-iem-masa"
+    ],
+    "274": [
+        "pa_kolir",
+        "pa_sumisnist"
+    ],
+    "279": [
+        "pa_antenna-gain",
+        "pa_chastota-roboti-wi-fi",
+        "pa_kilkist-portiv",
+        "pa_operativna-pam-iat",
+        "pa_protsesor",
+        "pa_rezhim-roboti-pristroiu",
+        "pa_shvidkist-wi-fi",
+        "pa_standart-zv-iazku",
+        "pa_stupin-zakhistu",
+        "pa_tip-anteni",
+        "pa_tip-roz-iemu-anteni",
+        "pa_tip-zhivlennia",
+        "pa_tip-zovnishnoi-anteni",
+        "pa_vikhidna-potuzhnist"
+    ],
+    "283": [
+        "pa_bw-print-speed",
+        "pa_copy-resolution",
+        "pa_druk",
+        "pa_form-faktor",
+        "pa_format-paperu",
+        "pa_kilkist-koloriv",
+        "pa_monthly-volume",
+        "pa_obsiag-druku-na-misiats",
+        "pa_rozdilna-zdatnist-druku",
+        "pa_scan-resolution",
+        "pa_scan-scale",
+        "pa_shchilnist-paperu",
+        "pa_shvidkist-kolorovogo-druku",
+        "pa_shvidkist-kopiiuvannia",
+        "pa_sumisni-kartridzhi",
+        "pa_tekhnologiia-druku",
+        "pa_tip-pristroiu",
+        "pa_tip-skanera",
+        "pa_vbudovanii-sbpch"
+    ],
+    "284": [
+        "pa_diapazon-chastot",
+        "pa_emnist-akumuliatora",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_konstruktsiia-anten",
+        "pa_ploshcha-pokrittia",
+        "pa_priznachennia-routera",
+        "pa_shifruvannia-wi-fi",
+        "pa_shvidkist-portiv-lan",
+        "pa_shvidkist-portiv-sfp-sfp",
+        "pa_shvidkist-wi-fi",
+        "pa_standart-wi-fi",
+        "pa_sumisnist",
+        "pa_tip-montazhu",
+        "pa_tip-zovnishnoi-anteni",
+        "pa_wan-port"
+    ],
+    "287": [
+        "pa_kolir"
+    ],
+    "288": [
+        "pa_biudzhet-poe",
+        "pa_form-faktor",
+        "pa_kilkist",
+        "pa_kilkist-portiv",
+        "pa_material-korpusu",
+        "pa_riven-upravlinnia",
+        "pa_shvidkist-portiv-lan"
+    ],
+    "289": [
+        "pa_sumisnii-brend"
+    ],
+    "290": [
+        "pa_kilkist"
+    ],
+    "292": [
+        "pa_form-faktor",
+        "pa_kolir",
+        "pa_modulne-pidkliuchennia",
+        "pa_riven-shumu",
+        "pa_standart-80-plus"
+    ],
+    "294": [
+        "pa_diapazon-chastot",
+        "pa_kilkist",
+        "pa_shvidkist-wi-fi",
+        "pa_vikhidna-potuzhnist"
+    ],
+    "296": [
+        "pa_tip-skanera"
+    ],
+    "303": [
+        "pa_interfeisi",
+        "pa_kolir",
+        "pa_kut-ogliadu",
+        "pa_mikrofon",
+        "pa_rozdilna-zdatnist",
+        "pa_sumisnist-z-os",
+        "pa_tip-sensora"
+    ],
+    "304": [
+        "pa_kilkist",
+        "pa_kilkist-portiv",
+        "pa_sumisnist"
+    ],
+    "305": [
+        "pa_audio-roz-iemi",
+        "pa_form-faktor",
+        "pa_interfeisi",
+        "pa_kilkist-vidsikiv-2-5-3-5",
+        "pa_kilkist-vidsikiv-3-5",
+        "pa_kilkist-vidsikiv-5-25",
+        "pa_kolir",
+        "pa_maksimalna-visota-kulera-cpu",
+        "pa_material-korpusu",
+        "pa_max-dovzh-vk",
+        "pa_mb-form-factor",
+        "pa_pidsvichuvannia",
+        "pa_potuzhnist-bloku-zhivlennia",
+        "pa_psu-location",
+        "pa_roztashuvannia-portiv",
+        "pa_sloti-kart-rozshirennia",
+        "pa_standart-80-plus",
+        "pa_sumisnist",
+        "pa_tekhnologii-zakhistu"
+    ],
+    "308": [
+        "pa_form-faktor",
+        "pa_kolir"
+    ],
+    "311": [
+        "pa_diagonal-ekranu",
+        "pa_sumisna-model",
+        "pa_sumisnii-brend"
+    ],
+    "312": [
+        "pa_iaskravist",
+        "pa_kolir",
+        "pa_kontrastnist",
+        "pa_rozdilna-zdatnist",
+        "pa_shvidkist-zchituvannia"
+    ],
+    "313": [
+        "pa_cooler-height",
+        "pa_diametr-ventiliatora",
+        "pa_kolir",
+        "pa_material-radiatora",
+        "pa_max-tdp",
+        "pa_pidsvichuvannia",
+        "pa_povitrianii-potik",
+        "pa_tip-pidshipnika"
+    ],
+    "316": [
+        "pa_material-korpusu"
+    ],
+    "317": [
+        "pa_antenna-gain",
+        "pa_diapazon-chastot",
+        "pa_vikhidna-potuzhnist"
+    ],
+    "319": [
+        "pa_emnist-akumuliatora",
+        "pa_sumisnii-brend"
+    ],
+    "320": [
+        "pa_kolir"
+    ],
+    "323": [
+        "pa_rozkladka",
+        "pa_sumisnii-brend"
+    ],
+    "324": [
+        "pa_diagonal-ekranu",
+        "pa_form-faktor",
+        "pa_kolir",
+        "pa_sumisna-model",
+        "pa_sumisnii-brend"
+    ],
+    "332": [
+        "pa_chastota-onovlennia",
+        "pa_diagonal-ekranu",
+        "pa_iaskravist",
+        "pa_interfeisi",
+        "pa_kolir",
+        "pa_kontrastnist",
+        "pa_kontsentrator-usb",
+        "pa_kut-ogliadu",
+        "pa_potuzhnist-audiosistemi",
+        "pa_poverkhnia-ekranu",
+        "pa_povorotnii-ekran-pivot",
+        "pa_power-active",
+        "pa_reguliuvannia-po-visoti",
+        "pa_rozdilna-zdatnist",
+        "pa_spivvidnoshennia-storin",
+        "pa_vbudovana-audiosistema",
+        "pa_vesa",
+        "pa_vga-d-sub"
+    ],
+    "333": [
+        "pa_kolir",
+        "pa_sumisnist"
+    ],
+    "335": [
+        "pa_form-faktor",
+        "pa_kolir",
+        "pa_material-korpusu",
+        "pa_shvidkist-zapisu",
+        "pa_stupin-zakhistu",
+        "pa_tip-pam-iati"
+    ],
+    "339": [
+        "pa_batareia",
+        "pa_chastota",
+        "pa_chastota-onovlennia",
+        "pa_diagonal-ekranu",
+        "pa_grafichnii-protsesor",
+        "pa_interfeisi",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_material-korpusu",
+        "pa_navigatsiina-sistema",
+        "pa_ob-iem-pam-iati",
+        "pa_operativna-pam-iat",
+        "pa_operatsiina-sistema",
+        "pa_potuzhnist-zariadzhannia",
+        "pa_protsesor",
+        "pa_rozdilna-zdatnist",
+        "pa_shvidka-zariadka",
+        "pa_standart-zv-iazku"
+    ],
+    "342": [
+        "pa_diagonal-ekranu",
+        "pa_interfeisi",
+        "pa_kolir",
+        "pa_operativna-pam-iat",
+        "pa_operatsiina-sistema",
+        "pa_protsesor",
+        "pa_rozdilna-zdatnist",
+        "pa_sumisnist",
+        "pa_tip-sensora"
+    ],
+    "351": [
+        "pa_diagonal-ekranu",
+        "pa_grafichnii-protsesor",
+        "pa_kardrider",
+        "pa_kolir",
+        "pa_operativna-pam-iat",
+        "pa_operatsiina-sistema",
+        "pa_optichnii-privid",
+        "pa_protsesor",
+        "pa_rozdilna-zdatnist",
+        "pa_tip-nakopichuvacha",
+        "pa_tip-operativnoi-pam-iati",
+        "pa_tip-videokarti",
+        "pa_veb-kamera"
+    ],
+    "357": [
+        "pa_kilkist",
+        "pa_soket",
+        "pa_tip-operativnoi-pam-iati"
+    ],
+    "358": [
+        "pa_protsesor",
+        "pa_sumisnist"
+    ],
+    "361": [
+        "pa_interfeisi"
+    ],
+    "364": [
+        "pa_kolir",
+        "pa_sumisnist"
+    ],
+    "366": [
+        "pa_chastota-protsesora",
+        "pa_grafichnii-protsesor",
+        "pa_kolir",
+        "pa_operativna-pam-iat",
+        "pa_operatsiina-sistema",
+        "pa_optichnii-privid",
+        "pa_protsesor",
+        "pa_tip-operativnoi-pam-iati",
+        "pa_virobnik-videokarti"
+    ],
+    "368": [
+        "pa_form-faktor",
+        "pa_riven-shumu"
+    ],
+    "369": [
+        "pa_kolir"
+    ],
+    "371": [
+        "pa_kolir",
+        "pa_material-korpusu",
+        "pa_sumisnist-z-os"
+    ],
+    "373": [
+        "pa_form-faktor"
+    ],
+    "374": [
+        "pa_riven-shumu"
+    ],
+    "393": [
+        "pa_kilkist"
+    ],
+    "404": [
+        "pa_chastota-ozp",
+        "pa_form-faktor",
+        "pa_kolir",
+        "pa_standart-pam-iati",
+        "pa_tip-operativnoi-pam-iati"
+    ],
+    "410": [
+        "pa_bagatokanalnii-zvuk",
+        "pa_chastota-ozp",
+        "pa_chastota-protsesora",
+        "pa_chipset",
+        "pa_grafichnii-protsesor",
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_korpus",
+        "pa_mb-form-factor",
+        "pa_merezhevii-adapter-lan",
+        "pa_monitor-res",
+        "pa_ob-iem-pam-iati",
+        "pa_obsiag-hdd",
+        "pa_obsiag-ssd",
+        "pa_operativna-pam-iat",
+        "pa_operatsiina-sistema",
+        "pa_optichnii-privid",
+        "pa_pidsvichuvannia",
+        "pa_protsesor",
+        "pa_standart-80-plus",
+        "pa_tip-nakopichuvacha",
+        "pa_tip-operativnoi-pam-iati",
+        "pa_tip-videokarti",
+        "pa_virobnik-videokarti"
+    ],
+    "412": [
+        "pa_interfeisi",
+        "pa_kolir"
+    ],
+    "413": [
+        "pa_interfeisi",
+        "pa_kolir"
+    ],
+    "414": [
+        "pa_kolir"
+    ],
+    "415": [
+        "pa_interfeisi",
+        "pa_kolir"
+    ],
+    "417": [
+        "pa_sumisna-model",
+        "pa_sumisnii-brend"
+    ],
+    "418": [
+        "pa_kolir"
+    ],
+    "419": [
+        "pa_diagonal-ekranu",
+        "pa_emnist-akumuliatora",
+        "pa_form-faktor",
+        "pa_kolir",
+        "pa_material-korpusu",
+        "pa_max-sd-size",
+        "pa_navigatsiina-sistema",
+        "pa_ob-iem-pam-iati",
+        "pa_operativna-pam-iat",
+        "pa_rozdilna-zdatnist",
+        "pa_standart-zv-iazku"
+    ],
+    "420": [
+        "pa_kolir"
+    ],
+    "421": [
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_material-korpusu",
+        "pa_sumisna-model",
+        "pa_sumisnii-brend",
+        "pa_sumisnist-z-os"
+    ],
+    "422": [
+        "pa_kolir",
+        "pa_radius-dii",
+        "pa_sumisnist"
+    ],
+    "423": [
+        "pa_kolir"
+    ],
+    "424": [
+        "pa_kolir",
+        "pa_radius-dii"
+    ],
+    "426": [
+        "pa_chastota-roboti-wi-fi",
+        "pa_standart-wi-fi",
+        "pa_sumisnist"
+    ],
+    "430": [
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_oriientatsiia",
+        "pa_sumisnist-z-os"
+    ],
+    "432": [
+        "pa_ob-iem-pam-iati",
+        "pa_shvidkist-zapisu"
+    ],
+    "434": [
+        "pa_kilkist",
+        "pa_kolir",
+        "pa_sumisna-model",
+        "pa_sumisnii-brend"
+    ],
+    "435": [
+        "pa_kolir",
+        "pa_sumisnist"
+    ],
+    "437": [
+        "pa_sumisnist"
+    ],
+    "438": [
+        "pa_kilkist"
+    ],
+    "441": [
+        "pa_kilkist",
+        "pa_kolir"
+    ],
+    "542": [
+        "pa_kolir"
+    ],
+    "1890": [
+        "pa_form-faktor",
+        "pa_kontroler",
+        "pa_ob-iem-pam-iati",
+        "pa_shvidkist-zapisu",
+        "pa_shvidkist-zchituvannia",
+        "pa_tip-pam-iati"
+    ],
+    "5230": [
+        "pa_form-faktor"
+    ]
+}

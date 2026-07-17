@@ -609,7 +609,7 @@ def normalize_category(category, sku=""):
         unknown_categories.add(category)
         return ""
 
-    # Verify that the mapped category exists in WooCommerce
+    # Resolve the supplier category and return the full WooCommerce category path.
     resolved_cat = _wc_category_resolver.get_category(mapped_name)
     if resolved_cat is not None:
         path = resolved_cat.get("path")
@@ -717,7 +717,7 @@ for item in feed:
     ).strip()
 
 
-    category = normalize_category(
+    woo_category_path = normalize_category(
         dc_map.get(
             category_id,
             ""
@@ -782,7 +782,7 @@ for item in feed:
             "",
 
         "Categories":
-            category,
+            woo_category_path,
 
         "Images":
             item.get(

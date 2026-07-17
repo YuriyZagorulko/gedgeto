@@ -1,0 +1,1172 @@
+[
+    {
+        "id": 15,
+        "name": "Uncategorized",
+        "slug": "uncategorized",
+        "parent": 0
+    },
+    {
+        "id": 546,
+        "name": "Інше",
+        "slug": "other",
+        "parent": 0
+    },
+    {
+        "id": 545,
+        "name": "Комплектуючі",
+        "slug": "components",
+        "parent": 410
+    },
+    {
+        "id": 543,
+        "name": "ПК",
+        "slug": "desktop-pcs",
+        "parent": 410
+    },
+    {
+        "id": 544,
+        "name": "Сервери",
+        "slug": "servers",
+        "parent": 410
+    },
+    {
+        "id": 542,
+        "name": "Шафи і бокси",
+        "slug": "cabinets",
+        "parent": 227
+    },
+    {
+        "id": 5364,
+        "name": "3D-принтери",
+        "slug": "3d-%d0%bf%d1%80%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%b8",
+        "parent": 0
+    },
+    {
+        "id": 356,
+        "name": "3D-принтери",
+        "slug": "3d-printers",
+        "parent": 405
+    },
+    {
+        "id": 346,
+        "name": "Blue-ray",
+        "slug": "bluray",
+        "parent": 405
+    },
+    {
+        "id": 345,
+        "name": "DVD",
+        "slug": "dvd-discs",
+        "parent": 405
+    },
+    {
+        "id": 27,
+        "name": "DVI",
+        "slug": "dvi-cables",
+        "parent": 25
+    },
+    {
+        "id": 400,
+        "name": "GPS",
+        "slug": "gps",
+        "parent": 227
+    },
+    {
+        "id": 422,
+        "name": "GPS-трекери",
+        "slug": "gps-trackers",
+        "parent": 227
+    },
+    {
+        "id": 167,
+        "name": "HDMI",
+        "slug": "hdmi-cables",
+        "parent": 25
+    },
+    {
+        "id": 304,
+        "name": "IP-телефони",
+        "slug": "ip-phones",
+        "parent": 401
+    },
+    {
+        "id": 5362,
+        "name": "IP-телефони",
+        "slug": "ip-%d1%82%d0%b5%d0%bb%d0%b5%d1%84%d0%be%d0%bd%d0%b8",
+        "parent": 0
+    },
+    {
+        "id": 5360,
+        "name": "PoE інжектори",
+        "slug": "poe-%d1%96%d0%bd%d0%b6%d0%b5%d0%ba%d1%82%d0%be%d1%80%d0%b8",
+        "parent": 0
+    },
+    {
+        "id": 295,
+        "name": "PoE інжектори",
+        "slug": "poe-injectors",
+        "parent": 227
+    },
+    {
+        "id": 294,
+        "name": "Powerline",
+        "slug": "powerline",
+        "parent": 227
+    },
+    {
+        "id": 5363,
+        "name": "Powerline",
+        "slug": "powerline-2",
+        "parent": 0
+    },
+    {
+        "id": 1890,
+        "name": "SSD-накопичувачі",
+        "slug": "ssd-%d0%bd%d0%b0%d0%ba%d0%be%d0%bf%d0%b8%d1%87%d1%83%d0%b2%d0%b0%d1%87%d1%96",
+        "parent": 545
+    },
+    {
+        "id": 35,
+        "name": "USB-C кабелі",
+        "slug": "usb-type-c-cables",
+        "parent": 25
+    },
+    {
+        "id": 74,
+        "name": "USB-флеш-накопичувачі",
+        "slug": "usb-flash-drives",
+        "parent": 401
+    },
+    {
+        "id": 5361,
+        "name": "USB-флеш-накопичувачі",
+        "slug": "usb-%d1%84%d0%bb%d0%b5%d1%88-%d0%bd%d0%b0%d0%ba%d0%be%d0%bf%d0%b8%d1%87%d1%83%d0%b2%d0%b0%d1%87%d1%96",
+        "parent": 0
+    },
+    {
+        "id": 253,
+        "name": "USB-хаби та картрідери",
+        "slug": "usb-hubs",
+        "parent": 408
+    },
+    {
+        "id": 5358,
+        "name": "USB-хаби та картрідери",
+        "slug": "usb-%d1%85%d0%b0%d0%b1%d0%b8-%d1%82%d0%b0-%d0%ba%d0%b0%d1%80%d1%82%d1%80%d1%96%d0%b4%d0%b5%d1%80%d0%b8",
+        "parent": 0
+    },
+    {
+        "id": 79,
+        "name": "Адаптери",
+        "slug": "adapters",
+        "parent": 408
+    },
+    {
+        "id": 431,
+        "name": "Аксесуари для графічних планшетів",
+        "slug": "graphics-tablet-accessories",
+        "parent": 408
+    },
+    {
+        "id": 435,
+        "name": "Аксесуари для електронних книг",
+        "slug": "ebook-accessories",
+        "parent": 401
+    },
+    {
+        "id": 330,
+        "name": "Аксесуари для корпусів і кулерів",
+        "slug": "spare-parts-case-cooler",
+        "parent": 545
+    },
+    {
+        "id": 394,
+        "name": "Аксесуари для ноутбуків",
+        "slug": "spare-parts-laptop",
+        "parent": 545
+    },
+    {
+        "id": 434,
+        "name": "Аксесуари для периферії",
+        "slug": "peripheral-accessories",
+        "parent": 408
+    },
+    {
+        "id": 402,
+        "name": "Аксесуари для ПК",
+        "slug": "spare-parts-pc",
+        "parent": 545
+    },
+    {
+        "id": 399,
+        "name": "Аксесуари для планшетів",
+        "slug": "tablet-accessories",
+        "parent": 401
+    },
+    {
+        "id": 436,
+        "name": "Аксесуари для принтерів",
+        "slug": "printer-accessories",
+        "parent": 405
+    },
+    {
+        "id": 352,
+        "name": "Аксесуари для серверів",
+        "slug": "spare-parts-server",
+        "parent": 544
+    },
+    {
+        "id": 396,
+        "name": "Аксесуари для телефонів",
+        "slug": "phone-accessories",
+        "parent": 401
+    },
+    {
+        "id": 429,
+        "name": "Аксесуари для телефонії",
+        "slug": "telephony-accessories",
+        "parent": 401
+    },
+    {
+        "id": 443,
+        "name": "Аксесуари для шредерів",
+        "slug": "shredder-accessories-2",
+        "parent": 405
+    },
+    {
+        "id": 336,
+        "name": "Аксесуари до друкуючої техніки",
+        "slug": "printing-supplies",
+        "parent": 405
+    },
+    {
+        "id": 363,
+        "name": "Аксесуари до знищувачів документів",
+        "slug": "shredder-accessories",
+        "parent": 405
+    },
+    {
+        "id": 329,
+        "name": "Аксесуари до клавіатур та мишей",
+        "slug": "gaming-accessories",
+        "parent": 408
+    },
+    {
+        "id": 251,
+        "name": "Аксесуари до мережевого",
+        "slug": "networking-accessories",
+        "parent": 227
+    },
+    {
+        "id": 395,
+        "name": "Аксесуари живлення",
+        "slug": "power-accessories",
+        "parent": 408
+    },
+    {
+        "id": 398,
+        "name": "Акумулятори",
+        "slug": "batteries",
+        "parent": 408
+    },
+    {
+        "id": 262,
+        "name": "Акумулятори для мобільних телефонів",
+        "slug": "phone-batteries",
+        "parent": 408
+    },
+    {
+        "id": 319,
+        "name": "Акумулятори для ноутбуків",
+        "slug": "laptop-batteries",
+        "parent": 545
+    },
+    {
+        "id": 317,
+        "name": "Антени",
+        "slug": "antennas",
+        "parent": 227
+    },
+    {
+        "id": 372,
+        "name": "Аудіо та відео",
+        "slug": "audio-video",
+        "parent": 25
+    },
+    {
+        "id": 426,
+        "name": "Бездротові мережеві адаптери",
+        "slug": "wireless-network-adapters",
+        "parent": 545
+    },
+    {
+        "id": 442,
+        "name": "Біндери",
+        "slug": "binders",
+        "parent": 405
+    },
+    {
+        "id": 373,
+        "name": "Блоки живлення",
+        "slug": "power-supplies",
+        "parent": 545
+    },
+    {
+        "id": 292,
+        "name": "Блоки живлення для корпусів",
+        "slug": "case-power-supplies",
+        "parent": 545
+    },
+    {
+        "id": 289,
+        "name": "Блоки живлення для ноутбуків",
+        "slug": "laptop-power-adapters",
+        "parent": 408
+    },
+    {
+        "id": 283,
+        "name": "БФП та принтери",
+        "slug": "mfp-printers",
+        "parent": 405
+    },
+    {
+        "id": 303,
+        "name": "Веб-камери",
+        "slug": "webcams",
+        "parent": 408
+    },
+    {
+        "id": 88,
+        "name": "Вентилятори",
+        "slug": "case-fans",
+        "parent": 545
+    },
+    {
+        "id": 414,
+        "name": "Вита пара",
+        "slug": "twisted-pair",
+        "parent": 227
+    },
+    {
+        "id": 403,
+        "name": "Витратні матеріали",
+        "slug": "consumables",
+        "parent": 405
+    },
+    {
+        "id": 250,
+        "name": "Витратні матеріали (мережеве)",
+        "slug": "networking-consumables",
+        "parent": 227
+    },
+    {
+        "id": 349,
+        "name": "Витратні матеріали для палітурки",
+        "slug": "binding-supplies",
+        "parent": 405
+    },
+    {
+        "id": 390,
+        "name": "Відеокабелі",
+        "slug": "video-cables",
+        "parent": 25
+    },
+    {
+        "id": 125,
+        "name": "Відеокарти",
+        "slug": "graphics-cards",
+        "parent": 545
+    },
+    {
+        "id": 320,
+        "name": "Відеорозгалужувачі",
+        "slug": "video-splitters",
+        "parent": 408
+    },
+    {
+        "id": 312,
+        "name": "Графічні планшети",
+        "slug": "graphics-tablets",
+        "parent": 408
+    },
+    {
+        "id": 344,
+        "name": "Диски CD",
+        "slug": "cd-discs",
+        "parent": 405
+    },
+    {
+        "id": 360,
+        "name": "Для 3D-друку",
+        "slug": "3d-printing",
+        "parent": 405
+    },
+    {
+        "id": 254,
+        "name": "Док-станції для ноутбуків",
+        "slug": "docking-stations",
+        "parent": 545
+    },
+    {
+        "id": 347,
+        "name": "Дошки офісні",
+        "slug": "office-boards",
+        "parent": 405
+    },
+    {
+        "id": 255,
+        "name": "Дротові мережеві адаптери",
+        "slug": "wired-network-adapters",
+        "parent": 545
+    },
+    {
+        "id": 392,
+        "name": "Електрика",
+        "slug": "electrical",
+        "parent": 408
+    },
+    {
+        "id": 342,
+        "name": "Електронні книги",
+        "slug": "ebook-readers",
+        "parent": 401
+    },
+    {
+        "id": 5230,
+        "name": "Жорсткі диски",
+        "slug": "hdd",
+        "parent": 545
+    },
+    {
+        "id": 368,
+        "name": "Жорсткі диски для серверів",
+        "slug": "server-hard-drives",
+        "parent": 544
+    },
+    {
+        "id": 333,
+        "name": "Замки для ноутбуків",
+        "slug": "laptop-locks",
+        "parent": 408
+    },
+    {
+        "id": 427,
+        "name": "Запасні частини для техніки",
+        "slug": "spare-parts",
+        "parent": 545
+    },
+    {
+        "id": 256,
+        "name": "Зарядні пристрої",
+        "slug": "chargers",
+        "parent": 401
+    },
+    {
+        "id": 425,
+        "name": "Засоби для чищення техніки",
+        "slug": "cleaning-supplies",
+        "parent": 408
+    },
+    {
+        "id": 437,
+        "name": "Захисні плівки для ноутбуків",
+        "slug": "protective-films",
+        "parent": 408
+    },
+    {
+        "id": 311,
+        "name": "Захисні плівки та скло для планшетів",
+        "slug": "tablet-screen-protectors",
+        "parent": 401
+    },
+    {
+        "id": 417,
+        "name": "Захисні плівки та скло для телефонів",
+        "slug": "phone-screen-protectors",
+        "parent": 401
+    },
+    {
+        "id": 266,
+        "name": "Звукові карти",
+        "slug": "sound-cards",
+        "parent": 545
+    },
+    {
+        "id": 293,
+        "name": "ЗІП",
+        "slug": "spare-parts-zip",
+        "parent": 545
+    },
+    {
+        "id": 308,
+        "name": "Зовнішні HDD-накопичувачі",
+        "slug": "external-hard-drives",
+        "parent": 545
+    },
+    {
+        "id": 335,
+        "name": "Зовнішні SSD-накопичувачі",
+        "slug": "external-ssd",
+        "parent": 545
+    },
+    {
+        "id": 287,
+        "name": "Ігрові поверхні",
+        "slug": "gaming-surfaces",
+        "parent": 408
+    },
+    {
+        "id": 5365,
+        "name": "Ігрові поверхні",
+        "slug": "%d1%96%d0%b3%d1%80%d0%be%d0%b2%d1%96-%d0%bf%d0%be%d0%b2%d0%b5%d1%80%d1%85%d0%bd%d1%96",
+        "parent": 0
+    },
+    {
+        "id": 5359,
+        "name": "Інструменти для ремонту",
+        "slug": "%d1%96%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82%d1%83",
+        "parent": 0
+    },
+    {
+        "id": 420,
+        "name": "Інструменти для ремонту",
+        "slug": "repair-tools",
+        "parent": 545
+    },
+    {
+        "id": 246,
+        "name": "Інструменти і тестери для мереж",
+        "slug": "networking-tools",
+        "parent": 227
+    },
+    {
+        "id": 5357,
+        "name": "Інструменти і тестери для мереж",
+        "slug": "%d1%96%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b8-%d1%96-%d1%82%d0%b5%d1%81%d1%82%d0%b5%d1%80%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bc%d0%b5%d1%80%d0%b5%d0%b6",
+        "parent": 0
+    },
+    {
+        "id": 242,
+        "name": "Кабелі живлення",
+        "slug": "power-cables",
+        "parent": 25
+    },
+    {
+        "id": 413,
+        "name": "Кабелі мультимедійні",
+        "slug": "multimedia-cables",
+        "parent": 25
+    },
+    {
+        "id": 415,
+        "name": "Кабелі передачі даних",
+        "slug": "data-cables",
+        "parent": 25
+    },
+    {
+        "id": 247,
+        "name": "Кабелі передачі даних внутрішні",
+        "slug": "internal-data-cables",
+        "parent": 25
+    },
+    {
+        "id": 412,
+        "name": "Кабелі синхронізації",
+        "slug": "sync-cables",
+        "parent": 25
+    },
+    {
+        "id": 25,
+        "name": "Кабелі та перехідники",
+        "slug": "cables",
+        "parent": 408
+    },
+    {
+        "id": 334,
+        "name": "Кабель коаксіальний",
+        "slug": "coaxial-cable",
+        "parent": 25
+    },
+    {
+        "id": 244,
+        "name": "Кабель телефонний",
+        "slug": "telephone-cable",
+        "parent": 227
+    },
+    {
+        "id": 393,
+        "name": "Кабель-менеджмент",
+        "slug": "cable-management",
+        "parent": 25
+    },
+    {
+        "id": 369,
+        "name": "Калькулятори",
+        "slug": "calculators",
+        "parent": 405
+    },
+    {
+        "id": 432,
+        "name": "Карти пам'яті",
+        "slug": "memory-cards",
+        "parent": 401
+    },
+    {
+        "id": 274,
+        "name": "Картриджі для лазерних принтерів",
+        "slug": "toner-cartridges",
+        "parent": 405
+    },
+    {
+        "id": 272,
+        "name": "Картриджі для струменевих принтерів",
+        "slug": "ink-cartridges",
+        "parent": 405
+    },
+    {
+        "id": 371,
+        "name": "Кишені та Rack пристрої",
+        "slug": "drive-enclosures",
+        "parent": 545
+    },
+    {
+        "id": 170,
+        "name": "Клавіатури",
+        "slug": "keyboards",
+        "parent": 408
+    },
+    {
+        "id": 323,
+        "name": "Клавіатури для ноутбуків",
+        "slug": "laptop-keyboards",
+        "parent": 408
+    },
+    {
+        "id": 364,
+        "name": "Клавіатури до планшетів",
+        "slug": "tablet-keyboards",
+        "parent": 408
+    },
+    {
+        "id": 260,
+        "name": "Кнопкові мобільні телефони",
+        "slug": "feature-phones",
+        "parent": 401
+    },
+    {
+        "id": 252,
+        "name": "Ковпачки для конекторів",
+        "slug": "connector-caps",
+        "parent": 227
+    },
+    {
+        "id": 410,
+        "name": "Комп'ютери",
+        "slug": "computers",
+        "parent": 0
+    },
+    {
+        "id": 270,
+        "name": "Комп'ютерні колонки",
+        "slug": "speakers",
+        "parent": 408
+    },
+    {
+        "id": 430,
+        "name": "Комплекти клавіатура та миша",
+        "slug": "keyboard-mouse-combos",
+        "parent": 408
+    },
+    {
+        "id": 288,
+        "name": "Комутатори",
+        "slug": "switches",
+        "parent": 227
+    },
+    {
+        "id": 219,
+        "name": "Конектори",
+        "slug": "connectors",
+        "parent": 227
+    },
+    {
+        "id": 241,
+        "name": "Контролери",
+        "slug": "controllers",
+        "parent": 545
+    },
+    {
+        "id": 92,
+        "name": "Контролери PCI",
+        "slug": "pci-controllers",
+        "parent": 545
+    },
+    {
+        "id": 305,
+        "name": "Корпуси для ПК",
+        "slug": "computer-cases",
+        "parent": 545
+    },
+    {
+        "id": 440,
+        "name": "Корпуси для серверів",
+        "slug": "server-cases",
+        "parent": 544
+    },
+    {
+        "id": 418,
+        "name": "Кріплення та підставки для телефонів",
+        "slug": "phone-mounts",
+        "parent": 408
+    },
+    {
+        "id": 98,
+        "name": "Кулери",
+        "slug": "cpu-coolers-fans",
+        "parent": 545
+    },
+    {
+        "id": 370,
+        "name": "Кулери та вентилятори",
+        "slug": "coolers-fans",
+        "parent": 545
+    },
+    {
+        "id": 316,
+        "name": "Ламінатори",
+        "slug": "laminators",
+        "parent": 405
+    },
+    {
+        "id": 381,
+        "name": "Маніпулятори",
+        "slug": "trackballs",
+        "parent": 408
+    },
+    {
+        "id": 284,
+        "name": "Маршрутизатори (роутери)",
+        "slug": "routers",
+        "parent": 227
+    },
+    {
+        "id": 94,
+        "name": "Материнські плати",
+        "slug": "motherboards",
+        "parent": 545
+    },
+    {
+        "id": 441,
+        "name": "Матеріали для 3D-друку",
+        "slug": "3d-printing-materials",
+        "parent": 405
+    },
+    {
+        "id": 439,
+        "name": "Матеріали для палітурки",
+        "slug": "binding-materials",
+        "parent": 405
+    },
+    {
+        "id": 298,
+        "name": "Медіаконвертери",
+        "slug": "media-converters",
+        "parent": 227
+    },
+    {
+        "id": 227,
+        "name": "Мережеве обладнання",
+        "slug": "networking",
+        "parent": 0
+    },
+    {
+        "id": 416,
+        "name": "Мережеві аксесуари",
+        "slug": "network-accessories",
+        "parent": 227
+    },
+    {
+        "id": 358,
+        "name": "Мережеві сховища",
+        "slug": "network-storage",
+        "parent": 227
+    },
+    {
+        "id": 267,
+        "name": "Миші",
+        "slug": "mice",
+        "parent": 408
+    },
+    {
+        "id": 419,
+        "name": "Мобільні телефони",
+        "slug": "mobile-phones",
+        "parent": 401
+    },
+    {
+        "id": 332,
+        "name": "Монітори",
+        "slug": "monitors",
+        "parent": 408
+    },
+    {
+        "id": 351,
+        "name": "Моноблоки",
+        "slug": "all-in-one-pcs",
+        "parent": 410
+    },
+    {
+        "id": 261,
+        "name": "Моноподи",
+        "slug": "monopods",
+        "parent": 401
+    },
+    {
+        "id": 337,
+        "name": "Наклейки",
+        "slug": "stickers",
+        "parent": 546
+    },
+    {
+        "id": 366,
+        "name": "Неттопи",
+        "slug": "mini-pcs",
+        "parent": 410
+    },
+    {
+        "id": 407,
+        "name": "Носії даних",
+        "slug": "data-storage-media",
+        "parent": 401
+    },
+    {
+        "id": 131,
+        "name": "Ноутбуки",
+        "slug": "laptops",
+        "parent": 410
+    },
+    {
+        "id": 444,
+        "name": "Окуляри для комп'ютера",
+        "slug": "computer-glasses",
+        "parent": 546
+    },
+    {
+        "id": 404,
+        "name": "Оперативна пам'ять",
+        "slug": "memory",
+        "parent": 545
+    },
+    {
+        "id": 445,
+        "name": "Оперативна пам'ять для серверів",
+        "slug": "server-memory",
+        "parent": 544
+    },
+    {
+        "id": 340,
+        "name": "Оптичні витратні матеріали",
+        "slug": "optical-consumables",
+        "parent": 405
+    },
+    {
+        "id": 290,
+        "name": "Оптичні модулі",
+        "slug": "optical-modules",
+        "parent": 227
+    },
+    {
+        "id": 438,
+        "name": "Оптичні носії",
+        "slug": "optical-media",
+        "parent": 401
+    },
+    {
+        "id": 341,
+        "name": "Оптичні патч-корди",
+        "slug": "optical-patch-cords",
+        "parent": 227
+    },
+    {
+        "id": 310,
+        "name": "Оптичні приводи",
+        "slug": "optical-drives",
+        "parent": 545
+    },
+    {
+        "id": 306,
+        "name": "Опції до телефонії",
+        "slug": "telephony-options",
+        "parent": 401
+    },
+    {
+        "id": 359,
+        "name": "Органайзери для кабелю",
+        "slug": "cable-organizers",
+        "parent": 25
+    },
+    {
+        "id": 405,
+        "name": "Офісна техніка",
+        "slug": "printing-office",
+        "parent": 0
+    },
+    {
+        "id": 406,
+        "name": "Охолодження",
+        "slug": "cooling",
+        "parent": 545
+    },
+    {
+        "id": 343,
+        "name": "Охолодження для SSD та жорстких дисків",
+        "slug": "drive-cooling",
+        "parent": 545
+    },
+    {
+        "id": 269,
+        "name": "Охолодження для корпусів",
+        "slug": "case-cooling",
+        "parent": 545
+    },
+    {
+        "id": 313,
+        "name": "Охолодження для процесорів",
+        "slug": "cpu-coolers",
+        "parent": 545
+    },
+    {
+        "id": 307,
+        "name": "Папір офісний",
+        "slug": "office-paper",
+        "parent": 405
+    },
+    {
+        "id": 350,
+        "name": "Папір рулонний",
+        "slug": "roll-paper",
+        "parent": 405
+    },
+    {
+        "id": 245,
+        "name": "Патч-корди",
+        "slug": "patch-cords",
+        "parent": 227
+    },
+    {
+        "id": 327,
+        "name": "Патч-панелі й організатори",
+        "slug": "patch-panels",
+        "parent": 227
+    },
+    {
+        "id": 408,
+        "name": "Периферія",
+        "slug": "peripherals",
+        "parent": 410
+    },
+    {
+        "id": 154,
+        "name": "Підставки для ноутбуків",
+        "slug": "laptop-stands",
+        "parent": 408
+    },
+    {
+        "id": 259,
+        "name": "Підставки та кріплення для мобільних пристроїв",
+        "slug": "phone-stands",
+        "parent": 408
+    },
+    {
+        "id": 339,
+        "name": "Планшети",
+        "slug": "tablets",
+        "parent": 401
+    },
+    {
+        "id": 248,
+        "name": "Плати розширення",
+        "slug": "expansion-cards",
+        "parent": 545
+    },
+    {
+        "id": 315,
+        "name": "Плівки для ламінування",
+        "slug": "laminating-films",
+        "parent": 405
+    },
+    {
+        "id": 387,
+        "name": "Повербанки",
+        "slug": "power-banks",
+        "parent": 401
+    },
+    {
+        "id": 263,
+        "name": "Приладдя для ремонту телефонів та планшетів",
+        "slug": "phone-repair-tools",
+        "parent": 401
+    },
+    {
+        "id": 409,
+        "name": "Принтери",
+        "slug": "poprinters",
+        "parent": 405
+    },
+    {
+        "id": 302,
+        "name": "Програмне забезпечення",
+        "slug": "software",
+        "parent": 546
+    },
+    {
+        "id": 99,
+        "name": "Процесори",
+        "slug": "processors",
+        "parent": 545
+    },
+    {
+        "id": 357,
+        "name": "Процесори для серверів",
+        "slug": "server-processors",
+        "parent": 544
+    },
+    {
+        "id": 361,
+        "name": "Райзери",
+        "slug": "risers",
+        "parent": 545
+    },
+    {
+        "id": 433,
+        "name": "Різальне обладнання",
+        "slug": "cutting-equipment",
+        "parent": 405
+    },
+    {
+        "id": 218,
+        "name": "Розетки",
+        "slug": "outlets",
+        "parent": 227
+    },
+    {
+        "id": 296,
+        "name": "Сканери",
+        "slug": "scanners",
+        "parent": 405
+    },
+    {
+        "id": 29,
+        "name": "Смартфони",
+        "slug": "smartphones",
+        "parent": 401
+    },
+    {
+        "id": 421,
+        "name": "Стилуси",
+        "slug": "styluses",
+        "parent": 408
+    },
+    {
+        "id": 264,
+        "name": "Стилуси та аксесуари",
+        "slug": "stylus-accessories",
+        "parent": 408
+    },
+    {
+        "id": 249,
+        "name": "Стяжки",
+        "slug": "cable-ties",
+        "parent": 227
+    },
+    {
+        "id": 423,
+        "name": "Сумки та рюкзаки для ноутбуків",
+        "slug": "laptop-bags-2",
+        "parent": 408
+    },
+    {
+        "id": 397,
+        "name": "Телефони",
+        "slug": "telephones",
+        "parent": 401
+    },
+    {
+        "id": 424,
+        "name": "Телефони DECT",
+        "slug": "dect-phones",
+        "parent": 401
+    },
+    {
+        "id": 401,
+        "name": "Телефонія",
+        "slug": "phones-tablets",
+        "parent": 0
+    },
+    {
+        "id": 301,
+        "name": "Термоінтерфейси",
+        "slug": "thermal-interface",
+        "parent": 545
+    },
+    {
+        "id": 282,
+        "name": "Технологічні матеріали",
+        "slug": "materials",
+        "parent": 546
+    },
+    {
+        "id": 273,
+        "name": "Тонери",
+        "slug": "toners",
+        "parent": 405
+    },
+    {
+        "id": 279,
+        "name": "Точки доступу",
+        "slug": "access-points",
+        "parent": 227
+    },
+    {
+        "id": 348,
+        "name": "Фліпчарти",
+        "slug": "flipcharts",
+        "parent": 405
+    },
+    {
+        "id": 268,
+        "name": "Фотопапір",
+        "slug": "photo-paper",
+        "parent": 405
+    },
+    {
+        "id": 271,
+        "name": "Чорнила",
+        "slug": "ink",
+        "parent": 405
+    },
+    {
+        "id": 324,
+        "name": "Чохли для планшетів",
+        "slug": "tablet-cases",
+        "parent": 401
+    },
+    {
+        "id": 257,
+        "name": "Чохли для телефонів",
+        "slug": "phone-cases",
+        "parent": 401
+    },
+    {
+        "id": 278,
+        "name": "Чохли та рюкзаки для ноутбуків",
+        "slug": "laptop-bags",
+        "parent": 408
+    },
+    {
+        "id": 374,
+        "name": "Шредери",
+        "slug": "shredders",
+        "parent": 405
+    }
+]

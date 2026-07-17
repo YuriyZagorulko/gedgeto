@@ -403,7 +403,7 @@ for offer in root.findall(".//offer"):
         ""
     )
 
-    category_name = normalize_category(
+    woo_category_path = normalize_category(
         category_name,
         sku=sku
     )
@@ -484,7 +484,7 @@ for offer in root.findall(".//offer"):
         "Description": description,
         "Regular price": regular_price,
         "Sale price": sale_price,
-        "XML Category": category_name,
+        "XML Category": woo_category_path,
         "Images": picture,
         "Brand": vendor,
         "In stock?": "1",

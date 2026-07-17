@@ -1,0 +1,794 @@
+[
+    {
+        "taxonomy": "pa_3d-api",
+        "label": "Підтримувані 3D API (DirectX, OpenGL)"
+    },
+    {
+        "taxonomy": "pa_akumuliatorna-batareia",
+        "label": "Акумуляторна батарея"
+    },
+    {
+        "taxonomy": "pa_antenna-gain",
+        "label": "Коефіцієнт посилення антени"
+    },
+    {
+        "taxonomy": "pa_audio-roz-iemi",
+        "label": "Аудіо роз'єми"
+    },
+    {
+        "taxonomy": "pa_bagatokanalnii-zvuk",
+        "label": "Багатоканальний звук"
+    },
+    {
+        "taxonomy": "pa_batareia",
+        "label": "Батарея"
+    },
+    {
+        "taxonomy": "pa_biudzhet-poe",
+        "label": "Бюджет PoE"
+    },
+    {
+        "taxonomy": "pa_blok-zhivlennia",
+        "label": "Блок живлення"
+    },
+    {
+        "taxonomy": "pa_brand",
+        "label": "Бренд"
+    },
+    {
+        "taxonomy": "pa_bw-print-speed",
+        "label": "Швидкість чорно-білого друку"
+    },
+    {
+        "taxonomy": "pa_carchg-mount",
+        "label": "Тип кріплення автомобільного ЗУ"
+    },
+    {
+        "taxonomy": "pa_chastota",
+        "label": "Частота"
+    },
+    {
+        "taxonomy": "pa_chastota-iadra-mgts",
+        "label": "Частота ядра, МГц"
+    },
+    {
+        "taxonomy": "pa_chastota-onovlennia",
+        "label": "Частота оновлення"
+    },
+    {
+        "taxonomy": "pa_chastota-ozp",
+        "label": "Частота оперативної пам'яті"
+    },
+    {
+        "taxonomy": "pa_chastota-protsesora",
+        "label": "Частота процесора"
+    },
+    {
+        "taxonomy": "pa_chastota-roboti-wi-fi",
+        "label": "Частота роботи Wi-Fi"
+    },
+    {
+        "taxonomy": "pa_chipset",
+        "label": "Чіпсет"
+    },
+    {
+        "taxonomy": "pa_cooler-height",
+        "label": "Висота системи охолодження"
+    },
+    {
+        "taxonomy": "pa_copy-resolution",
+        "label": "Роздільна здатність при копіюванні"
+    },
+    {
+        "taxonomy": "pa_diagonal-ekranu",
+        "label": "Діагональ екрану"
+    },
+    {
+        "taxonomy": "pa_diametr-ventiliatora",
+        "label": "Діаметр вентилятора"
+    },
+    {
+        "taxonomy": "pa_diapazon-chastot",
+        "label": "Діапазон частот"
+    },
+    {
+        "taxonomy": "pa_dodatkove-zhivlennia",
+        "label": "Додаткове живлення"
+    },
+    {
+        "taxonomy": "pa_dodatkovi-klavishi",
+        "label": "Додаткові клавіші"
+    },
+    {
+        "taxonomy": "pa_druk",
+        "label": "Друк"
+    },
+    {
+        "taxonomy": "pa_druk-bez-poliv",
+        "label": "Друк без полів"
+    },
+    {
+        "taxonomy": "pa_druk-iz-cloud",
+        "label": "Друк із Cloud"
+    },
+    {
+        "taxonomy": "pa_druk-iz-kartok-pam-iati",
+        "label": "Друк із карток пам'яті"
+    },
+    {
+        "taxonomy": "pa_druk-iz-mobilnikh-pristroiv",
+        "label": "Друк із мобільних пристроїв"
+    },
+    {
+        "taxonomy": "pa_druk-iz-usb-nakopichuvachiv",
+        "label": "Друк із USB-накопичувачів"
+    },
+    {
+        "taxonomy": "pa_duplex-print",
+        "label": "Автоматичний двосторонній друк"
+    },
+    {
+        "taxonomy": "pa_ecc",
+        "label": "Перевірка та корекція помилок (ECC)"
+    },
+    {
+        "taxonomy": "pa_emnist-akumuliatora",
+        "label": "Ємність акумулятора"
+    },
+    {
+        "taxonomy": "pa_face-unlock",
+        "label": "Розблокування за обличчям"
+    },
+    {
+        "taxonomy": "pa_faks",
+        "label": "Факс"
+    },
+    {
+        "taxonomy": "pa_form-faktor",
+        "label": "Форм-фактор"
+    },
+    {
+        "taxonomy": "pa_format-paperu",
+        "label": "Формат паперу"
+    },
+    {
+        "taxonomy": "pa_format-sim-karti",
+        "label": "Формат SIM-карти"
+    },
+    {
+        "taxonomy": "pa_frontalnii-spalakh",
+        "label": "Фронтальний спалах"
+    },
+    {
+        "taxonomy": "pa_grafichnii-protsesor",
+        "label": "Графічний процесор"
+    },
+    {
+        "taxonomy": "pa_iaskravist",
+        "label": "Яскравість"
+    },
+    {
+        "taxonomy": "pa_igrovi-tekhnologii",
+        "label": "Ігрові технології"
+    },
+    {
+        "taxonomy": "pa_inshi-poverkhni-druku",
+        "label": "Інші поверхні друку"
+    },
+    {
+        "taxonomy": "pa_interfeis-m-2",
+        "label": "Інтерфейс М.2"
+    },
+    {
+        "taxonomy": "pa_interfeisi",
+        "label": "Інтерфейси"
+    },
+    {
+        "taxonomy": "pa_kabel",
+        "label": "Кабель"
+    },
+    {
+        "taxonomy": "pa_kardrider",
+        "label": "Кардридер"
+    },
+    {
+        "taxonomy": "pa_kilkist",
+        "label": "Кількість"
+    },
+    {
+        "taxonomy": "pa_kilkist-koloriv",
+        "label": "Кількість кольорів"
+    },
+    {
+        "taxonomy": "pa_kilkist-portiv",
+        "label": "Кількість портів"
+    },
+    {
+        "taxonomy": "pa_kilkist-vidsikiv-2-5-3-5",
+        "label": "Кількість відсіків 2.5\"\/ 3.5\""
+    },
+    {
+        "taxonomy": "pa_kilkist-vidsikiv-3-5",
+        "label": "Кількість відсіків 3.5\""
+    },
+    {
+        "taxonomy": "pa_kilkist-vidsikiv-5-25",
+        "label": "Кількість відсіків 5.25\""
+    },
+    {
+        "taxonomy": "pa_kilkist-zaimanikh-slotiv",
+        "label": "Кількість займаних слотів"
+    },
+    {
+        "taxonomy": "pa_kolir",
+        "label": "Колір"
+    },
+    {
+        "taxonomy": "pa_kombinovanii-slot",
+        "label": "Комбінований слот"
+    },
+    {
+        "taxonomy": "pa_konsolnii-port",
+        "label": "Консольний порт"
+    },
+    {
+        "taxonomy": "pa_konstruktsiia-anten",
+        "label": "Конструкція антен"
+    },
+    {
+        "taxonomy": "pa_kontrastnist",
+        "label": "Контрастність"
+    },
+    {
+        "taxonomy": "pa_kontroler",
+        "label": "Контролер"
+    },
+    {
+        "taxonomy": "pa_kontsentrator-usb",
+        "label": "Концентратор USB"
+    },
+    {
+        "taxonomy": "pa_korpus",
+        "label": "Корпус"
+    },
+    {
+        "taxonomy": "pa_kut-ogliadu",
+        "label": "Кут огляду"
+    },
+    {
+        "taxonomy": "pa_lte-ant-ext",
+        "label": "Можливість підключення зовнішніх LTE антен"
+    },
+    {
+        "taxonomy": "pa_maksimalna-potuzhnist",
+        "label": "Максимальна потужність"
+    },
+    {
+        "taxonomy": "pa_maksimalna-visota-kulera-cpu",
+        "label": "Максимальна висота кулера CPU"
+    },
+    {
+        "taxonomy": "pa_material-korpusu",
+        "label": "Матеріал корпусу"
+    },
+    {
+        "taxonomy": "pa_material-radiatora",
+        "label": "Матеріал радіатора"
+    },
+    {
+        "taxonomy": "pa_max-dovzh-vk",
+        "label": "Максимальна довжина відеокарти"
+    },
+    {
+        "taxonomy": "pa_max-monitors",
+        "label": "Кількість підтримуємих моніторів"
+    },
+    {
+        "taxonomy": "pa_max-sd-size",
+        "label": "Максимальний обсяг підтримуваної SD-карти"
+    },
+    {
+        "taxonomy": "pa_max-tdp",
+        "label": "Максимальний TDP (для ЦП і відеокарт)"
+    },
+    {
+        "taxonomy": "pa_mb-form-factor",
+        "label": "Форм-фактор материнської плати"
+    },
+    {
+        "taxonomy": "pa_merezhevii-adapter-lan",
+        "label": "Мережевий адаптер (LAN)"
+    },
+    {
+        "taxonomy": "pa_micro-usb",
+        "label": "micro USB"
+    },
+    {
+        "taxonomy": "pa_mikrofon",
+        "label": "Мікрофон"
+    },
+    {
+        "taxonomy": "pa_modulne-pidkliuchennia",
+        "label": "Модульне підключення"
+    },
+    {
+        "taxonomy": "pa_monitor-res",
+        "label": "Для моніторів з підтримкою роздільної здатності"
+    },
+    {
+        "taxonomy": "pa_monthly-volume",
+        "label": "Рекомендована кількість сторінок на місяць"
+    },
+    {
+        "taxonomy": "pa_mozhlivist-montazhu-u-stiiku",
+        "label": "Можливість монтажу у стійку"
+    },
+    {
+        "taxonomy": "pa_navigatsiina-sistema",
+        "label": "Навігаційна система"
+    },
+    {
+        "taxonomy": "pa_ob-iem-masa",
+        "label": "Об'єм\/маса"
+    },
+    {
+        "taxonomy": "pa_ob-iem-pam-iati",
+        "label": "Об'єм пам'яті"
+    },
+    {
+        "taxonomy": "pa_obsiag-druku-na-misiats",
+        "label": "Обсяг друку на місяць"
+    },
+    {
+        "taxonomy": "pa_obsiag-hdd",
+        "label": "Обсяг HDD"
+    },
+    {
+        "taxonomy": "pa_obsiag-ssd",
+        "label": "Обсяг SSD"
+    },
+    {
+        "taxonomy": "pa_operativna-pam-iat",
+        "label": "Оперативна пам'ять"
+    },
+    {
+        "taxonomy": "pa_operatsiina-sistema",
+        "label": "Операційна система"
+    },
+    {
+        "taxonomy": "pa_optichnii-privid",
+        "label": "Оптичний привід"
+    },
+    {
+        "taxonomy": "pa_oriientatsiia",
+        "label": "Орієнтація"
+    },
+    {
+        "taxonomy": "pa_pidsvichuvannia",
+        "label": "Підсвічування"
+    },
+    {
+        "taxonomy": "pa_pidsvichuvannia-klavish",
+        "label": "Підсвічування клавіш"
+    },
+    {
+        "taxonomy": "pa_pidtrimka-snbch",
+        "label": "Підтримка СНБЧ"
+    },
+    {
+        "taxonomy": "pa_pilovii-filtr",
+        "label": "Пиловий фільтр"
+    },
+    {
+        "taxonomy": "pa_ploshcha-pokrittia",
+        "label": "Площа покриття"
+    },
+    {
+        "taxonomy": "pa_pokrittia-ekranu",
+        "label": "Покриття екрану"
+    },
+    {
+        "taxonomy": "pa_porti-keruvannia",
+        "label": "Порти керування"
+    },
+    {
+        "taxonomy": "pa_potuzhnist-audiosistemi",
+        "label": "Потужність аудіосистеми"
+    },
+    {
+        "taxonomy": "pa_potuzhnist-bloku-zhivlennia",
+        "label": "Потужність блоку живлення"
+    },
+    {
+        "taxonomy": "pa_potuzhnist-zariadzhannia",
+        "label": "Потужність заряджання"
+    },
+    {
+        "taxonomy": "pa_poverkhnia-ekranu",
+        "label": "Поверхня екрану"
+    },
+    {
+        "taxonomy": "pa_povitrianii-potik",
+        "label": "Повітряний потік"
+    },
+    {
+        "taxonomy": "pa_povorotnii-ekran-pivot",
+        "label": "Поворотний екран (Pivot)"
+    },
+    {
+        "taxonomy": "pa_power-active",
+        "label": "Споживана потужність (в роботі)"
+    },
+    {
+        "taxonomy": "pa_prioritezatsiia-trafiku-qos",
+        "label": "Пріоритезація трафіку (QoS)"
+    },
+    {
+        "taxonomy": "pa_priznachennia-routera",
+        "label": "Призначення роутера"
+    },
+    {
+        "taxonomy": "pa_protsesor",
+        "label": "Процесор"
+    },
+    {
+        "taxonomy": "pa_psu-location",
+        "label": "Розташування блоку живлення"
+    },
+    {
+        "taxonomy": "pa_psu-recommended",
+        "label": "Рекомендована потужність блоку живлення"
+    },
+    {
+        "taxonomy": "pa_radius-dii",
+        "label": "Радіус дії"
+    },
+    {
+        "taxonomy": "pa_reguliuvannia-obertiv",
+        "label": "Регулювання обертів"
+    },
+    {
+        "taxonomy": "pa_reguliuvannia-po-visoti",
+        "label": "Регулювання по висоті"
+    },
+    {
+        "taxonomy": "pa_rezhim-roboti-pristroiu",
+        "label": "Режим роботи пристрою"
+    },
+    {
+        "taxonomy": "pa_rgb-header",
+        "label": "Роз'єм управління підсвічуванням"
+    },
+    {
+        "taxonomy": "pa_riven-shumu",
+        "label": "Рівень шуму"
+    },
+    {
+        "taxonomy": "pa_riven-upravlinnia",
+        "label": "Рівень управління"
+    },
+    {
+        "taxonomy": "pa_rozdilna-zdatnist",
+        "label": "Роздільна здатність"
+    },
+    {
+        "taxonomy": "pa_rozdilna-zdatnist-druku",
+        "label": "Роздільна здатність друку"
+    },
+    {
+        "taxonomy": "pa_rozdilna-zdatnist-sensora",
+        "label": "Роздільна здатність сенсора"
+    },
+    {
+        "taxonomy": "pa_rozkladka",
+        "label": "Розкладка"
+    },
+    {
+        "taxonomy": "pa_roztashuvannia-portiv",
+        "label": "Розташування портів"
+    },
+    {
+        "taxonomy": "pa_scan-resolution",
+        "label": "Роздільна здатність сканера оптична"
+    },
+    {
+        "taxonomy": "pa_scan-scale",
+        "label": "Зміна масштабу при скануванні"
+    },
+    {
+        "taxonomy": "pa_sd-slot",
+        "label": "Окремий слот для карти пам'яті"
+    },
+    {
+        "taxonomy": "pa_sensornii-ekran",
+        "label": "Сенсорний екран"
+    },
+    {
+        "taxonomy": "pa_shchilnist-paperu",
+        "label": "Щільність паперу"
+    },
+    {
+        "taxonomy": "pa_shifruvannia-wi-fi",
+        "label": "Шифрування Wi-Fi"
+    },
+    {
+        "taxonomy": "pa_shina-pam-iati",
+        "label": "Шина пам'яті"
+    },
+    {
+        "taxonomy": "pa_shvidka-zariadka",
+        "label": "Швидка зарядка"
+    },
+    {
+        "taxonomy": "pa_shvidkist-kolorovogo-druku",
+        "label": "Швидкість кольорового друку"
+    },
+    {
+        "taxonomy": "pa_shvidkist-kopiiuvannia",
+        "label": "Швидкість копіювання"
+    },
+    {
+        "taxonomy": "pa_shvidkist-portiv-lan",
+        "label": "Швидкість портів LAN"
+    },
+    {
+        "taxonomy": "pa_shvidkist-portiv-sfp-sfp",
+        "label": "Швидкість портів SFP\/SFP+"
+    },
+    {
+        "taxonomy": "pa_shvidkist-skanuvannia",
+        "label": "Швидкість  сканування"
+    },
+    {
+        "taxonomy": "pa_shvidkist-wi-fi",
+        "label": "Швидкість Wi-Fi"
+    },
+    {
+        "taxonomy": "pa_shvidkist-zapisu",
+        "label": "Швидкість запису"
+    },
+    {
+        "taxonomy": "pa_shvidkist-zchituvannia",
+        "label": "Швидкість зчитування"
+    },
+    {
+        "taxonomy": "pa_sitka-mesh",
+        "label": "Сітка (Mesh)"
+    },
+    {
+        "taxonomy": "pa_sloti-kart-rozshirennia",
+        "label": "Слоти карт розширення"
+    },
+    {
+        "taxonomy": "pa_soket",
+        "label": "Сокет"
+    },
+    {
+        "taxonomy": "pa_spalakh-osnovnoi-kameri",
+        "label": "Спалах основної камери"
+    },
+    {
+        "taxonomy": "pa_spivvidnoshennia-storin",
+        "label": "Співвідношення сторін"
+    },
+    {
+        "taxonomy": "pa_standart-80-plus",
+        "label": "Стандарт 80 Plus"
+    },
+    {
+        "taxonomy": "pa_standart-pam-iati",
+        "label": "Стандарт пам'яті"
+    },
+    {
+        "taxonomy": "pa_standart-wi-fi",
+        "label": "Стандарт Wi-Fi"
+    },
+    {
+        "taxonomy": "pa_standart-zv-iazku",
+        "label": "Стандарт зв'язку"
+    },
+    {
+        "taxonomy": "pa_stekuvannia",
+        "label": "Стекування"
+    },
+    {
+        "taxonomy": "pa_stupin-zakhistu",
+        "label": "Ступінь захисту"
+    },
+    {
+        "taxonomy": "pa_sumisna-model",
+        "label": "Сумісна модель"
+    },
+    {
+        "taxonomy": "pa_sumisni-kartridzhi",
+        "label": "Сумісні картриджі"
+    },
+    {
+        "taxonomy": "pa_sumisnii-brend",
+        "label": "Сумісний бренд"
+    },
+    {
+        "taxonomy": "pa_sumisnist",
+        "label": "Сумісність"
+    },
+    {
+        "taxonomy": "pa_sumisnist-z-os",
+        "label": "Сумісність з ОС"
+    },
+    {
+        "taxonomy": "pa_tekhnologii-pidsvichuvannia",
+        "label": "Технології підсвічування"
+    },
+    {
+        "taxonomy": "pa_tekhnologii-zakhistu",
+        "label": "Технології захисту"
+    },
+    {
+        "taxonomy": "pa_tekhnologii-zariadzhannia",
+        "label": "Технології заряджання"
+    },
+    {
+        "taxonomy": "pa_tekhnologiia-druku",
+        "label": "Технологія друку"
+    },
+    {
+        "taxonomy": "pa_tekhnologiia-sensora",
+        "label": "Технологія сенсора"
+    },
+    {
+        "taxonomy": "pa_tip-anteni",
+        "label": "Тип антени"
+    },
+    {
+        "taxonomy": "pa_tip-batarei",
+        "label": "Тип та кількість батарейок \/ акумулятора"
+    },
+    {
+        "taxonomy": "pa_tip-keikapiv",
+        "label": "Тип кейкапів"
+    },
+    {
+        "taxonomy": "pa_tip-klavish",
+        "label": "Тип клавіш"
+    },
+    {
+        "taxonomy": "pa_tip-mishi",
+        "label": "Тип миші"
+    },
+    {
+        "taxonomy": "pa_tip-montazhu",
+        "label": "Тип монтажу"
+    },
+    {
+        "taxonomy": "pa_tip-nakopichuvacha",
+        "label": "Тип накопичувача"
+    },
+    {
+        "taxonomy": "pa_tip-operativnoi-pam-iati",
+        "label": "Тип оперативної пам'яті"
+    },
+    {
+        "taxonomy": "pa_tip-pam-iati",
+        "label": "Тип пам'яті"
+    },
+    {
+        "taxonomy": "pa_tip-peremikachiv",
+        "label": "Тип перемикачів"
+    },
+    {
+        "taxonomy": "pa_tip-pidshipnika",
+        "label": "Тип підшипника"
+    },
+    {
+        "taxonomy": "pa_tip-pristroiu",
+        "label": "Тип пристрою"
+    },
+    {
+        "taxonomy": "pa_tip-roz-iemu-anteni",
+        "label": "Тип роз'єму антени"
+    },
+    {
+        "taxonomy": "pa_tip-sensora",
+        "label": "Тип сенсора"
+    },
+    {
+        "taxonomy": "pa_tip-skanera",
+        "label": "Тип сканера"
+    },
+    {
+        "taxonomy": "pa_tip-videokarti",
+        "label": "Тип відеокарти"
+    },
+    {
+        "taxonomy": "pa_tip-zhivlennia",
+        "label": "Тип живлення"
+    },
+    {
+        "taxonomy": "pa_tip-zovnishnoi-anteni",
+        "label": "Тип зовнішньої антени"
+    },
+    {
+        "taxonomy": "pa_tisk",
+        "label": "Тиск"
+    },
+    {
+        "taxonomy": "pa_tsifrovii-blok",
+        "label": "Цифровий блок"
+    },
+    {
+        "taxonomy": "pa_udarostiikist",
+        "label": "Ударостійкість"
+    },
+    {
+        "taxonomy": "pa_vbudovana-audiosistema",
+        "label": "Вбудована аудіосистема"
+    },
+    {
+        "taxonomy": "pa_vbudovanii-sbpch",
+        "label": "Вбудований СБПЧ"
+    },
+    {
+        "taxonomy": "pa_veb-kamera",
+        "label": "Веб-камера"
+    },
+    {
+        "taxonomy": "pa_vesa",
+        "label": "VESA"
+    },
+    {
+        "taxonomy": "pa_vga-d-sub",
+        "label": "VGA (D-Sub)"
+    },
+    {
+        "taxonomy": "pa_vidbitok-paltsia",
+        "label": "Ідентифікація відбитка пальця"
+    },
+    {
+        "taxonomy": "pa_vignutii-ekran",
+        "label": "Вигнутий екран"
+    },
+    {
+        "taxonomy": "pa_vikhidna-potuzhnist",
+        "label": "Вихідна потужність"
+    },
+    {
+        "taxonomy": "pa_virobnik-videokarti",
+        "label": "Виробник відеокарти"
+    },
+    {
+        "taxonomy": "pa_vnutrishnia-pam-iat",
+        "label": "Внутрішня пам'ять"
+    },
+    {
+        "taxonomy": "pa_wan-port",
+        "label": "WAN-порт"
+    },
+    {
+        "taxonomy": "pa_zakhist-parolem",
+        "label": "Захист паролем"
+    },
+    {
+        "taxonomy": "pa_zakhist-vid-perezapisu",
+        "label": "Захист від перезапису"
+    },
+    {
+        "taxonomy": "pa_zhivlennia-vid-akumuliatora",
+        "label": "Живлення від акумулятора"
+    },
+    {
+        "taxonomy": "pa_гарантія",
+        "label": "Гарантія"
+    },
+    {
+        "taxonomy": "pa_состояние",
+        "label": "Стан"
+    },
+    {
+        "taxonomy": "pa_тип-конектора-1",
+        "label": "Тип конектора 1"
+    },
+    {
+        "taxonomy": "pa_тип-конектора-2",
+        "label": "Тип конектора 2"
+    }
+]
