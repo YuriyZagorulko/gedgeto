@@ -51,11 +51,13 @@ class SettingsPage {
 
 		?>
 
+		<?php $this->render_search_form(); ?>
+
 		<form id="wbc-options" method="POST" action="options.php">
 			<?php
 			settings_fields( 'wbc_pro_group' );
 			do_settings_sections( 'wbc-pro' );
-			// Preserve pagination and search.
+			// Preserve pagination and search on save.
 			$this->render_pagination_fields( $current_page, $search_query );
 			?>
 
@@ -68,8 +70,6 @@ class SettingsPage {
 				<p class="description">
 					<?php echo esc_html( __( 'These filters are displayed only for the selected product category.', 'woof-by-category-pro' ) ); ?>
 				</p>
-
-				<?php $this->render_search_form(); ?>
 
 				<?php $this->render_summary( $total, $current_page, self::PER_PAGE ); ?>
 
@@ -125,7 +125,7 @@ class SettingsPage {
 		$search_query = $this->get_search_query();
 		$current_page = $this->get_current_page();
 		?>
-		<form method="GET" action="">
+		<form method="GET" action="options-general.php">
 			<input type="hidden" name="page" value="wbc-pro">
 			<input type="hidden" name="tab" value="settings">
 			<?php if ( $current_page > 1 ) : ?>
@@ -420,9 +420,9 @@ class SettingsPage {
 	 * @return string Search query.
 	 */
 	private function get_search_query(): string {
-		$query = filter_input( INPUT_GET, 's', FILTER_UNSAFE_RAW );
+		$query = isset( $_GET['s'] ) ? sanitize_text_field( wp_unslash( $_GET['s'] ) ) : '';
 
-		return $query ? sanitize_text_field( wp_unslash( $query ) ) : '';
+		return $query;
 	}
 
 	/**
