@@ -64,7 +64,7 @@ class ImportExport {
 	 *     message: string,
 	 *     details?: array,
 	 *     errors?: array
-	 * }
+	 *     }
 	 */
 	public function handle_import(): array {
 		$this->errors                  = [];
@@ -132,8 +132,26 @@ class ImportExport {
 			];
 		}
 
+		// Validate configuration version using the version manager.
+		$version_manager = new ConfigurationVersionManager( $this->main );
+		$version_result  = $version_manager->validate_version( $data );
+
+		if ( is_wp_error( $version_result ) ) {
+			return [
+				'success' => false,
+				'message' => $version_result->get_error_message(),
+				'errors'  => $this->errors,
+			];
+		}
+
+		// Get the configuration version.
+		$version = $version_manager->extract_version( $data );
+
+		// Normalize to current version.
+		$normalized_data = $version_manager->normalize_configuration( $data, $version );
+
 		// Normalise data: handle both old format (flat categories) and new format (with global_filters).
-		$data_without_global = $this->normalise_import_format( $data );
+		$data_without_global = $this->normalise_import_format( $normalized_data );
 		if ( null === $data_without_global ) {
 			return [
 				'success' => false,
@@ -665,6 +683,10 @@ class ImportExport {
 		// Convert internal format to export format.
 		$export_data = $this->convert_to_export_format( $settings );
 
+		// Wrap with version metadata.
+		$version_manager = new ConfigurationVersionManager( $this->main );
+		$export_data     = $version_manager->wrap_export_with_metadata( $export_data );
+
 		// Send JSON file.
 		$filename = 'category_filters_export_' . gmdate( 'Y-m-d' ) . '.json';
 
@@ -809,12 +831,12 @@ class ImportExport {
 			<?php endif; ?>
 		<?php endif; ?>
 
-		<div class="wbc-ie-columns">
-			<div class="wbc-ie-col wbc-ie-col-import">
-				<div class="wbc-ie-card">
-					<h3><?php echo esc_html( __( 'Import Configuration', 'woof-by-category-pro' ) ); ?></h3>
+		<div class="wbc-ie-section">
+			<div class="postbox">
+				<h2><?php echo esc_html( __( 'Import Configuration', 'woof-by-category-pro' ) ); ?></h2>
+				<div class="inside">
 					<p class="description">
-						<?php echo esc_html( __( 'Upload a JSON configuration file to replace the current category filter settings. The configuration will be validated before any changes are applied.', 'woof-by-category-pro' ) ); ?>
+						<?php echo esc_html( __( 'Upload a category_filters.json configuration file.', 'woof-by-category-pro' ) ); ?>
 					</p>
 
 					<form method="POST" action="" enctype="multipart/form-data">
@@ -829,38 +851,27 @@ class ImportExport {
 								</td>
 							</tr>
 						</table>
-						<?php submit_button( __( 'Import', 'woof-by-category-pro' ), 'primary', 'wbc_import_submit' ); ?>
+						<p class="submit">
+							<?php submit_button( __( 'Import', 'woof-by-category-pro' ), 'primary', 'wbc_import_submit', false ); ?>
+							<a href="<?php echo esc_url( wp_nonce_url( add_query_arg( 'wbc_action', 'download_example' ), 'wbc_example_action', 'wbc_example_nonce' ) ); ?>" class="button">
+								<?php echo esc_html( __( 'Download Example JSON', 'woof-by-category-pro' ) ); ?>
+							</a>
+						</p>
 					</form>
 				</div>
-
-				<div class="wbc-ie-card">
-					<h3><?php echo esc_html( __( 'Expected JSON Format', 'woof-by-category-pro' ) ); ?></h3>
-					<p class="description">
-						<?php echo esc_html( __( 'The JSON file must have the following structure. Each key is a category slug, and the value is an object with "category_name", "parent", and "filters" properties.', 'woof-by-category-pro' ) ); ?>
-					</p>
-					<pre class="wbc-json-example"><?php
-					$example_file = constant( 'WBC_PRO_PATH' ) . '/examples/category_filters.example.json';
-					if ( file_exists( $example_file ) ) {
-						echo esc_html( file_get_contents( $example_file ) );
-					}
-					?></pre>
-					<p>
-						<a href="<?php echo esc_url( wp_nonce_url( add_query_arg( 'wbc_action', 'download_example' ), 'wbc_example_action', 'wbc_example_nonce' ) ); ?>" class="button">
-							<?php echo esc_html( __( 'Download Example JSON', 'woof-by-category-pro' ) ); ?>
-						</a>
-					</p>
-				</div>
 			</div>
+		</div>
 
-			<div class="wbc-ie-col wbc-ie-col-export">
-				<div class="wbc-ie-card">
-					<h3><?php echo esc_html( __( 'Export Configuration', 'woof-by-category-pro' ) ); ?></h3>
+		<div class="wbc-ie-section">
+			<div class="postbox">
+				<h2><?php echo esc_html( __( 'Export Configuration', 'woof-by-category-pro' ) ); ?></h2>
+				<div class="inside">
 					<p class="description">
-						<?php echo esc_html( __( 'Download the current category filter configuration as a JSON file. The exported file can be used to restore the configuration later or on another site.', 'woof-by-category-pro' ) ); ?>
+						<?php echo esc_html( __( 'Download the current configuration as a JSON file.', 'woof-by-category-pro' ) ); ?>
 					</p>
-					<p>
+					<p class="submit">
 						<a href="<?php echo esc_url( wp_nonce_url( add_query_arg( 'wbc_action', 'export' ), 'wbc_export_action', 'wbc_export_nonce' ) ); ?>" class="button button-primary">
-							<?php echo esc_html( __( 'Export Configuration', 'woof-by-category-pro' ) ); ?>
+							<?php echo esc_html( __( 'Export JSON', 'woof-by-category-pro' ) ); ?>
 						</a>
 					</p>
 				</div>

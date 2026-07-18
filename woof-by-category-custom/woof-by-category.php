@@ -86,6 +86,7 @@ const WBC_PRO_FILE = __FILE__;
 require_once WBC_PRO_PATH . '/src/php/Main.php';
 require_once WBC_PRO_PATH . '/src/php/Settings.php';
 require_once WBC_PRO_PATH . '/src/php/ImportExport.php';
+require_once WBC_PRO_PATH . '/src/php/ConfigurationVersionManager.php';
 
 /**
  * Get main class instance.

@@ -51,27 +51,27 @@ class SettingsPage {
 
 		?>
 
-		<?php $this->render_global_filters_section( $woof_filters ); ?>
+		<form id="wbc-options" method="POST" action="options.php">
+			<?php
+			settings_fields( 'wbc_pro_group' );
+			do_settings_sections( 'wbc-pro' );
+			// Preserve pagination and search.
+			$this->render_pagination_fields( $current_page, $search_query );
+			?>
 
-		<hr class="wbc-section-separator">
+			<?php $this->render_global_filters_section( $woof_filters ); ?>
 
-		<div class="wbc-category-section">
-			<h3><?php echo esc_html( __( 'Category-specific Filters', 'woof-by-category-pro' ) ); ?></h3>
-			<p class="description">
-				<?php echo esc_html( __( 'These filters are displayed only for the selected product category.', 'woof-by-category-pro' ) ); ?>
-			</p>
+			<hr class="wbc-section-separator">
 
-			<?php $this->render_search_form(); ?>
+			<div class="wbc-category-section">
+				<h3><?php echo esc_html( __( 'Category-specific Filters', 'woof-by-category-pro' ) ); ?></h3>
+				<p class="description">
+					<?php echo esc_html( __( 'These filters are displayed only for the selected product category.', 'woof-by-category-pro' ) ); ?>
+				</p>
 
-			<?php $this->render_summary( $total, $current_page, self::PER_PAGE ); ?>
+				<?php $this->render_search_form(); ?>
 
-			<form id="wbc-options" method="POST" action="options.php">
-				<?php
-				settings_fields( 'wbc_pro_group' );
-				do_settings_sections( 'wbc-pro' );
-				// Preserve pagination and search.
-				$this->render_pagination_fields( $current_page, $search_query );
-				?>
+				<?php $this->render_summary( $total, $current_page, self::PER_PAGE ); ?>
 
 				<table class="form-table" id="wbc-settings-table">
 					<thead>
@@ -89,8 +89,8 @@ class SettingsPage {
 				$this->render_pagination_controls( $total, $current_page, self::PER_PAGE, $search_query );
 				submit_button( __( 'Save Settings', 'woof-by-category-pro' ) );
 				?>
-			</form>
-		</div>
+			</div>
+		</form>
 		<?php
 	}
 

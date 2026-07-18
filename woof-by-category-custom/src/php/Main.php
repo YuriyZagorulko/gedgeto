@@ -232,7 +232,7 @@ class Main {
 			$this->add_option_filters();
 		}
 
-		return $old_value;
+		return $value;
 	}
 
 	/**
@@ -857,6 +857,12 @@ class Main {
 
 		// Save global filters when submitted as part of the settings form.
 		add_action( 'admin_init', [ $this, 'save_global_filters_from_form' ], 20 );
+
+		// Invalidate category-filters cache immediately after settings are saved.
+		add_action(
+			'updated_option_' . self::OPTION_NAME,
+			[ $this, 'invalidate_cache_after_save' ]
+		);
 	}
 
 	/**
@@ -889,6 +895,10 @@ class Main {
 	/**
 	 * Merge submitted settings with existing to preserve all categories across pagination.
 	 *
+	 * For every category included in the submitted form: the submitted category
+	 * completely replaces the previously stored version. For every category not
+	 * submitted (for example because of pagination): the previous version is kept.
+	 *
 	 * @param mixed $new_value The new, unserialized option value.
 	 * @param mixed $old_value The old option value.
 	 *
@@ -902,30 +912,40 @@ class Main {
 		// Ensure old_value is an array.
 		$old_value = is_array( $old_value ) ? $old_value : [];
 
-		// Index old settings by category slug for fast lookup.
-		$old_indexed = [];
-		foreach ( $old_value as $group ) {
-			if ( isset( $group['category'] ) ) {
-				$old_indexed[ $group['category'] ] = $group;
+		// Build a lookup of submitted category entries keyed by category slug.
+		$submitted = [];
+		foreach ( $new_value as $group ) {
+			$category = $group['category'] ?? '';
+
+			if ( '' === $category ) {
+				continue;
 			}
+
+			// The submitted group is the complete truth for this category:
+			// if filters was not sent, it means the category has zero selected filters.
+			if ( ! isset( $group['filters'] ) ) {
+				$group['filters'] = [];
+			}
+
+			$submitted[ $category ] = $group;
 		}
 
-		// Update with submitted values, keeping existing values for non-submitted categories.
-		foreach ( $new_value as $group ) {
-			if ( isset( $group['category'] ) ) {
-				$category = $group['category'];
+		// Start with submitted categories (they are the source of truth).
+		$merged = $submitted;
 
-				// Skip empty category entries (except Shop Page).
-				if ( '' === $category || ( ! isset( $group['filters'] ) && '/' !== $category ) ) {
-					continue;
-				}
+		// Fold in old categories that were NOT submitted (survived across pagination).
+		foreach ( $old_value as $group ) {
+			$category = $group['category'] ?? '';
 
-				$old_indexed[ $category ] = $group;
+			if ( '' === $category || isset( $group['category'], $submitted[ $category ] ) ) {
+				continue;
 			}
+
+			$merged[ $category ] = $group;
 		}
 
 		// Return re-indexed array.
-		return array_values( $old_indexed );
+		return array_values( $merged );
 	}
 
 	/**
@@ -1119,6 +1139,15 @@ class Main {
 	public function set_global_filters( array $filters ): void {
 		$filters = array_values( array_unique( $filters ) );
 		update_option( self::GLOBAL_FILTERS_OPTION_NAME, $filters, false );
+	}
+
+	/**
+	 * Invalidate plugin caches after category settings have been saved.
+	 */
+	public function invalidate_cache_after_save(): void {
+		wp_cache_delete( __METHOD__, self::CACHE_GROUP );
+		wp_cache_delete( 'get_category_filters', self::CACHE_GROUP );
+		wp_cache_flush_group( self::CACHE_GROUP );
 	}
 
 	/**

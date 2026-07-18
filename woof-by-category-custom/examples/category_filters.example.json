@@ -1,4 +1,7 @@
 {
+    "version": 1,
+    "plugin": "WOOF by Category Pro",
+    "exported_at": "2026-07-18T10:02:00Z",
     "global_filters": [
         "product_cat",
         "price"

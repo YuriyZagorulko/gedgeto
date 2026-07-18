@@ -61,55 +61,15 @@
 }
 
 /* Import / Export tab styles */
-.wbc-ie-columns {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 24px;
+.wbc-ie-section {
 	margin-top: 16px;
 }
 
-.wbc-ie-col {
-	flex: 1;
-	min-width: 320px;
+.wbc-ie-section .postbox{
+	padding: 10px;
 }
-
-.wbc-ie-col-import {
-	flex: 2;
-}
-
-.wbc-ie-col-export {
-	flex: 1;
-}
-
-.wbc-ie-card {
-	background: #fff;
-	border: 1px solid #c3c4c7;
-	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
-	padding: 16px 20px;
-	margin-bottom: 20px;
-}
-
-.wbc-ie-card h3 {
+.wbc-ie-section:first-child {
 	margin-top: 0;
-	padding-bottom: 8px;
-	border-bottom: 1px solid #eee;
-}
-
-.wbc-ie-card .form-table th {
-	width: 120px;
-}
-
-.wbc-json-example {
-	background: #f0f0f1;
-	border: 1px solid #c3c4c7;
-	padding: 12px;
-	overflow-x: auto;
-	font-size: 13px;
-	line-height: 1.4;
-	max-height: 300px;
-	overflow-y: auto;
-	white-space: pre;
-	tab-size: 4;
 }
 
 /* Settings tab - preserve existing layout */
