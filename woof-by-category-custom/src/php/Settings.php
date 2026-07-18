@@ -287,7 +287,7 @@ class SettingsPage {
 	}
 
 	/**
-	 * Render category rows recursively.
+	 * Render category rows.
 	 *
 	 * @param WP_Term[] $categories   Categories.
 	 * @param array     $woof_filters  WOOF filters [tax => label].
@@ -311,57 +311,36 @@ class SettingsPage {
 		<?php
 
 		if ( ! empty( $categories ) ) {
-			$start_index = $base_index + 1;
-			$this->render_category_tree( $categories, $woof_filters, $settings, 0, $start_index );
-		}
-	}
+			$row_index = $base_index + 1;
+			foreach ( $categories as $category ) {
+				if ( ! $category instanceof WP_Term ) {
+					continue;
+				}
 
-	/**
-	 * Render category tree.
-	 *
-	 * @param WP_Term[] $categories   Categories.
-	 * @param array     $woof_filters  WOOF filters.
-	 * @param array     $settings      Current settings.
-	 * @param int       $depth         Current depth.
-	 * @param int       $row_index     Row index.
-	 */
-	private function render_category_tree( array $categories, array $woof_filters, array $settings, int $depth, int $row_index ): int {
-		foreach ( $categories as $category ) {
-			if ( ! $category instanceof WP_Term ) {
-				continue;
-			}
-
-			$indent = str_repeat( '&nbsp;&nbsp;&nbsp;&nbsp;', $depth );
-			?>
-			<tr class="wbc-category-row">
-				<td>
-					<?php echo $indent; ?>
-					<strong><?php echo esc_html( $category->name ); ?></strong>
-					<input type="hidden" name="woof_by_category_settings[<?php echo esc_attr( $row_index ); ?>][category]" value="<?php echo esc_attr( $category->slug ); ?>">
-				</td>
-				<td>
-					<?php $this->render_tom_select( $row_index, $woof_filters, $settings, $category->slug ); ?>
-				</td>
-			</tr>
-			<?php
-			$children = get_terms(
-				[
-					'taxonomy'     => 'product_cat',
-					'parent'       => $category->term_id,
-					'hide_empty'   => false,
-					'orderby'      => 'name',
-					'hierarchical' => false,
-				]
-			);
-
-			if ( ! is_wp_error( $children ) && ! empty( $children ) ) {
-				$row_index = $this->render_category_tree( $children, $woof_filters, $settings, $depth + 1, $row_index + 1 );
-			} else {
-				++$row_index;
+				// Calculate depth for indentation if not searching.
+				$depth  = 0;
+				$parent = $category->parent;
+				while ( $parent ) {
+					$depth++;
+					$term   = get_term( $parent, 'product_cat' );
+					$parent = ( $term && ! is_wp_error( $term ) ) ? $term->parent : 0;
+				}
+				$indent = str_repeat( '&nbsp;&nbsp;&nbsp;&nbsp;', $depth );
+				?>
+				<tr class="wbc-category-row">
+					<td>
+						<?php echo $indent; ?>
+						<strong><?php echo esc_html( $category->name ); ?></strong>
+						<input type="hidden" name="woof_by_category_settings[<?php echo esc_attr( $row_index ); ?>][category]" value="<?php echo esc_attr( $category->slug ); ?>">
+					</td>
+					<td>
+						<?php $this->render_tom_select( $row_index, $woof_filters, $settings, $category->slug ); ?>
+					</td>
+				</tr>
+				<?php
+				$row_index++;
 			}
 		}
-
-		return $row_index;
 	}
 
 	/**
@@ -561,8 +540,9 @@ class SettingsPage {
 		return <<<JS
 jQuery(document).ready(function($) {
 	if (typeof TomSelect !== 'undefined') {
+		var tomSelects = [];
 		$('.wbc-tom-select').each(function() {
-			new TomSelect(this, {
+			var ts = new TomSelect(this, {
 				plugins: ['remove_button'],
 				searchField: 'text',
 				search: true,
@@ -576,6 +556,14 @@ jQuery(document).ready(function($) {
 						return '<div>' + escape(data.text) + '</div>';
 					}
 				}
+			});
+			tomSelects.push(ts);
+		});
+
+		// Ensure all TomSelect instances sync to underlying select on form submit.
+		$('#wbc-options').on('submit', function() {
+			tomSelects.forEach(function(ts) {
+				ts.sync();
 			});
 		});
 	}

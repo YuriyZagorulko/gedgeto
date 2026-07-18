@@ -863,6 +863,12 @@ class Main {
 			'updated_option_' . self::OPTION_NAME,
 			[ $this, 'invalidate_cache_after_save' ]
 		);
+
+		// Invalidate category-filters cache immediately after global filters are saved.
+		add_action(
+			'updated_option_' . self::GLOBAL_FILTERS_OPTION_NAME,
+			[ $this, 'invalidate_cache_after_global_save' ]
+		);
 	}
 
 	/**
@@ -905,6 +911,9 @@ class Main {
 	 * @return array Merged settings.
 	 */
 	public function merge_category_settings( $new_value, $old_value ) {
+		// TEMP DEBUG: Log the submitted payload.
+		error_log( 'WBC DEBUG merge_category_settings - new_value (POST): ' . print_r( $new_value, true ) );
+
 		if ( ! is_array( $new_value ) ) {
 			return $new_value;
 		}
@@ -1148,6 +1157,13 @@ class Main {
 		wp_cache_delete( __METHOD__, self::CACHE_GROUP );
 		wp_cache_delete( 'get_category_filters', self::CACHE_GROUP );
 		wp_cache_flush_group( self::CACHE_GROUP );
+	}
+
+	/**
+	 * Invalidate category-filters cache immediately after global filters are saved.
+	 */
+	public function invalidate_cache_after_global_save(): void {
+		$this->invalidate_cache_after_save();
 	}
 
 	/**
