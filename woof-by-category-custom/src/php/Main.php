@@ -38,11 +38,11 @@ class Main {
 	const CACHE_GROUP = __CLASS__;
 
 	/**
-	 * Default filters key.
+	 * Global filters option name.
 	 *
 	 * @var string
 	 */
-	const DEFAULT_FILTERS_KEY = '*';
+	const GLOBAL_FILTERS_OPTION_NAME = 'woof_by_category_global_filters';
 
 	/**
 	 * Required plugins.
@@ -103,6 +103,7 @@ class Main {
 		// Admin hooks: always registered so the settings page is always accessible.
 		add_action( 'admin_init', [ $this, 'register_settings' ] );
 		add_action( 'admin_init', [ $this, 'check_requirements' ] );
+		add_action( 'admin_init', [ $this, 'handle_import_export_actions' ] );
 		$settings_page = new SettingsPage( $this );
 
 		add_action( 'admin_menu', [ $this, 'add_settings_page' ] );
@@ -314,6 +315,9 @@ class Main {
 	/**
 	 * Get allowed filters for current categories.
 	 *
+	 * Merges global filters with category-specific filters.
+	 * Global filters appear before category-specific filters.
+	 *
 	 * @return array|null null indicates that we should not change WOOF filters.
 	 */
 	protected function get_allowed_filters() {
@@ -341,11 +345,17 @@ class Main {
 		$allowed_filters = array_merge( [], ...$allowed_filters );
 		$allowed_filters = array_values( array_unique( $allowed_filters ) );
 
-		$allowed_filters = apply_filters( 'wbc_allowed_filters', $allowed_filters, $cats );
-
-		if ( empty( $allowed_filters ) ) {
-			$allowed_filters = $this->get_default_filters();
+		// Merge global filters with category-specific filters.
+		$global_filters = $this->get_global_filters();
+		if ( ! empty( $global_filters ) ) {
+			$allowed_filters = array_values(
+				array_unique(
+					array_merge( $global_filters, $allowed_filters )
+				)
+			);
 		}
+
+		$allowed_filters = apply_filters( 'wbc_allowed_filters', $allowed_filters, $cats );
 
 		wp_cache_set( $cache_key, $allowed_filters, self::CACHE_GROUP );
 
@@ -454,30 +464,6 @@ class Main {
 		}
 
 		return $settings;
-	}
-
-	/**
-	 * Get default filters.
-	 *
-	 * @return array
-	 */
-	protected function get_default_filters(): array {
-		$options = get_option( self::OPTION_NAME );
-
-		if ( ! $options ) {
-			return [];
-		}
-
-		foreach ( $options as $option ) {
-			if (
-				isset( $option['category'] ) &&
-				self::DEFAULT_FILTERS_KEY === $option['category']
-			) {
-				return $option['filters'];
-			}
-		}
-
-		return [];
 	}
 
 	/**
@@ -801,11 +787,58 @@ class Main {
 	}
 
 	/**
-	 * Render the settings page using SettingsPage.
+	 * Render the settings page with tab navigation.
 	 */
 	public function render_settings_page() {
-		$settings_page = new SettingsPage( $this );
-		$settings_page->render();
+		$current_tab = $this->get_current_tab();
+		?>
+		<div class="wrap wbc-settings-wrap">
+			<h2><?php echo esc_html( __( 'WOOF by Category Pro', 'woof-by-category-pro' ) ); ?></h2>
+			<?php $this->render_tabs( $current_tab ); ?>
+			<?php
+			if ( 'import-export' === $current_tab ) {
+				$import_export = new ImportExport( $this );
+				$import_export->render_import_export_page();
+			} else {
+				$settings_page = new SettingsPage( $this );
+				$settings_page->render();
+			}
+			?>
+		</div>
+		<?php
+	}
+
+	/**
+	 * Get the current active tab.
+	 *
+	 * @return string
+	 */
+	private function get_current_tab(): string {
+		return isset( $_GET['tab'] ) && 'import-export' === $_GET['tab'] ? 'import-export' : 'settings'; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	}
+
+	/**
+	 * Render admin tabs.
+	 *
+	 * @param string $active_tab Active tab slug.
+	 */
+	private function render_tabs( string $active_tab ): void {
+		$tabs = [
+			'settings'      => __( 'Settings', 'woof-by-category-pro' ),
+			'import-export' => __( 'Import / Export', 'woof-by-category-pro' ),
+		];
+
+		$page = 'wbc-pro';
+		?>
+		<nav class="nav-tab-wrapper">
+			<?php foreach ( $tabs as $tab_key => $tab_label ) : ?>
+				<a href="<?php echo esc_url( admin_url( 'options-general.php?page=' . $page . '&tab=' . $tab_key ) ); ?>"
+					class="nav-tab <?php echo $active_tab === $tab_key ? 'nav-tab-active' : ''; ?>">
+					<?php echo esc_html( $tab_label ); ?>
+				</a>
+			<?php endforeach; ?>
+		</nav>
+		<?php
 	}
 
 	/**
@@ -821,6 +854,36 @@ class Main {
 			10,
 			2
 		);
+
+		// Save global filters when submitted as part of the settings form.
+		add_action( 'admin_init', [ $this, 'save_global_filters_from_form' ], 20 );
+	}
+
+	/**
+	 * Save global filters from the settings form submission.
+	 *
+	 * Runs when the main settings form is submitted to capture and persist
+	 * the global filters selection independently of category filters.
+	 */
+	public function save_global_filters_from_form(): void {
+		if ( ! isset( $_POST['option_page'] ) || 'wbc_pro_group' !== $_POST['option_page'] ) {
+			return;
+		}
+
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+
+		// Verify nonce (WordPress settings API handles this via settings_fields).
+		if ( ! isset( $_POST['_wpnonce'] ) || ! wp_verify_nonce( sanitize_key( $_POST['_wpnonce'] ), 'wbc_pro_group-options' ) ) {
+			return;
+		}
+
+		$global_filters = isset( $_POST['woof_by_category_global_filters'] ) && is_array( $_POST['woof_by_category_global_filters'] )
+			? array_map( 'sanitize_text_field', wp_unslash( $_POST['woof_by_category_global_filters'] ) )
+			: [];
+
+		$this->set_global_filters( $global_filters );
 	}
 
 	/**
@@ -852,10 +915,8 @@ class Main {
 			if ( isset( $group['category'] ) ) {
 				$category = $group['category'];
 
-				// If the submitted group has empty filters, remove it from stored data
-				// unless it's a special key (Shop Page or Default).
-				if ( '' === $category || ( ! isset( $group['filters'] ) && ! in_array( $category, [ '/', '*' ], true ) ) ) {
-					// Skip empty category entries (except Shop Page and Default).
+				// Skip empty category entries (except Shop Page).
+				if ( '' === $category || ( ! isset( $group['filters'] ) && '/' !== $category ) ) {
 					continue;
 				}
 
@@ -1034,6 +1095,33 @@ class Main {
 	}
 
 	/**
+	 * Get global filters.
+	 *
+	 * Global filters are displayed on every product category page.
+	 *
+	 * @return array Array of filter slugs.
+	 */
+	public function get_global_filters(): array {
+		$global_filters = get_option( self::GLOBAL_FILTERS_OPTION_NAME, [] );
+
+		if ( ! is_array( $global_filters ) ) {
+			return [];
+		}
+
+		return $global_filters;
+	}
+
+	/**
+	 * Save global filters.
+	 *
+	 * @param array $filters Array of filter slugs.
+	 */
+	public function set_global_filters( array $filters ): void {
+		$filters = array_values( array_unique( $filters ) );
+		update_option( self::GLOBAL_FILTERS_OPTION_NAME, $filters, false );
+	}
+
+	/**
 	 * Add link to plugin setting page on plugins page.
 	 *
 	 * @param array|mixed $links Plugin action links.
@@ -1067,6 +1155,26 @@ class Main {
 		if ( $screen && self::SCREEN_ID === $screen->id ) {
 			$settings_page = new SettingsPage( $this );
 			$settings_page->enqueue_assets();
+		}
+	}
+
+	/**
+	 * Handle import/export admin actions.
+	 *
+	 * Processes export and download example requests.
+	 */
+	public function handle_import_export_actions(): void {
+		if ( ! isset( $_GET['wbc_action'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			return;
+		}
+
+		$action = sanitize_key( $_GET['wbc_action'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		$import_export = new ImportExport( $this );
+
+		if ( 'export' === $action ) {
+			$import_export->handle_export();
+		} elseif ( 'download_example' === $action ) {
+			$import_export->download_example();
 		}
 	}
 

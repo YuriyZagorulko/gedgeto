@@ -1,0 +1,26 @@
+{
+    "global_filters": [
+        "product_cat",
+        "price"
+    ],
+    "categories": {
+        "ssd": {
+            "category_name": "SSD",
+            "parent": "storage",
+            "filters": [
+                "pa_brand",
+                "pa_capacity",
+                "pa_interface"
+            ]
+        },
+        "motherboards": {
+            "category_name": "Motherboards",
+            "parent": "components",
+            "filters": [
+                "pa_brand",
+                "pa_socket",
+                "pa_chipset"
+            ]
+        }
+    }
+}

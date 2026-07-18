@@ -59,3 +59,80 @@
 		width: 100%;
 	}
 }
+
+/* Import / Export tab styles */
+.wbc-ie-columns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	margin-top: 16px;
+}
+
+.wbc-ie-col {
+	flex: 1;
+	min-width: 320px;
+}
+
+.wbc-ie-col-import {
+	flex: 2;
+}
+
+.wbc-ie-col-export {
+	flex: 1;
+}
+
+.wbc-ie-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	padding: 16px 20px;
+	margin-bottom: 20px;
+}
+
+.wbc-ie-card h3 {
+	margin-top: 0;
+	padding-bottom: 8px;
+	border-bottom: 1px solid #eee;
+}
+
+.wbc-ie-card .form-table th {
+	width: 120px;
+}
+
+.wbc-json-example {
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	padding: 12px;
+	overflow-x: auto;
+	font-size: 13px;
+	line-height: 1.4;
+	max-height: 300px;
+	overflow-y: auto;
+	white-space: pre;
+	tab-size: 4;
+}
+
+/* Settings tab - preserve existing layout */
+.wbc-settings-wrap .nav-tab-wrapper {
+	margin-bottom: 16px;
+}
+
+/* Section separator between Global Filters and Category-specific Filters */
+.wbc-section-separator {
+	margin: 24px 0;
+	border: none;
+	border-top: 1px solid #c3c4c7;
+}
+
+/* Category-specific Filters section heading */
+.wbc-category-section h3 {
+	margin-top: 0;
+	margin-bottom: 4px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid #eee;
+}
+
+.wbc-category-section > .description {
+	margin-top: 0;
+	margin-bottom: 16px;
+}

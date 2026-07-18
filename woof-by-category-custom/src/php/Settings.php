@@ -50,8 +50,16 @@ class SettingsPage {
 		$total       = $this->get_total_categories( $search_query );
 
 		?>
-		<div class="wrap">
-			<h2><?php echo esc_html( __( 'WOOF by Category Pro Settings', 'woof-by-category-pro' ) ); ?></h2>
+
+		<?php $this->render_global_filters_section( $woof_filters ); ?>
+
+		<hr class="wbc-section-separator">
+
+		<div class="wbc-category-section">
+			<h3><?php echo esc_html( __( 'Category-specific Filters', 'woof-by-category-pro' ) ); ?></h3>
+			<p class="description">
+				<?php echo esc_html( __( 'These filters are displayed only for the selected product category.', 'woof-by-category-pro' ) ); ?>
+			</p>
 
 			<?php $this->render_search_form(); ?>
 
@@ -87,6 +95,30 @@ class SettingsPage {
 	}
 
 	/**
+	 * Render the Global Filters section.
+	 *
+	 * @param array $woof_filters WOOF filters [tax => label].
+	 */
+	private function render_global_filters_section( array $woof_filters ): void {
+		$global_filters = $this->main->get_global_filters();
+		?>
+		<div class="wbc-ie-card wbc-global-filters-section">
+			<h3><?php echo esc_html( __( 'Global Filters', 'woof-by-category-pro' ) ); ?></h3>
+			<p class="description">
+				<?php echo esc_html( __( 'These filters are displayed on every WooCommerce product category page.', 'woof-by-category-pro' ) ); ?>
+			</p>
+			<select id="wbc-global-filters" class="wbc-tom-select" name="woof_by_category_global_filters[]" multiple>
+				<?php foreach ( $woof_filters as $tax => $label ) : ?>
+					<option value="<?php echo esc_attr( $tax ); ?>" <?php selected( in_array( $tax, $global_filters, true ), true ); ?>>
+						<?php echo esc_html( $label ); ?>
+					</option>
+				<?php endforeach; ?>
+			</select>
+		</div>
+		<?php
+	}
+
+	/**
 	 * Render search form.
 	 */
 	private function render_search_form(): void {
@@ -95,6 +127,7 @@ class SettingsPage {
 		?>
 		<form method="GET" action="">
 			<input type="hidden" name="page" value="wbc-pro">
+			<input type="hidden" name="tab" value="settings">
 			<?php if ( $current_page > 1 ) : ?>
 				<input type="hidden" name="paged" value="<?php echo esc_attr( $current_page ); ?>">
 			<?php endif; ?>
@@ -266,25 +299,19 @@ class SettingsPage {
 		<tr class="wbc-shop-row">
 			<td>
 				<strong><?php echo esc_html( __( 'Shop Page', 'woof-by-category-pro' ) ); ?></strong>
+				<p class="description" style="margin:4px 0 0;font-size:12px;">
+					<?php echo esc_html( __( 'These filters are displayed on the Shop page before a category is selected.', 'woof-by-category-pro' ) ); ?>
+				</p>
 				<input type="hidden" name="woof_by_category_settings[0][category]" value="/">
 			</td>
 			<td>
 				<?php $this->render_tom_select( 0, $woof_filters, $settings, '/' ); ?>
 			</td>
 		</tr>
-		<tr class="wbc-default-row">
-			<td>
-				<strong><?php echo esc_html( __( 'Default', 'woof-by-category-pro' ) ); ?></strong>
-				<input type="hidden" name="woof_by_category_settings[1][category]" value="*">
-			</td>
-			<td>
-				<?php $this->render_tom_select( 1, $woof_filters, $settings, '*' ); ?>
-			</td>
-		</tr>
 		<?php
 
 		if ( ! empty( $categories ) ) {
-			$start_index = $base_index + 2;
+			$start_index = $base_index + 1;
 			$this->render_category_tree( $categories, $woof_filters, $settings, 0, $start_index );
 		}
 	}
