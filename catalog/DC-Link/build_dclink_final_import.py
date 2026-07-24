@@ -34,7 +34,6 @@ OUTPUT_FILE = "woocommerce_import_dclink_final.csv"
 
 CATEGORIES_FILE = "dclink_categories.json"
 CATEGORY_MAPPING_FILE = "../final data mapping/category_mapping.json"
-UNKNOWN_CATEGORY_FILE = "unknown_categories_dclink.txt"
 UNKNOWN_ATTRIBUTES_FILE = "unknown_attributes_dclink.txt"
 UNKNOWN_ATTRIBUTE_VALUES_FILE = "unknown_attribute_values_dclink.txt"
 
@@ -209,21 +208,28 @@ class WooCommerceCategoryResolver:
     Single source of truth for existing WooCommerce categories.
 
     Loads woocommerce_categories.json eagerly and builds O(1) lookup index
-    dictionaries keyed by category name and slug. Stores the complete
+    dictionaries keyed by category name, slug, and path. Stores the complete
     category object for each entry so that future API-based imports can
     access IDs, slugs, parent IDs, etc. without reloading the file.
+
+    The primary lookup key is the WooCommerce category **path**, since that
+    is what ends up in the CSV output. The resolver provides a single
+    resolution method `resolve_category_path()` that is used by both the
+    validation phase and the CSV generation phase, ensuring there is only
+    one source of truth for category resolution.
 
     Fails fast if:
       - the JSON file cannot be found or read;
       - the JSON content is malformed;
       - the JSON is not a list;
-      - duplicate category names or slugs are detected.
+      - duplicate category names, slugs, or paths are detected.
     """
 
     def __init__(self, json_path):
         self._json_path = json_path
         self._by_name = None  # dict: {name: category_object}
         self._by_slug = None  # dict: {slug: category_object}
+        self._by_path = None  # dict: {path: category_object}
 
         # Load eagerly — fail at startup, not halfway through the import.
         self._load()
@@ -279,8 +285,10 @@ class WooCommerceCategoryResolver:
         # ── Step 4: Build indexes and detect duplicates ──────────────────
         by_name = {}
         by_slug = {}
+        by_path = {}
         name_duplicates = []   # list of (name, [(path, idx), ...])
         slug_duplicates = []   # list of (slug, [(name, path, idx), ...])
+        path_duplicates = []   # list of (path, [(name, idx), ...])
 
         for i, cat in enumerate(categories):
             if not isinstance(cat, dict):
@@ -310,6 +318,13 @@ class WooCommerceCategoryResolver:
                 )
 
             path = cat.get("path", name)
+            if not isinstance(path, str) or not path.strip():
+                self._die(
+                    f"ERROR: Empty or missing 'path' field at index {i} in:\n"
+                    f"{self._json_path}\n\n"
+                    f"Run export_woocommerce_categories.php to regenerate the file.\n"
+                    f"Import aborted."
+                )
 
             # ── Check for duplicate name ─────────────────────────────
             if name in by_name:
@@ -331,6 +346,16 @@ class WooCommerceCategoryResolver:
                 slug_duplicates[-1][1].append((name, path, i))
             else:
                 by_slug[slug] = cat
+
+            # ── Check for duplicate path ─────────────────────────────
+            if path in by_path:
+                if not any(d[0] == path for d in path_duplicates):
+                    first_cat = by_path[path]
+                    first_name = first_cat.get("name", "")
+                    path_duplicates.append((path, [(first_name, i)]))
+                path_duplicates[-1][1].append((name, i))
+            else:
+                by_path[path] = cat
 
         # ── Report duplicate names ───────────────────────────────────────
         if name_duplicates:
@@ -371,8 +396,28 @@ class WooCommerceCategoryResolver:
             message_parts.append("Import aborted.")
             self._die("\n".join(message_parts))
 
+        # ── Report duplicate paths ───────────────────────────────────────
+        if path_duplicates:
+            message_parts = [
+                "ERROR: Duplicate category paths detected in woocommerce_categories.json",
+                "",
+            ]
+            for dup_path, occurrences in path_duplicates:
+                message_parts.append(f'Duplicate path: "{dup_path}"')
+                for j, (occ_name, occ_idx) in enumerate(occurrences):
+                    message_parts.append(f"  Category #{j + 1}")
+                    message_parts.append(f"  Name: {occ_name}")
+                message_parts.append("")
+
+            message_parts.append(
+                "Category paths must be unique for this importer."
+            )
+            message_parts.append("Import aborted.")
+            self._die("\n".join(message_parts))
+
         self._by_name = by_name
         self._by_slug = by_slug
+        self._by_path = by_path
 
     # ── Public lookup methods ───────────────────────────────────────────
 
@@ -427,6 +472,88 @@ class WooCommerceCategoryResolver:
             The full category dict if found, or None if not found.
         """
         return self._by_slug.get(slug)
+
+    def get_category_by_path(self, path):
+        """
+        Return the complete WooCommerce category object by path.
+
+        The path is the primary lookup key used in CSV output. This method
+        is the single source of truth for resolving a WooCommerce category
+        path to its full category object.
+
+        Args:
+            path: The category path to look up.
+
+        Returns:
+            The full category dict if found, or None if not found.
+        """
+        return self._by_path.get(path)
+
+    def resolve_category_path(self, supplier_category_name, category_map, sku=""):
+        """
+        Resolve a supplier category name to its WooCommerce category path.
+
+        This is the single resolution pipeline used by both the validation
+        phase and the CSV generation phase:
+
+            supplier_category_name
+                → category_mapping.json lookup
+                → WooCommerce category name
+                → _by_path lookup
+                → return path
+
+        Args:
+            supplier_category_name: The supplier category name to resolve.
+            category_map: The category_mapping.json dict.
+            sku: Product SKU (for error messages).
+
+        Returns:
+            The WooCommerce category path string.
+
+        Raises:
+            ValueError: If any step in the resolution pipeline fails.
+        """
+        name = str(supplier_category_name or "").strip()
+
+        if not name:
+            raise ValueError(
+                f"Empty supplier category name (SKU: {sku})"
+            )
+
+        # Step 1: Look up in category_mapping.json
+        if name not in category_map:
+            raise ValueError(
+                f"Supplier category '{name}' not found "
+                f"in category_mapping.json (SKU: {sku})"
+            )
+
+        mapped_name = category_map[name]
+
+        # Step 2: Look up the mapped WooCommerce category by name
+        # The category_mapping maps supplier names to WooCommerce
+        # category names (e.g. "Наклейки"), not paths (e.g. "Інше > Наклейки").
+        cat = self._by_name.get(mapped_name)
+        if cat is not None:
+            path = cat.get("path")
+            if isinstance(path, str) and path.strip():
+                # Step 3: Verify the path exists in the _by_path index.
+                # This ensures the path that will be written to the CSV
+                # is actually a valid WooCommerce category path.
+                if path in self._by_path:
+                    return path
+                raise ValueError(
+                    f"Category '{mapped_name}' has path '{path}' "
+                    f"which is not indexed in _by_path (SKU: {sku})"
+                )
+            raise ValueError(
+                f"Category '{mapped_name}' has no valid 'path' "
+                f"(SKU: {sku})"
+            )
+
+        raise ValueError(
+            f"Mapped WooCommerce category '{mapped_name}' "
+            f"not found in WooCommerce categories (SKU: {sku})"
+        )
 
     @property
     def is_loaded(self):
@@ -581,54 +708,143 @@ with open(
     CATEGORY_MAP = json.load(f)
 
 
-unknown_categories = set()
-
-
-UNCATEGORIZED_LABEL = "Uncategorized"
-uncategorized_items = []  # list of (sku, name)
-
-
 # ── Initialise the WooCommerce category resolver (loaded once) ──────────────
 _wc_category_resolver = WooCommerceCategoryResolver(_WC_CATEGORIES_PATH)
 
+# ── Load supplier category names keyed by ID ────────────────────────────────
+dc_map = load_categories()
+
+
+# =========================
+# CATEGORY VALIDATION PHASE
+# =========================
+
+def validate_categories(feed, dc_map, category_map, wc_resolver):
+    """
+    Validate every supplier product category BEFORE any product processing.
+
+    Uses the same `resolve_category_path()` method that is called during
+    CSV generation, ensuring there is only one source of truth for category
+    resolution.
+
+    For each product with a non-empty SKU, the validation pipeline checks:
+      1. The supplier category name (from dc_map) is not empty.
+      2. The supplier category exists in category_mapping.json.
+      3. The mapped WooCommerce category exists in woocommerce_categories.json
+         and has a valid path.
+
+    Returns a list of error dicts. Each error contains:
+      - supplier_category    : supplier category name (or "(empty)")
+      - supplier_category_id : supplier category ID
+      - mapped_category      : mapped WooCommerce category name (or None)
+      - product_name         : product name
+      - sku                  : product SKU
+    """
+    errors = []
+
+    for item in feed:
+        sku_raw = str(item.get("articul", "")).strip()
+        if not sku_raw:
+            continue
+
+        sku = SKU_PREFIX + sku_raw
+        product_name = item.get("name", "")
+
+        category_id = str(item.get("categoryID", "")).strip()
+        supplier_category_name = dc_map.get(category_id, "")
+
+        if not supplier_category_name:
+            errors.append({
+                "supplier_category": "(empty)",
+                "supplier_category_id": category_id,
+                "mapped_category": None,
+                "product_name": product_name,
+                "sku": sku,
+            })
+            continue
+
+        # Use the single resolution pipeline — the same one used during
+        # CSV generation. If it raises ValueError, the category is invalid.
+        try:
+            wc_resolver.resolve_category_path(
+                supplier_category_name, category_map, sku=sku
+            )
+        except ValueError as e:
+            # Determine the mapped category name for the error report
+            mapped_name = category_map.get(supplier_category_name)
+            errors.append({
+                "supplier_category": supplier_category_name,
+                "supplier_category_id": category_id,
+                "mapped_category": mapped_name,
+                "product_name": product_name,
+                "sku": sku,
+            })
+
+    return errors
+
+
+print("\nValidating categories...")
+category_errors = validate_categories(feed, dc_map, CATEGORY_MAP, _wc_category_resolver)
+
+if category_errors:
+    print(
+        "\n"
+        "==========================================\n"
+        "CATEGORY VALIDATION FAILED\n"
+        "==========================================\n"
+    )
+
+    for err in category_errors:
+        print(f"Supplier category:")
+        print(f"{err['supplier_category']}")
+        print(f"\nSupplier category ID:")
+        print(f"{err['supplier_category_id']}")
+        if err['mapped_category'] is not None:
+            print(f"\nMapped WooCommerce category:")
+            print(f"{err['mapped_category']}")
+        print(f"\nProduct:")
+        print(f"{err['product_name']}")
+        print(f"\nSKU:")
+        print(f"{err['sku']}")
+        print("\n" + "-" * 42 + "\n")
+
+    print("Validation failed.")
+    print("Import aborted.")
+    sys.exit(1)
+
+
+print("\n✓ Category validation passed.")
+print("Starting import...")
+
+
+# =========================
+# NORMALIZE CATEGORY
+# =========================
 
 def normalize_category(category, sku=""):
+    """
+    Resolve a supplier category name to its full WooCommerce category path.
 
-    category = str(
-        category or ""
-    ).strip()
+    Delegates to `WooCommerceCategoryResolver.resolve_category_path()`,
+    the single source of truth for category resolution. This is the same
+    method used during the validation phase.
 
+    Never returns an empty string. Never falls back to "Uncategorized".
+    Raises ValueError if resolution fails.
 
-    if not category:
-        return ""
+    Args:
+        category: Supplier category name.
+        sku: Product SKU (for error messages).
 
+    Returns:
+        WooCommerce category path string.
 
-    if category in CATEGORY_MAP:
-        mapped_name = CATEGORY_MAP[category]
-    else:
-        unknown_categories.add(category)
-        return ""
-
-    # Resolve the supplier category and return the full WooCommerce category path.
-    resolved_cat = _wc_category_resolver.get_category(mapped_name)
-    if resolved_cat is not None:
-        path = resolved_cat.get("path")
-        # Regression guard: never silently fall back to category["name"].
-        # If path is missing, empty, or not a string, fail loudly.
-        if not isinstance(path, str) or not path.strip():
-            raise ValueError(
-                f"Category '{mapped_name}' has no valid 'path' "
-                f"(SKU: {sku})"
-            )
-        return path
-    else:
-        # Category does not exist in WooCommerce → report and skip
-        unknown_categories.add(mapped_name)
-        return ""
-
-
-
-dc_map = load_categories()
+    Raises:
+        ValueError: If any step in the resolution pipeline fails.
+    """
+    return _wc_category_resolver.resolve_category_path(
+        category, CATEGORY_MAP, sku=sku
+    )
 
 
 
@@ -969,22 +1185,12 @@ try:
 
             if sku in new_products:
 
-                new_category = new_products[sku][
-                    "Categories"
-                ]
-
-                if new_category:
-                    final_category = new_category
-                else:
-                    final_category = UNCATEGORIZED_LABEL
-                    uncategorized_items.append((sku, new_products[sku].get("Name", "")))
-
                 final[sku] = {
 
                     **new_products[sku],
 
                     "Categories":
-                        final_category,
+                        new_products[sku]["Categories"],
 
                     "Visibility":
                         "visible"
@@ -1115,19 +1321,11 @@ for sku, data in new_products.items():
 
     if sku not in final:
 
-        category = data.get("Categories", "")
-
-        if category:
-            final_category = category
-        else:
-            final_category = UNCATEGORIZED_LABEL
-            uncategorized_items.append((sku, data.get("Name", "")))
-
         final[sku] = {
 
             **data,
 
-            "Categories": final_category,
+            "Categories": data["Categories"],
 
             "Visibility":
                 "visible"
@@ -1259,26 +1457,6 @@ with open(
 
 
 # =========================
-# UNKNOWN CATEGORIES
-# =========================
-
-with open(
-    UNKNOWN_CATEGORY_FILE,
-    "w",
-    encoding="utf-8"
-) as f:
-
-    for cat in sorted(
-        unknown_categories
-    ):
-
-        f.write(
-            cat + "\n"
-        )
-
-
-
-# =========================
 # UNKNOWN ATTRIBUTES
 # =========================
 
@@ -1344,10 +1522,6 @@ print(
 )
 
 print(
-    f"Неизвестных категорий: {len(unknown_categories)}"
-)
-
-print(
     f"Неизвестных атрибутов (нет в attributes_final.json):",
     len(unknown_attributes_log)
 )
@@ -1358,18 +1532,7 @@ print(
 )
 
 print(
-    f"Продуктов в Uncategorized: {len(uncategorized_items)}"
-)
-
-for sku, name in uncategorized_items:
-    print(f"No category: {sku} {name}")
-
-print(
     f"Файл: {OUTPUT_FILE}"
-)
-
-print(
-    f"Файл неизвестных категорий: {UNKNOWN_CATEGORY_FILE}"
 )
 
 print(
