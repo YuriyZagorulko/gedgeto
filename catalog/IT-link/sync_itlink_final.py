@@ -3,6 +3,16 @@ import csv
 import json
 import sys
 import os
+import logging
+
+
+# Add itlink_downloader to the Python path
+_ITLINK_DOWNLOADER_DIR = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    "itlink_downloader",
+)
+if _ITLINK_DOWNLOADER_DIR not in sys.path:
+    sys.path.insert(0, _ITLINK_DOWNLOADER_DIR)
 
 
 # Add attributesManager to the Python path so imports work from the IT-link directory
@@ -35,6 +45,12 @@ from woocommerce_category_resolver import WooCommerceCategoryResolver
 from woocommerce_seo_generator import generate_product_seo
 
 
+# Import the downloader pipeline
+from itlink_downloader.auth import get_access_token
+from itlink_downloader.client import download_price_list
+from itlink_downloader.exceptions import AuthenticationError, ConfigurationError, DownloadError
+
+
 # =========================
 # НАСТРОЙКИ
 # =========================
@@ -49,7 +65,7 @@ XML_FILE = "itlink.yml"
 WC_EXPORT_FILE = "../woocommerce_export.csv"
 OUTPUT_FILE = "woocommerce_import_itlink_final.csv"
 
-CATEGORY_FILE = "../category_mapping.json"
+CATEGORY_FILE = "../final data mapping/category_mapping.json"
 UNKNOWN_ATTRIBUTES_FILE = "unknown_attributes.txt"
 
 
@@ -202,7 +218,25 @@ def normalize_category(category, sku=""):
 if __name__ == "__main__":
 
     # =========================
-    # 0. VALIDATION PHASE
+    # 0. DOWNLOAD LATEST PRICE LIST
+    # =========================
+
+    print("\nDownloading latest price list from IT-Link...")
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s  %(levelname)-8s  %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+    )
+    try:
+        access_token = get_access_token()
+        download_price_list(access_token)
+        print("✓ Price list downloaded successfully.\n")
+    except (AuthenticationError, ConfigurationError, DownloadError) as e:
+        print(f"✗ Download failed: {e}")
+        sys.exit(1)
+
+    # =========================
+    # 1. VALIDATION PHASE
     # =========================
 
     print("\nValidating categories...")

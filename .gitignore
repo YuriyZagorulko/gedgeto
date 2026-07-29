@@ -24,6 +24,9 @@ wp-content/plugins/*
 catalog/.env
 catalog/DC-Link/dclink_products.json
 
+# Virtual environment
+catalog/venv/
+
 # General
 .DS_Store
 *.log
