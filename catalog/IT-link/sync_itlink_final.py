@@ -32,6 +32,7 @@ if _HELPERS_DIR not in sys.path:
     sys.path.insert(0, _HELPERS_DIR)
 
 from woocommerce_category_resolver import WooCommerceCategoryResolver
+from woocommerce_seo_generator import generate_product_seo
 
 
 # =========================
@@ -372,7 +373,7 @@ if __name__ == "__main__":
         if len(merged_list) > max_attr_count:
             max_attr_count = len(merged_list)
 
-        new_products[sku] = {
+        product = {
             "Name": name,
             "Description": description,
             "Regular price": regular_price,
@@ -384,6 +385,14 @@ if __name__ == "__main__":
             "supplier_sku": supplier_sku,
             "Attributes": merged_list     # deduplicated list of (woo_name, value)
         }
+
+        # ── Generate SEO metadata ────────────────────────────────────────
+        seo = generate_product_seo(product)
+        product["seo_title"] = seo["seo_title"]
+        product["meta_description"] = seo["meta_description"]
+        product["focus_keyphrase"] = seo["focus_keyphrase"]
+
+        new_products[sku] = product
 
 
     # =========================
@@ -562,6 +571,9 @@ if __name__ == "__main__":
             "In stock?",
             "Meta: supplier_slug",
             "Meta: supplier_sku",
+            "Meta: _yoast_wpseo_title",
+            "Meta: _yoast_wpseo_metadesc",
+            "Meta: _yoast_wpseo_focuskw",
             *attr_headers
         ])
 
@@ -599,6 +611,9 @@ if __name__ == "__main__":
                 data["In stock?"],
                 SUPPLIER_SLUG,
                 data["supplier_sku"],
+                data.get("seo_title", ""),
+                data.get("meta_description", ""),
+                data.get("focus_keyphrase", ""),
                 *attr_cols
             ])
 
