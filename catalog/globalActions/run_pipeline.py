@@ -174,17 +174,14 @@ def read_csv_header(path: Path) -> list[str]:
             )
 
 
-def validate_csv_file(
-    path: Path,
-    expected_header: list[str] | None,
-) -> list[str]:
+def validate_csv_file(path: Path) -> list[str]:
     """
     Validate a supplier CSV file.
 
     Checks:
       - file exists
       - file is not empty
-      - header matches the expected header (if provided)
+      - file has a header row
 
     Returns the file's header.
     """
@@ -194,16 +191,37 @@ def validate_csv_file(
     if path.stat().st_size == 0:
         raise ValueError(f"CSV file is empty: {path}")
 
-    header = read_csv_header(path)
+    return read_csv_header(path)
 
-    if expected_header is not None and header != expected_header:
-        raise ValueError(
-            f"CSV header mismatch in {path}.\n"
-            f"Expected: {expected_header}\n"
-            f"Found:    {header}"
-        )
 
-    return header
+def build_superset_header(headers: list[list[str]]) -> list[str]:
+    """
+    Build the output header from the superset of all file headers.
+
+    The file with the most columns determines the output header.
+    Every other file's header must be a prefix of the superset
+    (i.e. its columns match the superset columns in order).
+
+    Returns the superset header.
+    Raises ValueError if a file's header is not a prefix of the
+    superset header.
+    """
+    if not headers:
+        raise ValueError("No headers provided.")
+
+    # The longest header is the superset
+    superset = max(headers, key=len)
+
+    for header in headers:
+        prefix = superset[: len(header)]
+        if header != prefix:
+            raise ValueError(
+                f"CSV header is not a prefix of the superset header.\n"
+                f"Superset: {superset}\n"
+                f"Found:    {header}"
+            )
+
+    return superset
 
 
 def merge_csv_files(
@@ -213,9 +231,10 @@ def merge_csv_files(
     """
     Merge supplier CSV files into a single output file.
 
-    Uses the first file's header. Validates every subsequent file
-    has the same header. Skips duplicate headers. Appends all
-    product rows.
+    Uses the superset header (the file with the most columns).
+    Each file's header must be a prefix of the superset. Rows
+    from files with fewer columns are padded with empty values.
+    Skips duplicate headers. Appends all product rows.
 
     All files are validated before any output is written, so a
     validation failure never leaves a partial output file behind.
@@ -225,24 +244,29 @@ def merge_csv_files(
     if not csv_paths:
         raise ValueError("No CSV files provided for merging.")
 
-    # --- Validate all files first (no partial output on failure) ---
-    expected_header: list[str] | None = None
+    # --- Validate all files and collect headers ---
+    headers: list[list[str]] = []
     for path in csv_paths:
-        header = validate_csv_file(path, expected_header)
-        if expected_header is None:
-            expected_header = header
+        headers.append(validate_csv_file(path))
+
+    # --- Build the superset header ---
+    output_header = build_superset_header(headers)
+    output_width = len(output_header)
 
     # --- Write merged output ---
     total_rows = 0
     with output_path.open("w", newline="", encoding="utf-8") as out:
         writer = csv.writer(out)
-        writer.writerow(expected_header)
+        writer.writerow(output_header)
 
         for path in csv_paths:
             with path.open("r", newline="", encoding="utf-8") as f:
                 reader = csv.reader(f)
                 next(reader)  # skip this file's header
                 for row in reader:
+                    # Pad short rows to match the output header width
+                    if len(row) < output_width:
+                        row = row + [""] * (output_width - len(row))
                     writer.writerow(row)
                     total_rows += 1
 
